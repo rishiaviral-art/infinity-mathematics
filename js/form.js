@@ -1,0 +1,138 @@
+const form = document.getElementById("interestForm");
+const button = form.querySelector(".submit-button");
+let iti;
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const phoneInput = document.querySelector("#phone");
+
+    phoneInput.addEventListener("input", function () {
+    this.value = this.value.replace(/\D/g, "");
+    });
+
+    iti = window.intlTelInput(phoneInput, {
+        initialCountry: "in",
+        separateDialCode: true,
+        utilsScript: "https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.12/build/js/utils.js"
+    });
+
+});
+
+let isSubmitting = false;
+let isSubmitted = false;
+
+function getFormData() {
+    return {
+        name: document.getElementById("name").value.trim(),
+        phone: iti.getNumber(),
+        email: document.getElementById("email").value.trim(),
+        school: document.getElementById("school").value.trim(),
+        board: document.getElementById("board").value,
+        year: document.getElementById("year").value
+    };
+}
+
+function showMessage(text, type="success") {
+
+    let msg = document.getElementById("formMessage");
+
+    if(!msg){
+        msg = document.createElement("div");
+        msg.id = "formMessage";
+        button.parentNode.insertBefore(msg, button);
+    }
+
+    msg.textContent = text;
+
+    msg.style.padding = "12px";
+    msg.style.marginBottom = "16px";
+    msg.style.borderRadius = "6px";
+    msg.style.fontSize = "14px";
+
+    if(type === "success"){
+        msg.style.background = "#e8f5e9";
+        msg.style.color = "#2e7d32";
+    } else {
+        msg.style.background = "#fdecea";
+        msg.style.color = "#b71c1c";
+    }
+}
+
+function setButtonLoading(){
+    button.disabled = true;
+    button.innerHTML = `<span class="spinner"></span> Sending...`;
+}
+
+function setButtonSuccess(){
+    button.innerHTML = "✓ Submitted";
+    button.disabled = true;
+}
+
+function resetButton(){
+    button.innerHTML = "Submit Interest";
+    button.disabled = false;
+}
+
+form.addEventListener("input", () => {
+
+    if(isSubmitted){
+        isSubmitted = false;
+        resetButton();
+
+        const msg = document.getElementById("formMessage");
+        if(msg) msg.remove();
+    }
+
+});
+
+form.addEventListener("submit", async function(e){
+
+    e.preventDefault();
+
+    if(isSubmitting) return;
+
+    const data = getFormData();
+
+    if(!data.name || !data.phone || !data.school || !data.board || !data.year){
+        showMessage("Please fill all required fields.", "error");
+        return;
+    }
+
+    if(!iti.isValidNumber()){
+        showMessage("Please enter a valid phone number.", "error");
+        return;
+    }
+
+    isSubmitting = true;
+    setButtonLoading();
+
+    try {
+
+        const res = await fetch(
+            "https://script.google.com/macros/s/AKfycbyNBuBRcmQiWkbkmMmFJHz44MPk5JpwadJj7SPNqJfW_hCORbduAzzAbpd-WqF6lle3tw/exec",
+            {
+                method: "POST",
+                body: JSON.stringify(data)
+            }
+        );
+
+        if(!res.ok) throw new Error();
+
+        showMessage("Thank you! We'll contact you soon.");
+        setButtonSuccess();
+
+        isSubmitted = true;
+        form.reset();
+
+    } catch(err){
+
+        showMessage("Submission failed. Please try again.", "error");
+        resetButton();
+
+    } finally {
+        isSubmitting = false;
+    }
+
+});
+
+
