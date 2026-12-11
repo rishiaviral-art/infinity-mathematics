@@ -912,6 +912,121 @@ body {
     color: #a6a6a2;
 }
 
+/* ---- exam board boxes (Cambridge / IB) ---- */
+.board-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    max-width: 720px;
+    margin: 0 auto 1.8rem;
+}
+
+.board-tab {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2rem;
+    padding: 1.5rem 1rem 1.3rem;
+    background: #fff;
+    border: 1px solid var(--light-gray);
+    border-radius: 4px;
+    cursor: pointer;
+    font: inherit;
+    color: var(--charcoal);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease, background 0.2s ease;
+}
+
+.board-tab:hover {
+    border-color: #d2d2cd;
+    transform: translateY(-1px);
+}
+
+.board-tab .board-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.9rem, 4.5vw, 2.5rem);
+    font-weight: 500;
+    line-height: 1.05;
+}
+
+.board-tab .board-sub {
+    font-size: 0.82rem;
+    color: var(--text-gray);
+}
+
+.board-tab .board-count {
+    margin-top: 0.5rem;
+    font-size: 0.64rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+}
+
+.board-tab.active {
+    border-color: var(--gold);
+    background: rgba(197, 160, 93, 0.08);
+    box-shadow: 0 8px 26px rgba(0,0,0,0.06);
+}
+
+.board-tab.active::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -1.05rem;
+    transform: translateX(-50%);
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-bottom: 8px solid var(--gold);
+}
+
+.board-tab:focus-visible,
+.course-tab:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+}
+
+/* course chips sit in a ruled band under the board boxes */
+.board-tabs + .course-tabs {
+    padding: 1rem 0;
+    border-top: 1px solid var(--light-gray);
+    border-bottom: 1px solid var(--light-gray);
+}
+
+/* ---- formula booklets, papers side by side ---- */
+.booklets-panel {
+    border-color: var(--gold);
+    background: #fdfbf6;
+}
+
+.step-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 50%;
+    border: 1px solid var(--gold);
+    font-size: 0.75rem;
+    color: var(--gold);
+    align-self: center;
+}
+
+.paper-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.6rem;
+    margin-bottom: 1.6rem;
+}
+
+.paper-pair .paper-panel { margin-bottom: 0; }
+.paper-pair .paper-panel:only-child { grid-column: 1 / -1; }
+
+.card-stack {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 0.6rem;
+}
+
 /* ================================
    SAMPLE PAPERS — FOOTER
    ================================ */
@@ -961,6 +1076,10 @@ body {
     .course-tabs::-webkit-scrollbar { display: none; }
     .course-tab { flex: 0 0 auto; min-width: 84px; }
     .course-tab.active::after { display: none; }
+    .paper-pair { grid-template-columns: minmax(0, 1fr); }
+    .board-tabs { gap: 0.7rem; }
+    .board-tab { padding: 1.1rem 0.6rem 1rem; }
+    .board-tab.active::after { display: none; }
     .panel-head h2 { font-size: 1.65rem; }
     .paper-head { gap: 0.5rem 0.9rem; }
 }

@@ -1,18 +1,29 @@
 /* ============================================================
    Infinity Mathematics — Sample Papers catalogue
    ------------------------------------------------------------
-   Course tabs across the top (0580, 0606, 0607, 9709 AS,
-   9709 A2, IB). Click a tab and that course's papers open below.
+   Two levels of choice:
+     1. Exam board boxes: Cambridge and IB (BOARDS below).
+     2. Course chips for the open board (each course's `board`).
+   An open course shows, top to bottom:
+     formula booklets  →  its two main papers side by side
+     (any further papers below them)  →  topic-wise sets.
    To publish a paper: drop the PDF under /papers/<code>/ and fill
    in `qp` (question paper) and, optionally, `ms` (mark scheme).
-   Leave them "" for a "Coming soon" card.
+   Leave them "" for a "Coming soon" card. A booklet with no
+   `href` also shows as "Coming soon".
    ============================================================ */
+
+const BOARDS = [
+  { id: "cambridge", name: "Cambridge", sub: "IGCSE · AS & A Level" },
+  { id: "ib", name: "IB", sub: "Diploma Programme" }
+];
 
 const CATALOG = [
   {
     id: "igcse-0580",
     course: "IGCSE Mathematics",
     code: "Cambridge 0580 · Extended",
+    board: "cambridge",
     tab: { code: "0580", name: "IGCSE Maths" },
     papers: [
       {
@@ -83,9 +94,9 @@ const CATALOG = [
         ]
       }
     ],
-    resources: [
-      { title: "Formula Sheet — Paper 2", desc: "Non-calculator essentials: the formulae and results you're expected to recall for 0580 Paper 2.", href: "papers/0580/Infinity_0580_Formula_Sheet_Paper2.pdf" },
-      { title: "Formula Sheet — Paper 4", desc: "Calculator-paper reference: key formulae, rules and techniques for 0580 Paper 4.", href: "papers/0580/Infinity_0580_Formula_Sheet_Paper4.pdf" },
+    booklets: [
+      { title: "Formula booklet — Paper 2", desc: "Non-calculator essentials: the formulae and results you're expected to recall for 0580 Paper 2.", href: "papers/0580/Infinity_0580_Formula_Sheet_Paper2.pdf" },
+      { title: "Formula booklet — Paper 4", desc: "Calculator-paper reference: key formulae, rules and techniques for 0580 Paper 4.", href: "papers/0580/Infinity_0580_Formula_Sheet_Paper4.pdf" },
       { title: "Topic Recap — every topic", desc: "Quick things to remember across all Extended topics, on one printable sheet.", href: "papers/0580/Infinity_0580_Topic_Recap.pdf" }
     ],
     topicSheets: [
@@ -110,7 +121,9 @@ const CATALOG = [
     id: "igcse-0606",
     course: "IGCSE Additional Mathematics",
     code: "Cambridge 0606",
+    board: "cambridge",
     tab: { code: "0606", name: "Add Maths" },
+    booklets: [{ title: "Formula booklet — 0606", desc: "", href: "" }],
     papers: [
       {
         name: "Paper 1",
@@ -132,11 +145,20 @@ const CATALOG = [
     id: "igcse-0607",
     course: "IGCSE International Mathematics",
     code: "Cambridge 0607 · Extended",
+    board: "cambridge",
     tab: { code: "0607", name: "Intl Maths" },
+    booklets: [{ title: "Formula booklet — 0607", desc: "", href: "" }],
     papers: [
       {
+        name: "Paper 2",
+        meta: "Non-calculator",
+        note: "",
+        sample: [],
+        bonus: []
+      },
+      {
         name: "Paper 4",
-        meta: "Calculator · 1 hour 30 min · 75 marks",
+        meta: "Calculator",
         note: "Extended structured questions.",
         sample: [{ title: "Infinity Set A", topics: "Number · Algebra · Geometry · Statistics · Trigonometry", marks: 75, qp: "", ms: "" }],
         bonus: []
@@ -147,7 +169,12 @@ const CATALOG = [
     id: "alevel-9709-as",
     course: "A-Level Mathematics — AS",
     code: "Cambridge 9709 · AS Level",
+    board: "cambridge",
     tab: { code: "9709 AS", name: "AS Level" },
+    booklets: [
+      { title: "Formula booklet — Pure 1", desc: "", href: "" },
+      { title: "Formula booklet — Statistics 1", desc: "", href: "" }
+    ],
     papers: [
       {
         name: "Paper 1 — Pure Mathematics 1",
@@ -169,7 +196,12 @@ const CATALOG = [
     id: "alevel-9709-a2",
     course: "A-Level Mathematics — A2",
     code: "Cambridge 9709 · A Level",
+    board: "cambridge",
     tab: { code: "9709 A2", name: "A Level" },
+    booklets: [
+      { title: "Formula booklet — Pure 3", desc: "", href: "" },
+      { title: "Formula booklet — Statistics 2", desc: "", href: "" }
+    ],
     papers: [
       {
         name: "Paper 3 — Pure Mathematics 3",
@@ -179,37 +211,38 @@ const CATALOG = [
         bonus: []
       },
       {
-        name: "Paper 4 — Mechanics",
-        meta: "Calculator · 1 h 15 min · 50 marks",
-        note: "Forces, kinematics, momentum, energy.",
-        sample: [{ title: "Infinity Set A", topics: "Forces · Kinematics · Newton's laws · Work & energy", marks: 50, qp: "", ms: "" }],
-        bonus: []
-      },
-      {
         name: "Paper 6 — Probability & Statistics 2",
         meta: "Calculator · 1 h 15 min · 50 marks",
         note: "Poisson, sampling, hypothesis testing.",
         sample: [{ title: "Infinity Set A", topics: "Poisson · Sampling · Hypothesis testing · Continuous random variables", marks: 50, qp: "", ms: "" }],
         bonus: []
-      }
-    ]
-  },
-  {
-    id: "ib",
-    course: "IB Diploma Mathematics",
-    code: "Analysis & Approaches · Applications & Interpretation",
-    tab: { code: "IB", name: "Diploma" },
-    phase: "Phase 2",
-    papers: [
+      },
       {
-        name: "AA / AI — SL & HL",
-        meta: "Topic-mixed practice across both routes.",
-        note: "Coming in the next phase.",
-        sample: [],
+        name: "Paper 4 — Mechanics",
+        meta: "Calculator · 1 h 15 min · 50 marks",
+        note: "Forces, kinematics, momentum, energy.",
+        sample: [{ title: "Infinity Set A", topics: "Forces · Kinematics · Newton's laws · Work & energy", marks: 50, qp: "", ms: "" }],
         bonus: []
       }
     ]
-  }
+  },
+  ...["AA HL", "AA SL", "AI HL", "AI SL"].map(c => {
+    const aa = c.startsWith("AA"), hl = c.endsWith("HL");
+    const papers = [
+      { name: "Paper 1", meta: aa ? "Non-calculator" : "Calculator", note: "", sample: [], bonus: [] },
+      { name: "Paper 2", meta: "Calculator", note: "", sample: [], bonus: [] }
+    ];
+    if (hl) papers.push({ name: "Paper 3", meta: "HL only · Calculator", note: "Extended problem solving.", sample: [], bonus: [] });
+    return {
+      id: "ib-" + c.replace(" ", "-").toLowerCase(),
+      course: "IB Mathematics " + c,
+      code: (aa ? "Analysis & Approaches" : "Applications & Interpretation") + " · " + (hl ? "Higher Level" : "Standard Level"),
+      board: "ib",
+      tab: { code: c, name: (aa ? "Analysis" : "Applications") + (hl ? " · HL" : " · SL") },
+      booklets: [{ title: "Formula booklet — " + c, desc: "", href: "" }],
+      papers
+    };
+  })
 ];
 
 /* ---------- helpers ---------- */
@@ -223,6 +256,12 @@ function courseLiveCount(course) {
     (p.bonus || []).forEach(i => { if (isLive(i)) n++; });
   });
   return n;
+}
+
+function boardCourses(boardId) { return CATALOG.filter(c => c.board === boardId); }
+
+function boardLiveCount(boardId) {
+  return boardCourses(boardId).reduce((n, c) => n + courseLiveCount(c), 0);
 }
 
 /* ---------- rendering ---------- */
@@ -249,8 +288,9 @@ function cardHTML(item, advanced) {
     </div>`;
 }
 
-function laneHTML(label, items, advanced) {
+function laneHTML(label, items, advanced, hideWhenEmpty) {
   if (!items || items.length === 0) {
+    if (hideWhenEmpty) return "";
     return `<div class="set-lane">
         <div class="lane-label${advanced ? " adv" : ""}">${label}</div>
         <p class="lane-empty">New sets are being added — check back soon.</p>
@@ -259,36 +299,66 @@ function laneHTML(label, items, advanced) {
   const cards = items.map(i => cardHTML(i, advanced)).join("");
   return `<div class="set-lane">
       <div class="lane-label${advanced ? " adv" : ""}">${label}</div>
+      <div class="card-stack">${cards}</div>
+    </div>`;
+}
+
+function bookletsHTML(booklets) {
+  if (!booklets || booklets.length === 0) return "";
+  const cards = booklets.map(b => {
+    const live = b.href && b.href.length > 0;
+    return `
+      <div class="paper-card resource-card${live ? "" : " is-soon"}">
+        <div class="card-top"><h4>${b.title}</h4></div>
+        <p class="card-topics">${b.desc || ""}</p>
+        <div class="card-actions">
+          ${live
+            ? `<a class="dl-btn" href="${b.href}" target="_blank" rel="noopener" download>Download</a>`
+            : `<span class="soon">Coming soon</span>`}
+        </div>
+      </div>`;
+  }).join("");
+  return `<div class="paper-panel booklets-panel">
+      <div class="paper-head">
+        <span class="step-mark" aria-hidden="true">1</span>
+        <h3>Formula booklets</h3>
+        <span class="paper-note">Our own booklets, to keep open while you practise.</span>
+      </div>
       <div class="card-grid">${cards}</div>
     </div>`;
 }
 
-function resourcesHTML(resources) {
-  if (!resources || resources.length === 0) return "";
-  const cards = resources.map(r => `
-      <div class="paper-card resource-card">
-        <div class="card-top"><h4>${r.title}</h4></div>
-        <p class="card-topics">${r.desc || ""}</p>
-        <div class="card-actions">
-          <a class="dl-btn" href="${r.href}" target="_blank" rel="noopener" download>Download</a>
-        </div>
-      </div>`).join("");
-  return `<div class="paper-panel resources-panel">
+function paperHTML(p) {
+  return `
+    <div class="paper-panel">
       <div class="paper-head">
-        <h3>Revision resources</h3>
-        <span class="paper-note">Free quick-reference sheets to study alongside the papers.</span>
+        <span class="step-mark" aria-hidden="true">2</span>
+        <h3>${p.name}</h3>
+        ${p.meta ? `<span class="paper-meta">${p.meta}</span>` : ""}
+        ${p.note ? `<span class="paper-note">${p.note}</span>` : ""}
       </div>
-      <div class="set-lane">
-        <div class="card-grid">${cards}</div>
-      </div>
+      ${laneHTML("Free mixed sets", p.sample, false)}
+      ${laneHTML("Bonus · Advanced", p.bonus, true, true)}
     </div>`;
 }
 
+function papersHTML(papers) {
+  // the first two papers sit side by side; any others pair up below
+  let html = "";
+  for (let i = 0; i < papers.length; i += 2) {
+    html += `<div class="paper-pair">${papers.slice(i, i + 2).map(paperHTML).join("")}</div>`;
+  }
+  return html;
+}
+
 function topicSheetsHTML(sheets) {
-  if (!sheets || sheets.length === 0) return "";
-  const cards = sheets.map(s => {
-    const chip = s.marks ? `<span class="marks-chip">${s.marks} marks</span>` : "";
-    return `
+  let body;
+  if (!sheets || sheets.length === 0) {
+    body = `<p class="lane-empty">Topic sheets are being added — check back soon.</p>`;
+  } else {
+    body = `<div class="card-grid">${sheets.map(s => {
+      const chip = s.marks ? `<span class="marks-chip">${s.marks} marks</span>` : "";
+      return `
       <div class="paper-card topic-card">
         <div class="card-top"><h4>${s.title}</h4>${chip}</div>
         <p class="card-topics">${s.topics || ""}</p>
@@ -297,47 +367,34 @@ function topicSheetsHTML(sheets) {
           ${s.ms ? `<a class="ms-btn" href="${s.ms}" target="_blank" rel="noopener" download>Mark scheme</a>` : ""}
         </div>
       </div>`;
-  }).join("");
+    }).join("")}</div>`;
+  }
   return `<div class="paper-panel topic-sheets-panel">
       <div class="paper-head">
-        <h3>Topic revision sheets</h3>
-        <span class="paper-meta">Calculator · 45–50 marks each</span>
-        <span class="paper-note">Genuine Cambridge Paper 4 questions (2017 onwards), one focused sheet per topic, each with a full mark scheme.</span>
+        <span class="step-mark" aria-hidden="true">3</span>
+        <h3>Topic-wise sets</h3>
+        ${sheets && sheets.length ? `<span class="paper-meta">Calculator · 45–50 marks each</span>` : ""}
+        <span class="paper-note">${sheets && sheets.length ? "Genuine Cambridge Paper 4 questions (2017 onwards), one focused sheet per topic, each with a full mark scheme." : "One focused sheet per topic, each with a full mark scheme."}</span>
       </div>
-      <div class="set-lane">
-        <div class="card-grid">${cards}</div>
-      </div>
+      ${body}
     </div>`;
 }
 
 function panelHTML(course) {
   const liveCount = courseLiveCount(course);
-  const status = course.phase
-    ? `<span class="panel-status phase">${course.phase}</span>`
-    : liveCount > 0
-      ? `<span class="panel-status ready">${liveCount} paper${liveCount > 1 ? "s" : ""} ready to download</span>`
-      : `<span class="panel-status">New sets coming soon</span>`;
+  const status = liveCount > 0
+    ? `<span class="panel-status ready">${liveCount} paper${liveCount > 1 ? "s" : ""} ready to download</span>`
+    : `<span class="panel-status">New sets coming soon</span>`;
 
-  const panels = course.papers.map(p => `
-    <div class="paper-panel">
-      <div class="paper-head">
-        <h3>${p.name}</h3>
-        ${p.meta ? `<span class="paper-meta">${p.meta}</span>` : ""}
-        ${p.note ? `<span class="paper-note">${p.note}</span>` : ""}
-      </div>
-      ${laneHTML("Free mixed sets", p.sample, false)}
-      ${laneHTML("Bonus · Advanced", p.bonus, true)}
-    </div>`).join("");
-
-  return `<div class="course-panel" id="${course.id}-panel" role="tabpanel" aria-labelledby="${course.id}-tab">
+  return `<div class="course-panel active" id="${course.id}-panel" role="tabpanel" aria-labelledby="${course.id}-tab">
       <div class="panel-head">
         <h2>${course.course}</h2>
         <span class="course-code">${course.code}</span>
         ${status}
       </div>
-      ${panels}
+      ${bookletsHTML(course.booklets)}
+      ${papersHTML(course.papers)}
       ${topicSheetsHTML(course.topicSheets)}
-      ${resourcesHTML(course.resources)}
     </div>`;
 }
 
@@ -345,57 +402,84 @@ function renderCatalogue() {
   const root = document.getElementById("catalogue");
   if (!root) return;
 
-  // default: first course that has live papers (else the first course)
-  let activeIdx = CATALOG.findIndex(c => courseLiveCount(c) > 0);
-  if (activeIdx < 0) activeIdx = 0;
-
-  const tabs = CATALOG.map((course, i) => {
-    const liveCount = courseLiveCount(course);
-    const dot = liveCount > 0 ? `<span class="tab-dot" aria-hidden="true"></span>` : "";
-    return `<button class="course-tab${i === activeIdx ? " active" : ""}" type="button"
-        role="tab" id="${course.id}-tab" data-target="${course.id}-panel"
-        aria-selected="${i === activeIdx ? "true" : "false"}" aria-controls="${course.id}-panel">
-        <span class="tab-code">${course.tab.code}</span>
-        <span class="tab-name">${course.tab.name}</span>
-        ${dot}
-      </button>`;
-  }).join("");
-
-  const panels = CATALOG.map((course, i) =>
-    panelHTML(course).replace('class="course-panel"',
-      `class="course-panel${i === activeIdx ? " active" : ""}"`)
-  ).join("");
+  // default: the first course with live papers (else the first course)
+  let first = CATALOG.find(c => courseLiveCount(c) > 0) || CATALOG[0];
+  let boardId = first.board;
+  let courseId = first.id;
 
   root.innerHTML = `
-    <div class="course-tabs" role="tablist" aria-label="Choose a course">${tabs}</div>
-    <div class="course-stage">${panels}</div>`;
+    <div class="board-tabs" role="tablist" aria-label="Choose an exam board"></div>
+    <div class="course-tabs" role="tablist" aria-label="Choose a course"></div>
+    <div class="course-stage"></div>`;
 
-  const tabEls = root.querySelectorAll(".course-tab");
-  const panelEls = root.querySelectorAll(".course-panel");
+  const boardRow = root.querySelector(".board-tabs");
+  const courseRow = root.querySelector(".course-tabs");
+  const stage = root.querySelector(".course-stage");
 
-  function activate(targetId) {
-    tabEls.forEach(t => {
-      const on = t.dataset.target === targetId;
-      t.classList.toggle("active", on);
-      t.setAttribute("aria-selected", on ? "true" : "false");
-    });
-    panelEls.forEach(p => p.classList.toggle("active", p.id === targetId));
+  function draw() {
+    boardRow.innerHTML = BOARDS.map(b => {
+      const on = b.id === boardId;
+      const n = boardLiveCount(b.id);
+      const count = boardCourses(b.id).length;
+      return `<button class="board-tab${on ? " active" : ""}" type="button" role="tab"
+          data-board="${b.id}" aria-selected="${on}">
+          <span class="board-name">${b.name}</span>
+          <span class="board-sub">${b.sub}</span>
+          <span class="board-count">${count} courses · ${n > 0 ? n + " papers ready" : "coming soon"}</span>
+        </button>`;
+    }).join("");
+
+    courseRow.innerHTML = boardCourses(boardId).map(c => {
+      const on = c.id === courseId;
+      const dot = courseLiveCount(c) > 0 ? `<span class="tab-dot" aria-hidden="true"></span>` : "";
+      return `<button class="course-tab${on ? " active" : ""}" type="button" role="tab"
+          id="${c.id}-tab" data-course="${c.id}" aria-selected="${on}" aria-controls="${c.id}-panel">
+          <span class="tab-code">${c.tab.code}</span>
+          <span class="tab-name">${c.tab.name}</span>
+          ${dot}
+        </button>`;
+    }).join("");
+
+    stage.innerHTML = panelHTML(CATALOG.find(c => c.id === courseId));
   }
 
-  tabEls.forEach(t => {
-    t.addEventListener("click", () => activate(t.dataset.target));
-    // arrow-key navigation across the tab row
-    t.addEventListener("keydown", (e) => {
-      const list = Array.from(tabEls);
-      const idx = list.indexOf(t);
-      if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
-        e.preventDefault();
-        const next = e.key === "ArrowRight" ? (idx + 1) % list.length : (idx - 1 + list.length) % list.length;
-        list[next].focus();
-        activate(list[next].dataset.target);
-      }
-    });
+  function arrowNav(e, selector, pick) {
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    const list = Array.from(root.querySelectorAll(selector));
+    const idx = list.indexOf(e.target.closest(selector));
+    if (idx < 0) return;
+    e.preventDefault();
+    const next = e.key === "ArrowRight" ? (idx + 1) % list.length : (idx - 1 + list.length) % list.length;
+    pick(list[next]);
+    const again = root.querySelectorAll(selector)[next];
+    if (again) again.focus();
+  }
+
+  function pickBoard(btn) {
+    if (btn.dataset.board === boardId) return;
+    boardId = btn.dataset.board;
+    const courses = boardCourses(boardId);
+    courseId = (courses.find(c => courseLiveCount(c) > 0) || courses[0]).id;
+    draw();
+  }
+
+  function pickCourse(btn) {
+    courseId = btn.dataset.course;
+    draw();
+  }
+
+  boardRow.addEventListener("click", e => {
+    const t = e.target.closest(".board-tab");
+    if (t) pickBoard(t);
   });
+  courseRow.addEventListener("click", e => {
+    const t = e.target.closest(".course-tab");
+    if (t) pickCourse(t);
+  });
+  boardRow.addEventListener("keydown", e => arrowNav(e, ".board-tab", pickBoard));
+  courseRow.addEventListener("keydown", e => arrowNav(e, ".course-tab", pickCourse));
+
+  draw();
 }
 
 document.addEventListener("DOMContentLoaded", renderCatalogue);
