@@ -90,7 +90,12 @@ const CATALOG = [
     ],
     topicSheets: [
       { title: "Trigonometry", topics: "Angle of elevation · Trig equations · 3-D trigonometry · Sine & cosine rules · Right-angled trig", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Trigonometry__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Trigonometry__Mark_Scheme.pdf" },
-      { title: "Circle theorems", topics: "Cyclic quadrilaterals · Angle at the centre · Alternate segment · Tangent properties · Tangent-parallel proofs", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Circle_theorems__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Circle_theorems__Mark_Scheme.pdf" }
+      { title: "Circle theorems", topics: "Cyclic quadrilaterals · Angle at the centre · Alternate segment · Tangent properties · Tangent-parallel proofs", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Circle_theorems__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Circle_theorems__Mark_Scheme.pdf" },
+      { title: "Sequences", topics: "Linear & quadratic nth term · Cubic & geometric · Term-to-term rules · Completing tables · Sum of n terms", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Sequences__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Sequences__Mark_Scheme.pdf" },
+      { title: "Vectors", topics: "Column vectors · Magnitude · Position vectors · Vector geometry & ratios · Collinearity proofs", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Vectors__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Vectors__Mark_Scheme.pdf" },
+      { title: "Functions", topics: "Evaluating f(x) · Composite fg(x) · Inverse functions · Solving f(x) = k · Exponential functions", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Functions__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Functions__Mark_Scheme.pdf" },
+      { title: "Quadratics & algebra", topics: "Completing the square · Quadratic formula · Forming equations · Factorising · Algebraic fractions · Differentiating a quadratic", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Quadratics_and_algebra__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Quadratics_and_algebra__Mark_Scheme.pdf" },
+      { title: "Probability", topics: "Combined & complementary events · With / without replacement · Expected frequency · Venn & set notation · Three-set problems", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Probability__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Probability__Mark_Scheme.pdf" }
     ]
   },
   {
