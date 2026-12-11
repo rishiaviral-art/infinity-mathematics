@@ -22,10 +22,10 @@ const CATALOG = [
         sample: [
           {
             title: "Infinity Set A",
-            topics: "Built only from 2025 May/June onward non-calculator papers — in preparation.",
+            topics: "Number · Angles & circle theorems · Mensuration · Sets & probability · Sequences · Vectors · Coordinate geometry · Transformations · Indices · Functions",
             marks: 100,
-            qp: "",
-            ms: ""
+            qp: "papers/0580/Infinity_Set_A__0580_Paper2__QP.pdf",
+            ms: "papers/0580/Infinity_Set_A__0580_Paper2__Mark_Scheme.pdf"
           }
         ],
         bonus: [
