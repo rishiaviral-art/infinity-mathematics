@@ -1,11 +1,11 @@
 /* ============================================================
    Infinity Mathematics — Sample Papers catalogue
    ------------------------------------------------------------
-   Course-wise, click-to-open. To publish a paper: drop the PDF
-   under /papers/<code>/ and fill in `qp` (question paper) and,
-   optionally, `ms` (mark scheme). Leave them "" for a
-   "Coming soon" card. A course auto-opens when it has any live
-   paper.
+   Course tabs across the top (0580, 0606, 0607, 9709 AS,
+   9709 A2, IB). Click a tab and that course's papers open below.
+   To publish a paper: drop the PDF under /papers/<code>/ and fill
+   in `qp` (question paper) and, optionally, `ms` (mark scheme).
+   Leave them "" for a "Coming soon" card.
    ============================================================ */
 
 const CATALOG = [
@@ -13,6 +13,7 @@ const CATALOG = [
     id: "igcse-0580",
     course: "IGCSE Mathematics",
     code: "Cambridge 0580 · Extended",
+    tab: { code: "0580", name: "IGCSE Maths" },
     papers: [
       {
         name: "Paper 2",
@@ -54,6 +55,7 @@ const CATALOG = [
     id: "igcse-0606",
     course: "IGCSE Additional Mathematics",
     code: "Cambridge 0606",
+    tab: { code: "0606", name: "Add Maths" },
     papers: [
       {
         name: "Paper 1",
@@ -75,6 +77,7 @@ const CATALOG = [
     id: "igcse-0607",
     course: "IGCSE International Mathematics",
     code: "Cambridge 0607 · Extended",
+    tab: { code: "0607", name: "Intl Maths" },
     papers: [
       {
         name: "Paper 4",
@@ -89,6 +92,7 @@ const CATALOG = [
     id: "alevel-9709-as",
     course: "A-Level Mathematics — AS",
     code: "Cambridge 9709 · AS Level",
+    tab: { code: "9709 AS", name: "AS Level" },
     papers: [
       {
         name: "Paper 1 — Pure Mathematics 1",
@@ -110,6 +114,7 @@ const CATALOG = [
     id: "alevel-9709-a2",
     course: "A-Level Mathematics — A2",
     code: "Cambridge 9709 · A Level",
+    tab: { code: "9709 A2", name: "A Level" },
     papers: [
       {
         name: "Paper 3 — Pure Mathematics 3",
@@ -138,6 +143,7 @@ const CATALOG = [
     id: "ib",
     course: "IB Diploma Mathematics",
     code: "Analysis & Approaches · Applications & Interpretation",
+    tab: { code: "IB", name: "Diploma" },
     phase: "Phase 2",
     papers: [
       {
@@ -202,55 +208,88 @@ function laneHTML(label, items, advanced) {
     </div>`;
 }
 
+function panelHTML(course) {
+  const liveCount = courseLiveCount(course);
+  const status = course.phase
+    ? `<span class="panel-status phase">${course.phase}</span>`
+    : liveCount > 0
+      ? `<span class="panel-status ready">${liveCount} paper${liveCount > 1 ? "s" : ""} ready to download</span>`
+      : `<span class="panel-status">New sets coming soon</span>`;
+
+  const panels = course.papers.map(p => `
+    <div class="paper-panel">
+      <div class="paper-head">
+        <h3>${p.name}</h3>
+        ${p.meta ? `<span class="paper-meta">${p.meta}</span>` : ""}
+        ${p.note ? `<span class="paper-note">${p.note}</span>` : ""}
+      </div>
+      ${laneHTML("Free mixed sets", p.sample, false)}
+      ${laneHTML("Bonus · Advanced", p.bonus, true)}
+    </div>`).join("");
+
+  return `<div class="course-panel" id="${course.id}-panel" role="tabpanel" aria-labelledby="${course.id}-tab">
+      <div class="panel-head">
+        <h2>${course.course}</h2>
+        <span class="course-code">${course.code}</span>
+        ${status}
+      </div>
+      ${panels}
+    </div>`;
+}
+
 function renderCatalogue() {
   const root = document.getElementById("catalogue");
   if (!root) return;
 
-  root.innerHTML = CATALOG.map(course => {
+  // default: first course that has live papers (else the first course)
+  let activeIdx = CATALOG.findIndex(c => courseLiveCount(c) > 0);
+  if (activeIdx < 0) activeIdx = 0;
+
+  const tabs = CATALOG.map((course, i) => {
     const liveCount = courseLiveCount(course);
-    const open = liveCount > 0;
-    const badge = course.phase
-      ? `<span class="avail-badge phase">${course.phase}</span>`
-      : liveCount > 0
-        ? `<span class="avail-badge ready">${liveCount} paper${liveCount > 1 ? "s" : ""} ready</span>`
-        : `<span class="avail-badge">Coming soon</span>`;
-
-    const panels = course.papers.map(p => `
-      <div class="paper-panel">
-        <div class="paper-head">
-          <h3>${p.name}</h3>
-          ${p.meta ? `<span class="paper-meta">${p.meta}</span>` : ""}
-          ${p.note ? `<span class="paper-note">${p.note}</span>` : ""}
-        </div>
-        ${laneHTML("Free mixed sets", p.sample, false)}
-        ${laneHTML("Bonus · Advanced", p.bonus, true)}
-      </div>`).join("");
-
-    return `<section class="course-block${open ? " open" : ""}" id="${course.id}">
-        <button class="course-head" type="button" aria-expanded="${open ? "true" : "false"}" aria-controls="${course.id}-body">
-          <span class="course-head-main">
-            <span class="course-title">${course.course}</span>
-            <span class="course-code">${course.code}</span>
-          </span>
-          <span class="course-head-side">
-            ${badge}
-            <span class="chevron" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
-            </span>
-          </span>
-        </button>
-        <div class="course-body" id="${course.id}-body">
-          <div class="course-body-inner">${panels}</div>
-        </div>
-      </section>`;
+    const dot = liveCount > 0 ? `<span class="tab-dot" aria-hidden="true"></span>` : "";
+    return `<button class="course-tab${i === activeIdx ? " active" : ""}" type="button"
+        role="tab" id="${course.id}-tab" data-target="${course.id}-panel"
+        aria-selected="${i === activeIdx ? "true" : "false"}" aria-controls="${course.id}-panel">
+        <span class="tab-code">${course.tab.code}</span>
+        <span class="tab-name">${course.tab.name}</span>
+        ${dot}
+      </button>`;
   }).join("");
 
-  // accordion toggle
-  root.querySelectorAll(".course-head").forEach(btn => {
-    btn.addEventListener("click", () => {
-      const block = btn.closest(".course-block");
-      const isOpen = block.classList.toggle("open");
-      btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+  const panels = CATALOG.map((course, i) =>
+    panelHTML(course).replace('class="course-panel"',
+      `class="course-panel${i === activeIdx ? " active" : ""}"`)
+  ).join("");
+
+  root.innerHTML = `
+    <div class="course-tabs" role="tablist" aria-label="Choose a course">${tabs}</div>
+    <div class="course-stage">${panels}</div>`;
+
+  const tabEls = root.querySelectorAll(".course-tab");
+  const panelEls = root.querySelectorAll(".course-panel");
+
+  function activate(targetId) {
+    tabEls.forEach(t => {
+      const on = t.dataset.target === targetId;
+      t.classList.toggle("active", on);
+      t.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    panelEls.forEach(p => p.classList.toggle("active", p.id === targetId));
+  }
+
+  tabEls.forEach(t => {
+    t.addEventListener("click", () => activate(t.dataset.target));
+    // arrow-key navigation across the tab row
+    t.addEventListener("keydown", (e) => {
+      const list = Array.from(tabEls);
+      const idx = list.indexOf(t);
+      if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+        e.preventDefault();
+        const next = e.key === "ArrowRight" ? (idx + 1) % list.length : (idx - 1 + list.length) % list.length;
+        list[next].focus();
+        activate(list[next].dataset.target);
+      }
     });
   });
 }
