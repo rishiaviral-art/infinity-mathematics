@@ -59,7 +59,7 @@ const CATALOG = [
     papers: [
       {
         name: "Paper 1",
-        meta: "Calculator · 2 hours · 80 marks",
+        meta: "Non-calculator · 2 hours · 80 marks",
         note: "Functions, calculus, trigonometry.",
         sample: [{ title: "Infinity Set A", topics: "Functions · Quadratics · Calculus · Trig", marks: 80, qp: "", ms: "" }],
         bonus: []
@@ -81,9 +81,9 @@ const CATALOG = [
     papers: [
       {
         name: "Paper 4",
-        meta: "Calculator · 2 hours 15 min · 120 marks",
+        meta: "Calculator · 1 hour 30 min · 75 marks",
         note: "Extended structured questions.",
-        sample: [{ title: "Infinity Set A", topics: "Number · Algebra · Geometry · Statistics · Trigonometry", marks: 120, qp: "", ms: "" }],
+        sample: [{ title: "Infinity Set A", topics: "Number · Algebra · Geometry · Statistics · Trigonometry", marks: 75, qp: "", ms: "" }],
         bonus: []
       }
     ]
@@ -96,14 +96,14 @@ const CATALOG = [
     papers: [
       {
         name: "Paper 1 — Pure Mathematics 1",
-        meta: "No calculator restriction · 1 h 50 min · 75 marks",
+        meta: "Calculator · 1 h 50 min · 75 marks",
         note: "Quadratics, functions, circular measure, calculus.",
         sample: [{ title: "Infinity Set A", topics: "Quadratics · Coordinate geometry · Differentiation · Integration", marks: 75, qp: "", ms: "" }],
         bonus: []
       },
       {
         name: "Paper 5 — Probability & Statistics 1",
-        meta: "1 h 15 min · 50 marks",
+        meta: "Calculator · 1 h 15 min · 50 marks",
         note: "Representation, permutations, probability, distributions.",
         sample: [{ title: "Infinity Set A", topics: "Data · Permutations & combinations · Probability · Normal distribution", marks: 50, qp: "", ms: "" }],
         bonus: []
@@ -118,21 +118,21 @@ const CATALOG = [
     papers: [
       {
         name: "Paper 3 — Pure Mathematics 3",
-        meta: "1 h 50 min · 75 marks",
+        meta: "Calculator · 1 h 50 min · 75 marks",
         note: "Algebra, trigonometry, differential equations, vectors.",
         sample: [{ title: "Infinity Set A", topics: "Logarithms · Trig identities · Integration by parts · Vectors", marks: 75, qp: "", ms: "" }],
         bonus: []
       },
       {
         name: "Paper 4 — Mechanics",
-        meta: "1 h 15 min · 50 marks",
+        meta: "Calculator · 1 h 15 min · 50 marks",
         note: "Forces, kinematics, momentum, energy.",
         sample: [{ title: "Infinity Set A", topics: "Forces · Kinematics · Newton's laws · Work & energy", marks: 50, qp: "", ms: "" }],
         bonus: []
       },
       {
         name: "Paper 6 — Probability & Statistics 2",
-        meta: "1 h 15 min · 50 marks",
+        meta: "Calculator · 1 h 15 min · 50 marks",
         note: "Poisson, sampling, hypothesis testing.",
         sample: [{ title: "Infinity Set A", topics: "Poisson · Sampling · Hypothesis testing · Continuous random variables", marks: 50, qp: "", ms: "" }],
         bonus: []
