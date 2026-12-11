@@ -89,7 +89,8 @@ const CATALOG = [
       { title: "Topic Recap — every topic", desc: "Quick things to remember across all Extended topics, on one printable sheet.", href: "papers/0580/Infinity_0580_Topic_Recap.pdf" }
     ],
     topicSheets: [
-      { title: "Trigonometry", topics: "Angle of elevation · Trig equations · 3-D trigonometry · Sine & cosine rules · Right-angled trig", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Trigonometry__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Trigonometry__Mark_Scheme.pdf" }
+      { title: "Trigonometry", topics: "Angle of elevation · Trig equations · 3-D trigonometry · Sine & cosine rules · Right-angled trig", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Trigonometry__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Trigonometry__Mark_Scheme.pdf" },
+      { title: "Circle theorems", topics: "Cyclic quadrilaterals · Angle at the centre · Alternate segment · Tangent properties · Tangent-parallel proofs", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Circle_theorems__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Circle_theorems__Mark_Scheme.pdf" }
     ]
   },
   {
