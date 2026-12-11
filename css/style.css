@@ -599,31 +599,125 @@ body {
 }
 
 .course-block {
-    padding: 3rem 0;
-    border-top: 1px solid var(--light-gray);
+    border: 1px solid var(--light-gray);
+    border-radius: 4px;
+    background: #fff;
+    margin-bottom: 1.1rem;
+    overflow: hidden;
+    transition: box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
-.course-block:first-child {
-    border-top: none;
+.course-block.open {
+    box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+    border-color: #ddddd8;
 }
 
+/* clickable course header (accordion toggle) */
 .course-head {
-    margin-bottom: 2rem;
-    text-align: center;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.2rem;
+    padding: 1.5rem 1.8rem;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    font: inherit;
+    color: inherit;
+    transition: background 0.2s ease;
 }
 
-.course-head h2 {
+.course-head:hover {
+    background: var(--off-white);
+}
+
+.course-head-main {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    min-width: 0;
+}
+
+.course-title {
     font-family: 'Cormorant Garamond', serif;
-    font-size: 2.2rem;
-    font-weight: 400;
-    letter-spacing: 0.04em;
+    font-size: 1.65rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
 }
 
 .course-code {
-    display: inline-block;
-    margin-top: 0.3rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+}
+
+.course-head-side {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-shrink: 0;
+}
+
+.avail-badge {
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 0.32rem 0.7rem;
+    border-radius: 999px;
+    border: 1px solid var(--light-gray);
+    color: #a6a6a2;
+    white-space: nowrap;
+}
+
+.avail-badge.ready {
+    color: var(--charcoal);
+    border-color: var(--gold);
+    background: rgba(197, 160, 93, 0.10);
+}
+
+.avail-badge.phase {
+    color: var(--text-gray);
+    font-style: normal;
+}
+
+.chevron {
+    display: inline-flex;
+    color: var(--text-gray);
+    transition: transform 0.3s ease, color 0.2s ease;
+}
+
+.course-block.open .chevron {
+    transform: rotate(180deg);
+    color: var(--gold);
+}
+
+/* collapsible body — smooth height via grid-rows */
+.course-body {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.4s ease;
+}
+
+.course-block.open .course-body {
+    grid-template-rows: 1fr;
+}
+
+.course-body-inner {
+    overflow: hidden;
+    min-height: 0;
+}
+
+.course-block.open .course-body-inner {
+    padding: 0.4rem 1.8rem 1.8rem;
+}
+
+.paper-meta {
     font-size: 0.72rem;
-    letter-spacing: 0.22em;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--gold);
 }
@@ -835,4 +929,13 @@ body {
     #papers-hero { padding-top: 4rem; }
     .paper-panel { padding: 1.3rem 1.1rem 1rem; }
     .card-grid { grid-template-columns: 1fr; }
+    .course-head { padding: 1.15rem 1.1rem; gap: 0.7rem; }
+    .course-title { font-size: 1.35rem; }
+    .course-head-side { gap: 0.6rem; }
+    .course-block.open .course-body-inner { padding: 0.3rem 1.1rem 1.3rem; }
+    .paper-head { gap: 0.5rem 0.9rem; }
+}
+
+@media (max-width: 420px) {
+    .avail-badge { display: none; }
 }
