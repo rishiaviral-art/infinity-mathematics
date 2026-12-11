@@ -21,8 +21,8 @@ nav a:not(.btn):hover{color:var(--charcoal)}
 
 /* hero */
 .hero{position:relative;min-height:82vh;display:flex;align-items:center;color:#fff;background:#222 url(../assets/hero.jpeg) center/cover}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.2) 45%,rgba(0,0,0,0) 75%)}
-.hero h1,.hero p,.eyebrow{text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.5) 45%,rgba(0,0,0,.25) 80%)}
+.hero h1,.hero p,.eyebrow{text-shadow:0 2px 14px rgba(0,0,0,.6)}
 .hero .wrap{position:relative}
 .eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:18px}
 .hero h1{font-size:58px;max-width:640px;margin-bottom:18px}
@@ -147,6 +147,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .cform button:disabled{opacity:.7;cursor:default}
 .spinner{width:14px;height:14px;border:2px solid #fff;border-top-color:transparent;border-radius:50%;display:inline-block;animation:spin .6s linear infinite;margin-right:8px;vertical-align:-2px}
 @keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:820px){.hero:before{background:rgba(0,0,0,.6)}}
 @media(max-width:480px){.hero h1{font-size:34px}.sec-head h2,.about h2,.insta h2{font-size:34px}section{padding:64px 0}.ig-slide{height:500px}}
 .cline{display:flex;gap:12px;padding:12px 0;border-top:1px solid #333;font-size:14px;color:#ddd;flex-wrap:wrap}
 .cline b{width:70px;font-weight:500;color:var(--gold)}
