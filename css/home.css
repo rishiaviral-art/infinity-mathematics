@@ -148,3 +148,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .spinner{width:14px;height:14px;border:2px solid #fff;border-top-color:transparent;border-radius:50%;display:inline-block;animation:spin .6s linear infinite;margin-right:8px;vertical-align:-2px}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media(max-width:480px){.hero h1{font-size:34px}.sec-head h2,.about h2,.insta h2{font-size:34px}section{padding:64px 0}.ig-slide{height:500px}}
+.cline{display:flex;gap:12px;padding:12px 0;border-top:1px solid #333;font-size:14px;color:#ddd;flex-wrap:wrap}
+.cline b{width:70px;font-weight:500;color:var(--gold)}
+.cline a:hover{color:#fff}
+.mail-btn{position:fixed;right:22px;bottom:22px;width:54px;height:54px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.2);z-index:9}
+.mail-btn:hover{background:#b8954d}
