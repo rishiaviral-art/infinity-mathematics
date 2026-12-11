@@ -64,12 +64,12 @@ function setButtonLoading(){
 }
 
 function setButtonSuccess(){
-    button.innerHTML = "✓ Submitted";
+    button.innerHTML = "✓ On the waitlist";
     button.disabled = true;
 }
 
 function resetButton(){
-    button.innerHTML = "Submit Interest";
+    button.innerHTML = "Join the waitlist";
     button.disabled = false;
 }
 
@@ -118,7 +118,7 @@ form.addEventListener("submit", async function(e){
 
         if(!res.ok) throw new Error();
 
-        showMessage("Thank you! We'll contact you soon.");
+        showMessage("Thank you. Your child is on the waitlist, and I'll be in touch when a place opens.");
         setButtonSuccess();
 
         isSubmitted = true;
