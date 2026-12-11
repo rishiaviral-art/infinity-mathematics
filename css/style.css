@@ -1158,3 +1158,91 @@ body {
     .topic-select-wrap { flex: 1 1 100%; }
     .topic-select-label { width: 100%; }
 }
+
+/* Bonus papers: their own banner below the Infinity sets */
+.bonus-banner {
+    background: var(--charcoal);
+    color: var(--off-white);
+    border-radius: 3px;
+    padding: 2.4rem 2.2rem 2rem;
+    margin-bottom: 1.6rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.bonus-banner:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: var(--gold);
+}
+
+.bonus-intro {
+    max-width: 640px;
+    margin-bottom: 1.8rem;
+}
+
+.bonus-eyebrow {
+    display: block;
+    font-size: 0.68rem;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.7rem;
+}
+
+.bonus-intro h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.1rem;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    line-height: 1.15;
+    margin-bottom: 0.7rem;
+}
+
+.bonus-intro p {
+    font-size: 0.92rem;
+    line-height: 1.7;
+    color: rgba(248,248,246,0.78);
+}
+
+.bonus-cols {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.6rem;
+}
+
+.bonus-col:only-child { grid-column: 1 / -1; }
+
+.bonus-col-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.4rem 0.9rem;
+    padding-bottom: 0.7rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(248,248,246,0.16);
+}
+
+.bonus-col-head h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    font-weight: 500;
+}
+
+.bonus-col-head .paper-meta {
+    color: rgba(248,248,246,0.6);
+}
+
+.bonus-banner .paper-card {
+    color: var(--charcoal);
+}
+
+@media (max-width: 768px) {
+    .bonus-banner { padding: 1.8rem 1.2rem 1.4rem; }
+    .bonus-intro h3 { font-size: 1.75rem; }
+    .bonus-cols { grid-template-columns: minmax(0, 1fr); }
+}

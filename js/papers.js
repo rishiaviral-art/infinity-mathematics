@@ -5,8 +5,9 @@
      1. Exam board boxes: Cambridge and IB (BOARDS below).
      2. Course chips for the open board (each course's `board`).
    An open course shows, top to bottom:
-     formula booklets  →  its two main papers side by side
-     (any further papers below them)  →  topic-wise sets.
+     formula booklets  →  its Infinity sets, papers side by side
+     (any further papers below them)  →  a separate "Going the
+     extra mile" banner for bonus (advanced) sets  →  topic-wise sets.
    To publish a paper: drop the PDF under /papers/<code>/ and fill
    in `qp` (question paper) and, optionally, `ms` (mark scheme).
    Leave them "" for a "Coming soon" card. A booklet with no
@@ -344,8 +345,28 @@ function paperHTML(p) {
         ${p.meta ? `<span class="paper-meta">${p.meta}</span>` : ""}
         ${p.note ? `<span class="paper-note">${p.note}</span>` : ""}
       </div>
-      ${laneHTML("Free mixed sets", p.sample, false)}
-      ${laneHTML("Bonus · Advanced", p.bonus, true, true)}
+      ${laneHTML("Infinity sets", p.sample, false)}
+    </div>`;
+}
+
+function bonusHTML(papers) {
+  const withBonus = (papers || []).filter(p => p.bonus && p.bonus.length);
+  if (withBonus.length === 0) return "";
+  const cols = withBonus.map(p => `
+      <div class="bonus-col">
+        <div class="bonus-col-head">
+          <h4>${p.name}</h4>
+          ${p.meta ? `<span class="paper-meta">${p.meta}</span>` : ""}
+        </div>
+        <div class="card-stack">${p.bonus.map(i => cardHTML(i, true)).join("")}</div>
+      </div>`).join("");
+  return `<div class="bonus-banner">
+      <div class="bonus-intro">
+        <span class="bonus-eyebrow">Bonus papers · Advanced</span>
+        <h3>Going the extra mile</h3>
+        <p>For students who want the A* settled before they walk into the exam hall. Original questions, set a notch above the real paper and written around where recent exams are heading.</p>
+      </div>
+      <div class="bonus-cols">${cols}</div>
     </div>`;
 }
 
@@ -371,7 +392,7 @@ function topicCardHTML(s) {
       </div>`;
 }
 
-function topicSheetsHTML(sheets) {
+function topicSheetsHTML(sheets, step) {
   let body;
   if (!sheets || sheets.length === 0) {
     body = `<p class="lane-empty">Topic sheets are being added — check back soon.</p>`;
@@ -388,7 +409,7 @@ function topicSheetsHTML(sheets) {
   }
   return `<div class="paper-panel topic-sheets-panel">
       <div class="paper-head">
-        <span class="step-mark" aria-hidden="true">3</span>
+        <span class="step-mark" aria-hidden="true">${step || 3}</span>
         <h3>Topic-wise sets</h3>
         ${sheets && sheets.length ? `<span class="paper-meta">Calculator · 45–50 marks each</span>` : ""}
         <span class="paper-note">${sheets && sheets.length ? "Genuine Cambridge Paper 4 questions (2017 onwards), one focused sheet per topic, each with a full mark scheme." : "One focused sheet per topic, each with a full mark scheme."}</span>
@@ -411,7 +432,8 @@ function panelHTML(course) {
       </div>
       ${bookletsHTML(course.booklets)}
       ${papersHTML(course.papers)}
-      ${topicSheetsHTML(course.topicSheets)}
+      ${bonusHTML(course.papers)}
+      ${topicSheetsHTML(course.topicSheets, bonusHTML(course.papers) ? 4 : 3)}
     </div>`;
 }
 
