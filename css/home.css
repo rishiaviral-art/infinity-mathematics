@@ -155,7 +155,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
 /* phone: compact credentials strip, no empty band under the hero text */
 @media(max-width:820px){
- .hero{min-height:0;padding:96px 0 84px}
+ .hero{min-height:0}
+ .hero .wrap{padding-top:72px;padding-bottom:64px}
  .strip .wrap{grid-template-columns:repeat(3,1fr);padding:0 14px}
  .stat{padding:18px 6px 16px;border-right:1px solid #2e2e2e;border-bottom:0}
  .stat:last-child{border-right:0}
