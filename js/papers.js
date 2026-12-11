@@ -87,6 +87,9 @@ const CATALOG = [
       { title: "Formula Sheet — Paper 2", desc: "Non-calculator essentials: the formulae and results you're expected to recall for 0580 Paper 2.", href: "papers/0580/Infinity_0580_Formula_Sheet_Paper2.pdf" },
       { title: "Formula Sheet — Paper 4", desc: "Calculator-paper reference: key formulae, rules and techniques for 0580 Paper 4.", href: "papers/0580/Infinity_0580_Formula_Sheet_Paper4.pdf" },
       { title: "Topic Recap — every topic", desc: "Quick things to remember across all Extended topics, on one printable sheet.", href: "papers/0580/Infinity_0580_Topic_Recap.pdf" }
+    ],
+    topicSheets: [
+      { title: "Trigonometry", topics: "Angle of elevation · Trig equations · 3-D trigonometry · Sine & cosine rules · Right-angled trig", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Trigonometry__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Trigonometry__Mark_Scheme.pdf" }
     ]
   },
   {
@@ -267,6 +270,32 @@ function resourcesHTML(resources) {
     </div>`;
 }
 
+function topicSheetsHTML(sheets) {
+  if (!sheets || sheets.length === 0) return "";
+  const cards = sheets.map(s => {
+    const chip = s.marks ? `<span class="marks-chip">${s.marks} marks</span>` : "";
+    return `
+      <div class="paper-card topic-card">
+        <div class="card-top"><h4>${s.title}</h4>${chip}</div>
+        <p class="card-topics">${s.topics || ""}</p>
+        <div class="card-actions">
+          <a class="dl-btn" href="${s.qp}" target="_blank" rel="noopener" download>Download</a>
+          ${s.ms ? `<a class="ms-btn" href="${s.ms}" target="_blank" rel="noopener" download>Mark scheme</a>` : ""}
+        </div>
+      </div>`;
+  }).join("");
+  return `<div class="paper-panel topic-sheets-panel">
+      <div class="paper-head">
+        <h3>Topic revision sheets</h3>
+        <span class="paper-meta">Calculator · ~50 marks each</span>
+        <span class="paper-note">Genuine Cambridge Paper 4 questions (2021 onwards), one focused sheet per topic, each with a full mark scheme.</span>
+      </div>
+      <div class="set-lane">
+        <div class="card-grid">${cards}</div>
+      </div>
+    </div>`;
+}
+
 function panelHTML(course) {
   const liveCount = courseLiveCount(course);
   const status = course.phase
@@ -293,6 +322,7 @@ function panelHTML(course) {
         ${status}
       </div>
       ${panels}
+      ${topicSheetsHTML(course.topicSheets)}
       ${resourcesHTML(course.resources)}
     </div>`;
 }
