@@ -65,6 +65,13 @@ const CATALOG = [
             marks: 100,
             qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__QP.pdf",
             ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__Mark_Scheme.pdf"
+          },
+          {
+            title: "Advanced Set B",
+            topics: "Finance & growth · Mensuration & density · Algebra & quadratics · Bearings · Kinematics · Probability · Sequences · Functions · Differentiation · Vectors · Statistics",
+            marks: 100,
+            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__Set_B__QP.pdf",
+            ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__Set_B__Mark_Scheme.pdf"
           }
         ]
       }
