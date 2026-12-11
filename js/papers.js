@@ -43,12 +43,29 @@ const CATALOG = [
         meta: "Calculator · 2 hours · 100 marks",
         note: "Longer, multi-part questions.",
         sample: [
-          { title: "Infinity Set A", topics: "Algebra · Mensuration · Statistics · Trigonometry", marks: 100, qp: "", ms: "" }
+          {
+            title: "Infinity Set A",
+            topics: "Percentages · Trigonometry · Vectors · Circle theorems · Sequences · Speed–time graphs · Differentiation · Probability · Coordinate geometry & transformations · Functions · Mensuration",
+            marks: 100,
+            qp: "papers/0580/Infinity_Set_A__0580_Paper4__QP.pdf",
+            ms: "papers/0580/Infinity_Set_A__0580_Paper4__Mark_Scheme.pdf"
+          }
         ],
         bonus: [
-          { title: "Advanced Set A", topics: "Calculus in context · Harder vectors · Modelling", marks: 100, qp: "", ms: "" }
+          {
+            title: "Advanced Set A",
+            topics: "Finance · Mensuration · Algebra & quadratics · Trigonometry · Kinematics · Probability · Sequences · Functions · Differentiation · Coordinate geometry · Statistics",
+            marks: 100,
+            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__QP.pdf",
+            ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__Mark_Scheme.pdf"
+          }
         ]
       }
+    ],
+    resources: [
+      { title: "Formula Sheet — Paper 2", desc: "Non-calculator essentials: the formulae and results you're expected to recall for 0580 Paper 2.", href: "papers/0580/Infinity_0580_Formula_Sheet_Paper2.pdf" },
+      { title: "Formula Sheet — Paper 4", desc: "Calculator-paper reference: key formulae, rules and techniques for 0580 Paper 4.", href: "papers/0580/Infinity_0580_Formula_Sheet_Paper4.pdf" },
+      { title: "Topic Recap — every topic", desc: "Quick things to remember across all Extended topics, on one printable sheet.", href: "papers/0580/Infinity_0580_Topic_Recap.pdf" }
     ]
   },
   {
@@ -208,6 +225,27 @@ function laneHTML(label, items, advanced) {
     </div>`;
 }
 
+function resourcesHTML(resources) {
+  if (!resources || resources.length === 0) return "";
+  const cards = resources.map(r => `
+      <div class="paper-card resource-card">
+        <div class="card-top"><h4>${r.title}</h4></div>
+        <p class="card-topics">${r.desc || ""}</p>
+        <div class="card-actions">
+          <a class="dl-btn" href="${r.href}" target="_blank" rel="noopener" download>Download</a>
+        </div>
+      </div>`).join("");
+  return `<div class="paper-panel resources-panel">
+      <div class="paper-head">
+        <h3>Revision resources</h3>
+        <span class="paper-note">Free quick-reference sheets to study alongside the papers.</span>
+      </div>
+      <div class="set-lane">
+        <div class="card-grid">${cards}</div>
+      </div>
+    </div>`;
+}
+
 function panelHTML(course) {
   const liveCount = courseLiveCount(course);
   const status = course.phase
@@ -234,6 +272,7 @@ function panelHTML(course) {
         ${status}
       </div>
       ${panels}
+      ${resourcesHTML(course.resources)}
     </div>`;
 }
 
