@@ -49,6 +49,13 @@ const CATALOG = [
             marks: 100,
             qp: "papers/0580/Infinity_Set_A__0580_Paper4__QP.pdf",
             ms: "papers/0580/Infinity_Set_A__0580_Paper4__Mark_Scheme.pdf"
+          },
+          {
+            title: "Infinity Set B",
+            topics: "Number · Circle theorems · Mensuration & 3-D · Speed–time graphs · Algebra & quadratics · Trigonometry · Vectors · Probability · Functions & differentiation · Transformations · Sequences",
+            marks: 100,
+            qp: "papers/0580/Infinity_Set_B__0580_Paper4__QP.pdf",
+            ms: "papers/0580/Infinity_Set_B__0580_Paper4__Mark_Scheme.pdf"
           }
         ],
         bonus: [
