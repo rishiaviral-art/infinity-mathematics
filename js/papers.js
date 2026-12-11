@@ -100,7 +100,10 @@ const CATALOG = [
       { title: "Percentages", topics: "Reverse percentages · Percentage change · Profit & loss · Compound interest · Exponential growth & decay · Repeated percentage change", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Percentages__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Percentages__Mark_Scheme.pdf" },
       { title: "Ratio & proportion", topics: "Simplifying ratios · Sharing in a ratio · Direct & inverse proportion · Proportion with powers & roots · Rates & best value · Ratio with percentages", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Ratio_and_proportion__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Ratio_and_proportion__Mark_Scheme.pdf" },
       { title: "Straight-line graphs", topics: "Gradient & length · Midpoint · Equation of a line · Parallel & perpendicular lines · Perpendicular bisector · Intercepts · Coordinate geometry", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Straight-line_graphs__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Straight-line_graphs__Mark_Scheme.pdf" },
-      { title: "Differentiation", topics: "Differentiating polynomials · Gradient of a tangent · Stationary points · Nature of turning points (max/min) · Finding points with a given gradient", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Differentiation__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Differentiation__Mark_Scheme.pdf" }
+      { title: "Differentiation", topics: "Differentiating polynomials · Gradient of a tangent · Stationary points · Nature of turning points (max/min) · Finding points with a given gradient", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Differentiation__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Differentiation__Mark_Scheme.pdf" },
+      { title: "Interest & financial maths", topics: "Simple interest · Compound interest · Finding the rate (reverse) · Exponential growth & decay · Depreciation", marks: 50, qp: "papers/0580/Infinity_Topic__0580__Interest_and_financial_maths__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Interest_and_financial_maths__Mark_Scheme.pdf" },
+      { title: "Travel graphs", topics: "Speed–time & distance–time graphs · Acceleration from the gradient · Distance as area · Average speed · Completing a graph", marks: 45, qp: "papers/0580/Infinity_Topic__0580__Travel_graphs__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Travel_graphs__Mark_Scheme.pdf" },
+      { title: "Indices, standard form & bounds", topics: "Laws of indices · Negative & fractional indices · Index equations · Standard form · Upper & lower bounds · Rounding & recurring decimals", marks: 46, qp: "papers/0580/Infinity_Topic__0580__Indices_standard_form_and_bounds__QP.pdf", ms: "papers/0580/Infinity_Topic__0580__Indices_standard_form_and_bounds__Mark_Scheme.pdf" }
     ]
   },
   {
@@ -298,8 +301,8 @@ function topicSheetsHTML(sheets) {
   return `<div class="paper-panel topic-sheets-panel">
       <div class="paper-head">
         <h3>Topic revision sheets</h3>
-        <span class="paper-meta">Calculator · ~50 marks each</span>
-        <span class="paper-note">Genuine Cambridge Paper 4 questions (2021 onwards), one focused sheet per topic, each with a full mark scheme.</span>
+        <span class="paper-meta">Calculator · 45–50 marks each</span>
+        <span class="paper-note">Genuine Cambridge Paper 4 questions (2017 onwards), one focused sheet per topic, each with a full mark scheme.</span>
       </div>
       <div class="set-lane">
         <div class="card-grid">${cards}</div>
