@@ -37,6 +37,13 @@ const CATALOG = [
             marks: 100,
             qp: "papers/0580/Infinity_Set_A__0580_Paper2__QP.pdf",
             ms: "papers/0580/Infinity_Set_A__0580_Paper2__Mark_Scheme.pdf"
+          },
+          {
+            title: "Infinity Set B",
+            topics: "Indices · Vectors · Percentages · Inequalities · Factorising · Simultaneous equations · Mensuration · Averages · Scale drawing & bearings · Inverse proportion · Recurring decimals · Coordinate geometry · Sequences · Algebraic fractions · Cumulative frequency · Transformations · Circle theorems · Probability · Rearranging formulae · Tangents to a curve · Differentiation",
+            marks: 100,
+            qp: "papers/0580/Infinity_Set_B__0580_Paper2__QP.pdf",
+            ms: "papers/0580/Infinity_Set_B__0580_Paper2__Mark_Scheme.pdf"
           }
         ],
         bonus: [
