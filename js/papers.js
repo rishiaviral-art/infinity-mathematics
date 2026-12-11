@@ -35,6 +35,13 @@ const CATALOG = [
             marks: 100,
             qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__QP.pdf",
             ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__Mark_Scheme.pdf"
+          },
+          {
+            title: "Advanced Set B",
+            topics: "Standard form & surds · Indices · Expanding & factorising · Index equations · Percentages · Ratio · Rearranging · Simultaneous equations · Inequalities · Sequences · Proportion · Bounds · Algebraic fractions · Similar shapes · Mensuration · Differentiation · Probability · Vectors · Functions",
+            marks: 100,
+            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__Set_B__QP.pdf",
+            ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__Set_B__Mark_Scheme.pdf"
           }
         ]
       },
