@@ -351,14 +351,9 @@ function papersHTML(papers) {
   return html;
 }
 
-function topicSheetsHTML(sheets) {
-  let body;
-  if (!sheets || sheets.length === 0) {
-    body = `<p class="lane-empty">Topic sheets are being added — check back soon.</p>`;
-  } else {
-    body = `<div class="card-grid">${sheets.map(s => {
-      const chip = s.marks ? `<span class="marks-chip">${s.marks} marks</span>` : "";
-      return `
+function topicCardHTML(s) {
+  const chip = s.marks ? `<span class="marks-chip">${s.marks} marks</span>` : "";
+  return `
       <div class="paper-card topic-card">
         <div class="card-top"><h4>${s.title}</h4>${chip}</div>
         <p class="card-topics">${s.topics || ""}</p>
@@ -367,7 +362,22 @@ function topicSheetsHTML(sheets) {
           ${s.ms ? `<a class="ms-btn" href="${s.ms}" target="_blank" rel="noopener" download>Mark scheme</a>` : ""}
         </div>
       </div>`;
-    }).join("")}</div>`;
+}
+
+function topicSheetsHTML(sheets) {
+  let body;
+  if (!sheets || sheets.length === 0) {
+    body = `<p class="lane-empty">Topic sheets are being added — check back soon.</p>`;
+  } else {
+    const options = sheets.map((s, i) => `<option value="${i}">${s.title}</option>`).join("");
+    body = `<div class="topic-picker">
+        <label class="topic-select-label" for="topic-select">Choose a topic</label>
+        <div class="topic-select-wrap">
+          <select id="topic-select" class="topic-select">${options}</select>
+        </div>
+        <span class="topic-count">${sheets.length} topics</span>
+      </div>
+      <div class="topic-result" aria-live="polite">${topicCardHTML(sheets[0])}</div>`;
   }
   return `<div class="paper-panel topic-sheets-panel">
       <div class="paper-head">
@@ -475,6 +485,13 @@ function renderCatalogue() {
   courseRow.addEventListener("click", e => {
     const t = e.target.closest(".course-tab");
     if (t) pickCourse(t);
+  });
+  stage.addEventListener("change", e => {
+    if (!e.target.matches(".topic-select")) return;
+    const course = CATALOG.find(c => c.id === courseId);
+    const sheet = course && course.topicSheets ? course.topicSheets[+e.target.value] : null;
+    const out = stage.querySelector(".topic-result");
+    if (sheet && out) out.innerHTML = topicCardHTML(sheet);
   });
   boardRow.addEventListener("keydown", e => arrowNav(e, ".board-tab", pickBoard));
   courseRow.addEventListener("keydown", e => arrowNav(e, ".course-tab", pickCourse));
