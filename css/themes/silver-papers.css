@@ -1,0 +1,16 @@
+/* Silver theme for the resources page: Apple system font, soft grey, navy and blue */
+:root{--charcoal:#1d1d1f;--off-white:#f5f5f7;--gold:#0071e3;--light-gray:#d2d2d7;--text-gray:#6e6e73}
+body,h1,h2,h3,h4,p,a,span,button,select,input,label,strong,em,li{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Inter,system-ui,sans-serif!important}
+body{-webkit-font-smoothing:antialiased;font-weight:400;background:#f5f5f7;color:#1d1d1f}
+h1,h2,h3,h4{font-weight:600!important;letter-spacing:-.02em;color:#1d2a44}
+#header{background:rgba(245,245,247,.85);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid #d2d2d7}
+#header h1{color:#1d2a44;letter-spacing:-.02em}
+#header p,.site-nav a{color:#6e6e73}
+#splash{background:#f5f5f7;color:#1d2a44}
+.board-tab,.paper-card,.bonus-banner,.paper-panel{border-radius:16px}
+.course-tab{border-radius:12px}
+.dl-btn,.ms-btn,.cta-button{border-radius:980px}
+#papers-footer{background:#e8e8ed;color:#6e6e73}
+.board-tab.active{background:rgba(0,113,227,.06)}
+.booklets-panel{background:#fff}
+.course-tab.active,.panel-status.ready{background:rgba(0,113,227,.07)}
