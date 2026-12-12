@@ -1246,3 +1246,23 @@ body {
     .bonus-intro h3 { font-size: 1.75rem; }
     .bonus-cols { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Non-calculator sets panel */
+.noncalc-note {
+    margin: 0.2rem 0 1rem;
+    font-size: 0.9rem;
+    color: var(--text-gray);
+    line-height: 1.5;
+}
+.nc-badge {
+    display: inline-block;
+    margin-right: 0.5rem;
+    padding: 0.15rem 0.6rem;
+    border: 1px solid var(--charcoal);
+    border-radius: 999px;
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--charcoal);
+    background: #fff;
+}

@@ -19,6 +19,339 @@ const BOARDS = [
   { id: "ib", name: "IB", sub: "Diploma Programme" }
 ];
 
+/* Non-calculator sets: a separate panel per course (see noncalcHTML). */
+const NONCALC = {
+  "igcse-0580": {
+    "paper": "Paper 2",
+    "sheets": [
+      {
+        "title": "Algebra and equations",
+        "topics": "Expanding and factorising · Algebraic fractions · Changing the subject · Linear, simultaneous and quadratic equations · Inequalities and regions · Sequences and variation · Functions",
+        "marks": 50,
+        "qp": "papers/0580/Infinity_NonCalc__0580__Algebra_and_equations__QP.pdf",
+        "ms": "papers/0580/Infinity_NonCalc__0580__Algebra_and_equations__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Geometry and mensuration",
+        "topics": "Angles in polygons and parallel lines · Circle theorems · Bearings and constructions · Similarity · Arcs and sectors in terms of π · Surface area and volume",
+        "marks": 50,
+        "qp": "papers/0580/Infinity_NonCalc__0580__Geometry_and_mensuration__QP.pdf",
+        "ms": "papers/0580/Infinity_NonCalc__0580__Geometry_and_mensuration__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Graphs and coordinate geometry",
+        "topics": "Straight lines · Parallel and perpendicular lines · Recognising graphs · Solving equations graphically · Travel graphs · Differentiation and turning points · Sketching curves",
+        "marks": 50,
+        "qp": "papers/0580/Infinity_NonCalc__0580__Graphs_and_coordinate_geometry__QP.pdf",
+        "ms": "papers/0580/Infinity_NonCalc__0580__Graphs_and_coordinate_geometry__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Number",
+        "topics": "Fractions and decimals · Primes, HCF and LCM · Indices and standard form · Surds · Bounds · Ratio and percentages",
+        "marks": 50,
+        "qp": "papers/0580/Infinity_NonCalc__0580__Number__QP.pdf",
+        "ms": "papers/0580/Infinity_NonCalc__0580__Number__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Probability and statistics",
+        "topics": "Averages from tables · Stem-and-leaf and quartiles · Scatter diagrams · Histograms and cumulative frequency · Venn diagrams and set notation · Tree diagrams and conditional probability",
+        "marks": 50,
+        "qp": "papers/0580/Infinity_NonCalc__0580__Probability_and_statistics__QP.pdf",
+        "ms": "papers/0580/Infinity_NonCalc__0580__Probability_and_statistics__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Trigonometry, transformations and vectors",
+        "topics": "Exact trigonometric values · Sine and cosine rules · Area ½ab sin C · Trigonometric graphs · Transformations · Column vectors and vector geometry",
+        "marks": 50,
+        "qp": "papers/0580/Infinity_NonCalc__0580__Trigonometry_transformations_and_vectors__QP.pdf",
+        "ms": "papers/0580/Infinity_NonCalc__0580__Trigonometry_transformations_and_vectors__Mark_Scheme.pdf"
+      }
+    ]
+  },
+  "igcse-0606": {
+    "paper": "Paper 1",
+    "sheets": [
+      {
+        "title": "Series, permutations and straight-line graphs",
+        "topics": "Arithmetic and geometric progressions · Sum to infinity · Permutations · Combinations · Straight-line graphs · Linear form · Areas from coordinates",
+        "marks": 50,
+        "qp": "papers/0606/Infinity_NonCalc__0606__Series_permutations_and_straight-line_graphs__QP.pdf",
+        "ms": "papers/0606/Infinity_NonCalc__0606__Series_permutations_and_straight-line_graphs__Mark_Scheme.pdf",
+        "group": "New non-calculator sheets"
+      },
+      {
+        "title": "Trigonometry and circular measure",
+        "topics": "Exact values · Identities · Trigonometric equations · Graphs of a sin bx + c · Arcs and sectors · Segments",
+        "marks": 50,
+        "qp": "papers/0606/Infinity_NonCalc__0606__Trigonometry_and_circular_measure__QP.pdf",
+        "ms": "papers/0606/Infinity_NonCalc__0606__Trigonometry_and_circular_measure__Mark_Scheme.pdf",
+        "group": "New non-calculator sheets"
+      },
+      {
+        "title": "Vectors and kinematics",
+        "topics": "Magnitude and unit vectors · Position vectors and ratios · Vector geometry · Relative position · Kinematics with calculus",
+        "marks": 50,
+        "qp": "papers/0606/Infinity_NonCalc__0606__Vectors_and_kinematics__QP.pdf",
+        "ms": "papers/0606/Infinity_NonCalc__0606__Vectors_and_kinematics__Mark_Scheme.pdf",
+        "group": "New non-calculator sheets"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Binomial expansion",
+        "topics": "Expanding (a + b)^n · General term · Coefficient of a power · Term independent of x · Products of expansions · Unknown n or constant",
+        "marks": 50,
+        "qp": "papers/0606/Infinity_Topic__0606__Binomial_expansion__QP.pdf",
+        "ms": "papers/0606/Infinity_Topic__0606__Binomial_expansion__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Coordinate geometry of the circle",
+        "topics": "Equation of a circle · Centre and radius · Tangents · Line meets circle · Chords · Two circles",
+        "marks": 50,
+        "qp": "papers/0606/Infinity_Topic__0606__Coordinate_geometry_of_the_circle__QP.pdf",
+        "ms": "papers/0606/Infinity_Topic__0606__Coordinate_geometry_of_the_circle__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Differentiation",
+        "topics": "Standard derivatives · Chain, product and quotient rules · Tangents and normals · Stationary points · Rates of change · Small increments · Maxima and minima",
+        "marks": 50,
+        "qp": "papers/0606/Infinity_Topic__0606__Differentiation__QP.pdf",
+        "ms": "papers/0606/Infinity_Topic__0606__Differentiation__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Equations, inequalities and graphs",
+        "topics": "Modulus equations · Modulus inequalities · Substitution to a quadratic · Cubic graphs and their moduli · Cubic inequalities · Simultaneous equations",
+        "marks": 50,
+        "qp": "papers/0606/Infinity_Topic__0606__Equations_inequalities_and_graphs__QP.pdf",
+        "ms": "papers/0606/Infinity_Topic__0606__Equations_inequalities_and_graphs__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Functions",
+        "topics": "Domain and range · Composite functions · Inverse functions · Modulus graphs · Restricted domains · Reflection in y = x",
+        "marks": 50,
+        "qp": "papers/0606/Infinity_Topic__0606__Functions__QP.pdf",
+        "ms": "papers/0606/Infinity_Topic__0606__Functions__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Integration",
+        "topics": "Indefinite integrals · Finding a curve from its gradient · Differentiate then integrate · Definite integrals · Area under a curve · Area between a curve and a line",
+        "marks": 50,
+        "qp": "papers/0606/Infinity_Topic__0606__Integration__QP.pdf",
+        "ms": "papers/0606/Infinity_Topic__0606__Integration__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Logarithms and exponentials",
+        "topics": "Laws of logarithms · Change of base · Exponential equations · Logarithmic equations · Graphs of exponential and logarithmic functions",
+        "marks": 50,
+        "qp": "papers/0606/Infinity_Topic__0606__Logarithms_and_exponentials__QP.pdf",
+        "ms": "papers/0606/Infinity_Topic__0606__Logarithms_and_exponentials__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Polynomials",
+        "topics": "Remainder theorem · Factor theorem · Unknown coefficients · Algebraic division · Factorising cubics · Solving cubic equations",
+        "marks": 50,
+        "qp": "papers/0606/Infinity_Topic__0606__Polynomials__QP.pdf",
+        "ms": "papers/0606/Infinity_Topic__0606__Polynomials__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Quadratic functions",
+        "topics": "Completing the square · Maximum and minimum · Sketching and range · Discriminant · Line and curve · Quadratic inequalities",
+        "marks": 50,
+        "qp": "papers/0606/Infinity_Topic__0606__Quadratic_functions__QP.pdf",
+        "ms": "papers/0606/Infinity_Topic__0606__Quadratic_functions__Mark_Scheme.pdf"
+      }
+    ]
+  },
+  "igcse-0607": {
+    "paper": "Paper 2",
+    "sheets": [
+      {
+        "title": "Mensuration and trigonometry",
+        "topics": "Arcs, sectors and segments · Areas and volumes in terms of π · Similar shapes · Exact trigonometric values · Sine and cosine rules · Trigonometric graphs and equations",
+        "marks": 50,
+        "qp": "papers/0607/Infinity_NonCalc__0607__Mensuration_and_trigonometry__QP.pdf",
+        "ms": "papers/0607/Infinity_NonCalc__0607__Mensuration_and_trigonometry__Mark_Scheme.pdf",
+        "group": "New non-calculator sheets"
+      },
+      {
+        "title": "Percentages, proportion and variation",
+        "topics": "Percentages and reverse percentages · Ratio and scales · Rates and travel graphs · Simple and compound interest · Direct and inverse variation · Exponential growth and decay",
+        "marks": 50,
+        "qp": "papers/0607/Infinity_NonCalc__0607__Percentages_proportion_and_variation__QP.pdf",
+        "ms": "papers/0607/Infinity_NonCalc__0607__Percentages_proportion_and_variation__Mark_Scheme.pdf",
+        "group": "New non-calculator sheets"
+      },
+      {
+        "title": "Statistics",
+        "topics": "Averages and range · Grouped data and frequency polygons · Stem-and-leaf and box plots · Histograms · Cumulative frequency · Scatter diagrams and correlation",
+        "marks": 50,
+        "qp": "papers/0607/Infinity_NonCalc__0607__Statistics__QP.pdf",
+        "ms": "papers/0607/Infinity_NonCalc__0607__Statistics__Mark_Scheme.pdf",
+        "group": "New non-calculator sheets"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Algebraic manipulation",
+        "topics": "Expanding brackets · Factorising · Cubics with a given factor · Algebraic fractions · Indices · Changing the subject",
+        "marks": 50,
+        "qp": "papers/0607/Infinity_Topic__0607__Algebraic_manipulation__QP.pdf",
+        "ms": "papers/0607/Infinity_Topic__0607__Algebraic_manipulation__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Coordinate geometry",
+        "topics": "Length and midpoint · Gradient · Equations of lines · Parallel and perpendicular lines · Perpendicular bisectors · Areas from coordinates",
+        "marks": 50,
+        "qp": "papers/0607/Infinity_Topic__0607__Coordinate_geometry__QP.pdf",
+        "ms": "papers/0607/Infinity_Topic__0607__Coordinate_geometry__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Equations and inequalities",
+        "topics": "Linear and fractional equations · Simultaneous equations · Quadratic equations · Forming equations · Linear and quadratic inequalities · Regions",
+        "marks": 50,
+        "qp": "papers/0607/Infinity_Topic__0607__Equations_and_inequalities__QP.pdf",
+        "ms": "papers/0607/Infinity_Topic__0607__Equations_and_inequalities__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Functions",
+        "topics": "Function notation · Domain and range · Composite functions · Inverse functions · Quadratic functions · Logarithms",
+        "marks": 50,
+        "qp": "papers/0607/Infinity_Topic__0607__Functions__QP.pdf",
+        "ms": "papers/0607/Infinity_Topic__0607__Functions__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Geometry",
+        "topics": "Angle facts · Polygons · Symmetry · Congruence · Similarity and scale factors · Circle theorems",
+        "marks": 50,
+        "qp": "papers/0607/Infinity_Topic__0607__Geometry__QP.pdf",
+        "ms": "papers/0607/Infinity_Topic__0607__Geometry__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Number",
+        "topics": "Types of number · Primes, HCF and LCM · Recurring decimals · Indices · Standard form · Bounds · Surds",
+        "marks": 50,
+        "qp": "papers/0607/Infinity_Topic__0607__Number__QP.pdf",
+        "ms": "papers/0607/Infinity_Topic__0607__Number__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Probability and sets",
+        "topics": "Set notation · Venn diagrams · Relative and expected frequency · Sample spaces · Tree diagrams · Mutually exclusive and independent events",
+        "marks": 50,
+        "qp": "papers/0607/Infinity_Topic__0607__Probability_and_sets__QP.pdf",
+        "ms": "papers/0607/Infinity_Topic__0607__Probability_and_sets__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Sequences",
+        "topics": "Term-to-term rules · Linear nth term · Patterns from diagrams · Quadratic sequences · Cubic sequences · Exponential sequences",
+        "marks": 50,
+        "qp": "papers/0607/Infinity_Topic__0607__Sequences__QP.pdf",
+        "ms": "papers/0607/Infinity_Topic__0607__Sequences__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
+        "title": "Transformations and vectors",
+        "topics": "Reflections and rotations · Enlargement · Translation · Combined and inverse transformations · Column vectors and magnitude · Vector geometry",
+        "marks": 50,
+        "qp": "papers/0607/Infinity_Topic__0607__Transformations_and_vectors__QP.pdf",
+        "ms": "papers/0607/Infinity_Topic__0607__Transformations_and_vectors__Mark_Scheme.pdf"
+      }
+    ]
+  },
+  "ib-aa-sl": {
+    "paper": "Paper 1",
+    "sheets": [
+      {
+        "title": "Calculus",
+        "topics": "Chain, product and quotient rules · Tangents and normals · Stationary points · Integration by inspection · Areas · Kinematics",
+        "marks": 50,
+        "qp": "papers/ib-aa-sl/Infinity_NonCalc__IB_AA_SL__Calculus__QP.pdf",
+        "ms": "papers/ib-aa-sl/Infinity_NonCalc__IB_AA_SL__Calculus__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Functions",
+        "topics": "Domain and range · Composite and inverse functions · Quadratics and the discriminant · Rational functions and asymptotes · Transformations · Exponential and logarithmic graphs",
+        "marks": 50,
+        "qp": "papers/ib-aa-sl/Infinity_NonCalc__IB_AA_SL__Functions__QP.pdf",
+        "ms": "papers/ib-aa-sl/Infinity_NonCalc__IB_AA_SL__Functions__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Geometry and trigonometry",
+        "topics": "3D solids · Sine and cosine rules · Radians, arcs and sectors · Unit circle and exact values · Double angle identities · Trigonometric equations · Circular function graphs",
+        "marks": 50,
+        "qp": "papers/ib-aa-sl/Infinity_NonCalc__IB_AA_SL__Geometry_and_trigonometry__QP.pdf",
+        "ms": "papers/ib-aa-sl/Infinity_NonCalc__IB_AA_SL__Geometry_and_trigonometry__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Number and algebra",
+        "topics": "Arithmetic and geometric sequences · Sigma notation · Exponents and logarithms · Binomial expansion · Proof",
+        "marks": 50,
+        "qp": "papers/ib-aa-sl/Infinity_NonCalc__IB_AA_SL__Number_and_algebra__QP.pdf",
+        "ms": "papers/ib-aa-sl/Infinity_NonCalc__IB_AA_SL__Number_and_algebra__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Statistics and probability",
+        "topics": "Summary statistics · Box plots and cumulative frequency · Venn and tree diagrams · Conditional probability and independence · Discrete random variables · Binomial distribution · Normal distribution",
+        "marks": 50,
+        "qp": "papers/ib-aa-sl/Infinity_NonCalc__IB_AA_SL__Statistics_and_probability__QP.pdf",
+        "ms": "papers/ib-aa-sl/Infinity_NonCalc__IB_AA_SL__Statistics_and_probability__Mark_Scheme.pdf"
+      }
+    ]
+  },
+  "ib-aa-hl": {
+    "paper": "Paper 1",
+    "sheets": [
+      {
+        "title": "Calculus",
+        "topics": "First principles and L'Hôpital's rule · Implicit differentiation and related rates · Integration by parts and substitution · Volumes of revolution · Maclaurin series · Differential equations",
+        "marks": 50,
+        "qp": "papers/ib-aa-hl/Infinity_NonCalc__IB_AA_HL__Calculus__QP.pdf",
+        "ms": "papers/ib-aa-hl/Infinity_NonCalc__IB_AA_HL__Calculus__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Functions",
+        "topics": "Composite and inverse functions · Polynomial roots and the factor theorem · Odd functions and transformations · Logarithmic functions · Modulus and reciprocal graphs · Inequalities",
+        "marks": 50,
+        "qp": "papers/ib-aa-hl/Infinity_NonCalc__IB_AA_HL__Functions__QP.pdf",
+        "ms": "papers/ib-aa-hl/Infinity_NonCalc__IB_AA_HL__Functions__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Geometry and trigonometry",
+        "topics": "Sectors and radians · Cosine rule with surds · Double angle and compound angle identities · Reciprocal and inverse trig functions · Trigonometric equations · Vectors: lines and planes",
+        "marks": 50,
+        "qp": "papers/ib-aa-hl/Infinity_NonCalc__IB_AA_HL__Geometry_and_trigonometry__QP.pdf",
+        "ms": "papers/ib-aa-hl/Infinity_NonCalc__IB_AA_HL__Geometry_and_trigonometry__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Number and algebra",
+        "topics": "Sequences and systems of equations · Binomial theorem · Counting principles · Proof by induction and contradiction · Partial fractions and logarithms · Complex numbers and De Moivre's theorem",
+        "marks": 50,
+        "qp": "papers/ib-aa-hl/Infinity_NonCalc__IB_AA_HL__Number_and_algebra__QP.pdf",
+        "ms": "papers/ib-aa-hl/Infinity_NonCalc__IB_AA_HL__Number_and_algebra__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Statistics and probability",
+        "topics": "Venn diagrams and conditional probability · Bayes' theorem · Discrete random variables · Expectation algebra · Binomial distribution · Continuous random variables",
+        "marks": 50,
+        "qp": "papers/ib-aa-hl/Infinity_NonCalc__IB_AA_HL__Statistics_and_probability__QP.pdf",
+        "ms": "papers/ib-aa-hl/Infinity_NonCalc__IB_AA_HL__Statistics_and_probability__Mark_Scheme.pdf"
+      }
+    ]
+  }
+};
+
 const IB_EXTRAS = {
   "ib-aa-sl": {
     "booklet": "papers/ib-aa-sl/Infinity_IB_AA_SL_Formula_Booklet.pdf",
@@ -799,6 +1132,38 @@ function topicSheetsHTML(sheets, step, meta) {
     </div>`;
 }
 
+function noncalcHTML(course, step) {
+  const nc = NONCALC[course.id];
+  if (!nc || !nc.sheets.length) return "";
+  const sheets = nc.sheets;
+  let options = "", open = null;
+  sheets.forEach((s, i) => {
+    if (s.group && s.group !== open) {
+      if (open) options += `</optgroup>`;
+      options += `<optgroup label="${s.group}">`;
+      open = s.group;
+    }
+    options += `<option value="${i}">${s.title}</option>`;
+  });
+  if (open) options += `</optgroup>`;
+  return `<div class="paper-panel topic-sheets-panel noncalc-panel">
+      <div class="paper-head">
+        <span class="step-mark" aria-hidden="true">${step}</span>
+        <h3>Non-calculator sets</h3>
+        <span class="paper-meta">No calculator · 1 hour · 50 marks each</span>
+      </div>
+      <p class="noncalc-note"><span class="nc-badge">No calculator</span> Practice for ${nc.paper}: every question on these sheets is done without a calculator.</p>
+      <div class="topic-picker">
+        <label class="topic-select-label" for="nc-select">Choose a sheet</label>
+        <div class="topic-select-wrap">
+          <select id="nc-select" class="topic-select nc-select">${options}</select>
+        </div>
+        <span class="topic-count">${sheets.length} sheets</span>
+      </div>
+      <div class="topic-result nc-result" aria-live="polite">${topicCardHTML(sheets[0])}</div>
+    </div>`;
+}
+
 function panelHTML(course) {
   const liveCount = courseLiveCount(course);
   const status = liveCount > 0
@@ -817,6 +1182,7 @@ function panelHTML(course) {
       ${papersHTML(course.papers)}
       ${bonusHTML(course.papers)}
       ${topicSheetsHTML(course.topicSheets, bonusHTML(course.papers) ? 4 : 3, course.topicMeta)}
+      ${noncalcHTML(course, bonusHTML(course.papers) ? 5 : 4)}
     </div>`;
 }
 
@@ -899,10 +1265,17 @@ function renderCatalogue() {
     if (t) pickCourse(t);
   });
   stage.addEventListener("change", e => {
+    if (e.target.matches(".nc-select")) {
+      const nc = NONCALC[courseId];
+      const s = nc ? nc.sheets[+e.target.value] : null;
+      const o = stage.querySelector(".nc-result");
+      if (s && o) o.innerHTML = topicCardHTML(s);
+      return;
+    }
     if (!e.target.matches(".topic-select")) return;
     const course = CATALOG.find(c => c.id === courseId);
     const sheet = course && course.topicSheets ? course.topicSheets[+e.target.value] : null;
-    const out = stage.querySelector(".topic-result");
+    const out = stage.querySelector(".topic-result:not(.nc-result)");
     if (sheet && out) out.innerHTML = topicCardHTML(sheet);
   });
   boardRow.addEventListener("keydown", e => arrowNav(e, ".board-tab", pickBoard));
