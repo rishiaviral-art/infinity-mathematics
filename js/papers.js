@@ -58,7 +58,29 @@ const IB_EXTRAS = {
         "qp": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Statistics_and_probability__QP.pdf",
         "ms": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Statistics_and_probability__Mark_Scheme.pdf"
       }
-    ]
+    ],
+    "papers": {
+      "1": {
+        "meta": "Non-calculator · 1 hour 30 minutes · 80 marks",
+        "set": {
+          "title": "Infinity Set A",
+          "topics": "Number and algebra · Functions · Geometry and trigonometry · Statistics and probability · Calculus",
+          "marks": 80,
+          "qp": "papers/ib-aa-sl/Infinity_Set_A__IB_AA_SL_Paper1__QP.pdf",
+          "ms": "papers/ib-aa-sl/Infinity_Set_A__IB_AA_SL_Paper1__Mark_Scheme.pdf"
+        }
+      },
+      "2": {
+        "meta": "Calculator · 1 hour 30 minutes · 80 marks",
+        "set": {
+          "title": "Infinity Set A",
+          "topics": "Number and algebra · Functions · Geometry and trigonometry · Statistics and probability · Calculus",
+          "marks": 80,
+          "qp": "papers/ib-aa-sl/Infinity_Set_A__IB_AA_SL_Paper2__QP.pdf",
+          "ms": "papers/ib-aa-sl/Infinity_Set_A__IB_AA_SL_Paper2__Mark_Scheme.pdf"
+        }
+      }
+    }
   },
   "ib-aa-hl": {
     "booklet": "papers/ib-aa-hl/Infinity_IB_AA_HL_Formula_Booklet.pdf",
@@ -98,7 +120,39 @@ const IB_EXTRAS = {
         "qp": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Statistics_and_probability__QP.pdf",
         "ms": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Statistics_and_probability__Mark_Scheme.pdf"
       }
-    ]
+    ],
+    "papers": {
+      "1": {
+        "meta": "Non-calculator · 2 hours · 110 marks",
+        "set": {
+          "title": "Infinity Set A",
+          "topics": "Vectors and planes · Complex numbers · Differential equations and Maclaurin series · Proof by induction · Counting and binomial theorem · Calculus",
+          "marks": 110,
+          "qp": "papers/ib-aa-hl/Infinity_Set_A__IB_AA_HL_Paper1__QP.pdf",
+          "ms": "papers/ib-aa-hl/Infinity_Set_A__IB_AA_HL_Paper1__Mark_Scheme.pdf"
+        }
+      },
+      "2": {
+        "meta": "Calculator · 2 hours · 110 marks",
+        "set": {
+          "title": "Infinity Set A",
+          "topics": "Statistics and probability · Trigonometry and periodic models · Vectors, lines and planes · Calculus and volumes of revolution · Differential equations and Euler's method · Complex numbers",
+          "marks": 110,
+          "qp": "papers/ib-aa-hl/Infinity_Set_A__IB_AA_HL_Paper2__QP.pdf",
+          "ms": "papers/ib-aa-hl/Infinity_Set_A__IB_AA_HL_Paper2__Mark_Scheme.pdf"
+        }
+      },
+      "3": {
+        "meta": "Calculator · 1 hour · 55 marks",
+        "set": {
+          "title": "Infinity Set A",
+          "topics": "Integration and reduction formulae · Inequalities and limits · Proof by induction · Infinite series · Complex numbers and roots of unity · Polynomials",
+          "marks": 55,
+          "qp": "papers/ib-aa-hl/Infinity_Set_A__IB_AA_HL_Paper3__QP.pdf",
+          "ms": "papers/ib-aa-hl/Infinity_Set_A__IB_AA_HL_Paper3__Mark_Scheme.pdf"
+        }
+      }
+    }
   },
   "ib-ai-sl": {
     "booklet": "papers/ib-ai-sl/Infinity_IB_AI_SL_Formula_Booklet.pdf",
@@ -138,7 +192,29 @@ const IB_EXTRAS = {
         "qp": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Statistics_and_probability__QP.pdf",
         "ms": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Statistics_and_probability__Mark_Scheme.pdf"
       }
-    ]
+    ],
+    "papers": {
+      "1": {
+        "meta": "Calculator · 1 hour 30 minutes · 80 marks",
+        "set": {
+          "title": "Infinity Set A",
+          "topics": "Number and financial maths · Functions and models · Geometry, bearings and Voronoi diagrams · Statistics and probability · Calculus",
+          "marks": 80,
+          "qp": "papers/ib-ai-sl/Infinity_Set_A__IB_AI_SL_Paper1__QP.pdf",
+          "ms": "papers/ib-ai-sl/Infinity_Set_A__IB_AI_SL_Paper1__Mark_Scheme.pdf"
+        }
+      },
+      "2": {
+        "meta": "Calculator · 1 hour 30 minutes · 80 marks",
+        "set": {
+          "title": "Infinity Set A",
+          "topics": "Bivariate statistics and the t-test · Chi-squared test, normal and binomial distributions · Voronoi diagrams and trigonometry · Financial mathematics · Modelling with functions · Differentiation and integration",
+          "marks": 80,
+          "qp": "papers/ib-ai-sl/Infinity_Set_A__IB_AI_SL_Paper2__QP.pdf",
+          "ms": "papers/ib-ai-sl/Infinity_Set_A__IB_AI_SL_Paper2__Mark_Scheme.pdf"
+        }
+      }
+    }
   },
   "ib-ai-hl": {
     "booklet": "papers/ib-ai-hl/Infinity_IB_AI_HL_Formula_Booklet.pdf",
@@ -178,7 +254,39 @@ const IB_EXTRAS = {
         "qp": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Statistics_and_probability__QP.pdf",
         "ms": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Statistics_and_probability__Mark_Scheme.pdf"
       }
-    ]
+    ],
+    "papers": {
+      "1": {
+        "meta": "Calculator · 2 hours · 110 marks",
+        "set": {
+          "title": "Infinity Set A",
+          "topics": "Number and algebra (finance, complex numbers, matrices and eigenvalues) · Functions and logistic models · Geometry, vectors, Voronoi diagrams and graph theory · Statistics, Markov chains and hypothesis tests · Calculus, slope fields and Euler's method",
+          "marks": 110,
+          "qp": "papers/ib-ai-hl/Infinity_Set_A__IB_AI_HL_Paper1__QP.pdf",
+          "ms": "papers/ib-ai-hl/Infinity_Set_A__IB_AI_HL_Paper1__Mark_Scheme.pdf"
+        }
+      },
+      "2": {
+        "meta": "Calculator · 2 hours · 110 marks",
+        "set": {
+          "title": "Infinity Set A",
+          "topics": "Financial mathematics and amortisation · Poisson distribution and hypothesis testing · Vectors in three dimensions · Differential equations and modelling · Graph theory · Markov chains",
+          "marks": 110,
+          "qp": "papers/ib-ai-hl/Infinity_Set_A__IB_AI_HL_Paper2__QP.pdf",
+          "ms": "papers/ib-ai-hl/Infinity_Set_A__IB_AI_HL_Paper2__Mark_Scheme.pdf"
+        }
+      },
+      "3": {
+        "meta": "Calculator · 1 hour · 55 marks",
+        "set": {
+          "title": "Infinity Set A",
+          "topics": "Exponential and logistic models · Differential equations and Euler's method · Coupled systems and trajectories · Non-linear regression and SS_res · Spearman's rank correlation · t-test and chi-squared goodness of fit",
+          "marks": 55,
+          "qp": "papers/ib-ai-hl/Infinity_Set_A__IB_AI_HL_Paper3__QP.pdf",
+          "ms": "papers/ib-ai-hl/Infinity_Set_A__IB_AI_HL_Paper3__Mark_Scheme.pdf"
+        }
+      }
+    }
   }
 };
 
@@ -492,11 +600,13 @@ const CATALOG = [
   },
   ...["AA HL", "AA SL", "AI HL", "AI SL"].map(c => {
     const aa = c.startsWith("AA"), hl = c.endsWith("HL");
+    const ex = (IB_EXTRAS["ib-" + c.replace(" ", "-").toLowerCase()] || {}).papers || {};
+    const pp = n => ex[n] ? { meta: ex[n].meta, sample: [ex[n].set] } : null;
     const papers = [
-      { name: "Paper 1", meta: aa ? "Non-calculator" : "Calculator", note: "", sample: [], bonus: [] },
-      { name: "Paper 2", meta: "Calculator", note: "", sample: [], bonus: [] }
+      { name: "Paper 1", meta: (pp(1) || {}).meta || (aa ? "Non-calculator" : "Calculator"), note: "", sample: (pp(1) || {}).sample || [], bonus: [] },
+      { name: "Paper 2", meta: (pp(2) || {}).meta || "Calculator", note: "", sample: (pp(2) || {}).sample || [], bonus: [] }
     ];
-    if (hl) papers.push({ name: "Paper 3", meta: "HL only · Calculator", note: "Extended problem solving.", sample: [], bonus: [] });
+    if (hl) papers.push({ name: "Paper 3", meta: "HL only · " + ((pp(3) || {}).meta || "Calculator"), note: "Extended problem solving.", sample: (pp(3) || {}).sample || [], bonus: [] });
     return {
       id: "ib-" + c.replace(" ", "-").toLowerCase(),
       course: "IB Mathematics " + c,
