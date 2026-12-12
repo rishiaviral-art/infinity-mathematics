@@ -28,7 +28,8 @@ function getFormData() {
         email: document.getElementById("email").value.trim(),
         school: document.getElementById("school").value.trim(),
         board: document.getElementById("board").value,
-        year: document.getElementById("year").value
+        year: document.getElementById("year").value,
+        term: document.getElementById("term").value
     };
 }
 
@@ -93,7 +94,7 @@ form.addEventListener("submit", async function(e){
 
     const data = getFormData();
 
-    if(!data.name || !data.phone || !data.school || !data.board || !data.year){
+    if(!data.name || !data.phone || !data.school || !data.board || !data.year || !data.term){
         showMessage("Please fill all required fields.", "error");
         return;
     }
@@ -108,11 +109,15 @@ form.addEventListener("submit", async function(e){
 
     try {
 
+        // The sign-up sheet has no academic-year column yet, so the year
+        // also rides in the "Year group" column, e.g. "11 (2027-2028)".
+        const payload = Object.assign({}, data, { year: data.year + " (" + data.term + ")" });
+
         const res = await fetch(
             "https://script.google.com/macros/s/AKfycbyNBuBRcmQiWkbkmMmFJHz44MPk5JpwadJj7SPNqJfW_hCORbduAzzAbpd-WqF6lle3tw/exec",
             {
                 method: "POST",
-                body: JSON.stringify(data)
+                body: JSON.stringify(payload)
             }
         );
 
