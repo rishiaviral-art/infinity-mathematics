@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.12/build/css/intlTelInput.css">
-<link rel="stylesheet" href="css/home.css?v=10">
+<link rel="stylesheet" href="css/home.css?v=11">
 </head>
 <body>
 
@@ -50,14 +50,6 @@
  </div>
 </section>
 
-<div class="strip">
- <div class="wrap">
-  <div class="stat"><b>60</b><span>students a year, by design</span></div>
-  <div class="stat"><b>B.Tech</b><span>engineer by training</span></div>
-  <div class="stat"><b>IB · IGCSE</b><span>and A Level</span></div>
- </div>
-</div>
-
 <section id="about">
  <div class="wrap about">
   <div class="photo">
@@ -90,9 +82,11 @@
 <section id="wall" class="wall">
  <div class="wrap">
   <div class="sec-head"><h2>The handprint wall</h2><p>Students leave their handprint and a note on the wall at Infinity. It has been filling up for years.</p><div class="rule"></div></div>
-  <div class="wall-grid">
-   <img src="assets/banner-group.jpeg" alt="Infinity students together in front of the handprint wall" loading="lazy">
-   <img src="assets/banner-five.jpeg" alt="Five Infinity students in front of the handprint wall" loading="lazy">
+ </div>
+ <div class="wall-reel">
+  <div class="wall-track">
+   <img src="assets/banner-group.jpeg" alt="Infinity students together in front of the handprint wall"><img src="assets/banner-five.jpeg" alt="Five Infinity students in front of the handprint wall"><img src="assets/banner-group.jpeg" alt=""><img src="assets/banner-five.jpeg" alt="">
+   <span aria-hidden="true" style="display:contents"><img src="assets/banner-group.jpeg" alt=""><img src="assets/banner-five.jpeg" alt=""><img src="assets/banner-group.jpeg" alt=""><img src="assets/banner-five.jpeg" alt=""></span>
   </div>
  </div>
 </section>
@@ -140,25 +134,6 @@
  </div>
 </div>
 
-<section id="insta">
- <div class="wrap insta">
-  <div>
-   <div class="eyebrow" style="margin-bottom:10px">On Instagram</div>
-   <h2><a href="https://www.instagram.com/infinity_aviral/" target="_blank" rel="noopener">@infinity_aviral</a></h2>
-   <p>A look at what we're working on this week.</p>
-  </div>
-  <div class="ig-frame">
-   <div class="ig-track" id="igTrack">
-    <div class="ig-slide"><iframe src="https://www.instagram.com/p/DYZ6BHcgQAr/embed" title="Instagram post 1 from infinity_aviral" scrolling="no"></iframe></div>
-    <div class="ig-slide"><iframe src="https://www.instagram.com/p/DWl21Pkkblo/embed" title="Instagram post 2 from infinity_aviral" scrolling="no"></iframe></div>
-    <div class="ig-slide"><iframe src="https://www.instagram.com/p/C_XWP9Azk8a/embed" title="Instagram post 3 from infinity_aviral" scrolling="no"></iframe></div>
-   </div>
-   <div class="ig-dots" id="igDots"><i class="on"></i><i></i><i></i></div>
-   <a class="ig-link" href="https://www.instagram.com/infinity_aviral/" target="_blank" rel="noopener">See more on Instagram</a>
-  </div>
- </div>
-</section>
-
 <section id="contact" class="contact-sec">
  <div class="wrap">
   <div class="contact-card">
@@ -187,11 +162,6 @@
 
 <a class="mail-btn" href="mailto:infinityymathematics@gmail.com" aria-label="Email Infinity Mathematics" title="infinityymathematics@gmail.com"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/></svg></a>
 
-<script>
-(function(){var t=document.getElementById('igTrack'),d=document.querySelectorAll('#igDots i'),i=0;
-if(!t||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-setInterval(function(){i=(i+1)%d.length;t.style.transform='translateX(-'+(i*100)+'%)';d.forEach(function(x,k){x.classList.toggle('on',k===i)})},3000)})();
-</script>
 <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.12/build/js/intlTelInput.min.js"></script>
 <script src="js/form.js?v=2"></script>
 </body>
