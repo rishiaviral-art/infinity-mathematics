@@ -141,3 +141,14 @@ form.addEventListener("submit", async function(e){
 });
 
 
+
+// Hide the floating mail button while the waitlist section is on screen,
+// so it never sits over the form (the email is shown in the panel there).
+(function(){
+    const mailBtn = document.querySelector(".mail-btn");
+    const contact = document.getElementById("contact");
+    if(!mailBtn || !contact || !("IntersectionObserver" in window)) return;
+    new IntersectionObserver(function(entries){
+        mailBtn.classList.toggle("away", entries[0].isIntersecting);
+    }, { threshold: 0 }).observe(contact);
+})();

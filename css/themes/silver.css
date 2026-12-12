@@ -2,3 +2,9 @@
 :root{--bg:#f5f5f7;--bg2:#fff;--card:#fff;--field:#f5f5f7;--text:#1d1d1f;--muted2:#6e6e73;--line:#d2d2d7;--accent:#0071e3;--accenttext:#fff;--btn:#1d1d1f;--btntext:#fff;--hdr:rgba(245,245,247,.8);--band:#e8e8ed;--bandtext:#1d2a44;--bandmuted:#6e6e73;--side:#1d2a44;--sidetext:#fff;--sidemuted:#c7cbd6;--sideline:#34405a;--foot:#e8e8ed;--footmuted:#6e6e73;--charcoal:#1d1d1f;--off:#f5f5f7;--grey:#6e6e73;--muted:#86868b}
 h1,h2,h3,.brand b{color:#1d2a44}
 .hero h1{color:#fff}
+/* navy waitlist panel: heading and labels must read on navy */
+.contact-side h2{color:#fff}
+.contact-side .eyebrow,.contact-side .cline b{color:#8ec5ff}
+/* floating mail button steps aside over the waitlist section */
+.mail-btn{transition:opacity .25s,transform .25s}
+.mail-btn.away{opacity:0;transform:scale(.8);pointer-events:none}
