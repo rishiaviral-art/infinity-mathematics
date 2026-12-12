@@ -156,14 +156,14 @@ const CATALOG = [
         name: "Paper 1",
         meta: "Non-calculator · 2 hours · 80 marks",
         note: "Functions, calculus, trigonometry.",
-        sample: [{ title: "Infinity Set A", topics: "Quadratics · Circular measure · Logarithms · Calculus · Functions", marks: 80, qp: "papers/0606/Infinity_Set_A__0606_Paper1__QP.pdf", ms: "papers/0606/Infinity_Set_A__0606_Paper1__Mark_Scheme.pdf" }],
+        sample: [{ title: "Infinity Set A", topics: "Quadratics · Circular measure · Logarithms · Calculus · Functions", marks: 80, qp: "papers/0606/Infinity_Set_A__0606_Paper1__QP.pdf?v=2", ms: "papers/0606/Infinity_Set_A__0606_Paper1__Mark_Scheme.pdf?v=2" }],
         bonus: []
       },
       {
         name: "Paper 2",
         meta: "Calculator · 2 hours · 80 marks",
         note: "Structured problem solving.",
-        sample: [{ title: "Infinity Set A", topics: "Kinematics · Vectors · Binomial · Calculus · Functions", marks: 80, qp: "papers/0606/Infinity_Set_A__0606_Paper2__QP.pdf", ms: "papers/0606/Infinity_Set_A__0606_Paper2__Mark_Scheme.pdf" }],
+        sample: [{ title: "Infinity Set A", topics: "Kinematics · Vectors · Binomial · Calculus · Functions", marks: 80, qp: "papers/0606/Infinity_Set_A__0606_Paper2__QP.pdf?v=2", ms: "papers/0606/Infinity_Set_A__0606_Paper2__Mark_Scheme.pdf?v=2" }],
         bonus: []
       }
     ]
