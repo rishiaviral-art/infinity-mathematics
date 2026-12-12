@@ -215,6 +215,16 @@ const CATALOG = [
           { title: "Infinity Set B", topics: "Currency · Sectors · Probability · Regression · Functions · Vectors · Bearings", marks: 75, qp: "papers/0607/Infinity_Set_B__0607_Paper4__QP.pdf", ms: "papers/0607/Infinity_Set_B__0607_Paper4__Mark_Scheme.pdf" }
         ],
         bonus: []
+      },
+      {
+        name: "Paper 6",
+        meta: "Calculator · 1 hour 30 minutes · 50 marks",
+        note: "Investigation and modelling.",
+        sample: [
+          { title: "Infinity Set A", topics: "Investigation: diagonals on a tiled floor · Generalising with the highest common factor · Linear and exponential models · Graphs with a GDC · Testing and refining a model", marks: 50, qp: "papers/0607/Infinity_Set_A__0607_Paper6__QP.pdf", ms: "papers/0607/Infinity_Set_A__0607_Paper6__Mark_Scheme.pdf" },
+          { title: "Infinity Set B", topics: "Investigation: painted cubes · Linear, quadratic and cubic patterns · Generalising and proving a rule · Modelling stopping distances · Quadratic models and the GDC · Testing and refining a model", marks: 50, qp: "papers/0607/Infinity_Set_B__0607_Paper6__QP.pdf", ms: "papers/0607/Infinity_Set_B__0607_Paper6__Mark_Scheme.pdf" }
+        ],
+        bonus: []
       }
     ]
   },
@@ -224,6 +234,22 @@ const CATALOG = [
     code: "Cambridge 9709 · AS Level",
     board: "cambridge",
     tab: { code: "9709 AS", name: "AS Level" },
+    topicMeta: "Calculator · 1 hour · 50 marks each",
+    topicSheets: [
+      { group: "Pure 1", title: "Circular measure", topics: "Radians · Arc length · Sector area · Segments · Composite shaded regions · Exact answers", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P1__Circular_measure__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P1__Circular_measure__Mark_Scheme.pdf" },
+      { group: "Pure 1", title: "Coordinate geometry", topics: "Parallel and perpendicular lines · Perpendicular bisectors · Equation of a circle · Tangents to a circle · Line and circle intersections", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P1__Coordinate_geometry__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P1__Coordinate_geometry__Mark_Scheme.pdf" },
+      { group: "Pure 1", title: "Differentiation", topics: "Chain rule · Tangents and normals · Stationary points and their nature · Increasing and decreasing functions · Connected rates of change · Optimisation", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P1__Differentiation__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P1__Differentiation__Mark_Scheme.pdf" },
+      { group: "Pure 1", title: "Functions", topics: "Domain and range · One-one functions · Composite functions · Inverse functions · Graphs of f and its inverse · Transformations of graphs", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P1__Functions__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P1__Functions__Mark_Scheme.pdf" },
+      { group: "Pure 1", title: "Integration", topics: "Indefinite integrals · Definite and improper integrals · Finding a curve from its gradient · Area between curves · Area between a curve and a line · Volumes of revolution", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P1__Integration__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P1__Integration__Mark_Scheme.pdf" },
+      { group: "Pure 1", title: "Quadratics", topics: "Completing the square · Discriminant · Line and curve intersections · Tangency · Quadratic inequalities · Disguised quadratics", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P1__Quadratics__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P1__Quadratics__Mark_Scheme.pdf" },
+      { group: "Pure 1", title: "Series", topics: "Binomial expansion · Notation nCr · Arithmetic progressions · Geometric progressions · Sum to infinity · Problems in context", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P1__Series__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P1__Series__Mark_Scheme.pdf" },
+      { group: "Pure 1", title: "Trigonometry", topics: "Exact values · Graphs of sin, cos and tan · Transformed trigonometric graphs · Identities · Trigonometric equations · Inverse notation", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P1__Trigonometry__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P1__Trigonometry__Mark_Scheme.pdf" },
+      { group: "Statistics 1", title: "Discrete random variables", topics: "Probability distribution tables · E(X) and Var(X) · Binomial distribution · Geometric distribution · Mean and variance of B(n, p) · Modelling", marks: 50, qp: "papers/9709/Infinity_Topic__9709_S1__Discrete_random_variables__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_S1__Discrete_random_variables__Mark_Scheme.pdf" },
+      { group: "Statistics 1", title: "Permutations and combinations", topics: "Arrangements with repeated letters · Restricted arrangements · Together and apart · Selections with conditions · Groups · Probability by counting", marks: 50, qp: "papers/9709/Infinity_Topic__9709_S1__Permutations_and_combinations__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_S1__Permutations_and_combinations__Mark_Scheme.pdf" },
+      { group: "Statistics 1", title: "Probability", topics: "Sample spaces · Venn diagrams · Tree diagrams · Conditional probability · Independent events · Mutually exclusive events", marks: 50, qp: "papers/9709/Infinity_Topic__9709_S1__Probability__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_S1__Probability__Mark_Scheme.pdf" },
+      { group: "Statistics 1", title: "Representation of data", topics: "Stem-and-leaf diagrams · Box-and-whisker plots · Histograms · Cumulative frequency graphs · Mean and standard deviation · Coded totals", marks: 50, qp: "papers/9709/Infinity_Topic__9709_S1__Representation_of_data__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_S1__Representation_of_data__Mark_Scheme.pdf" },
+      { group: "Statistics 1", title: "The normal distribution", topics: "Standardising · Normal probabilities · Finding μ and σ · Sketching normal curves · Normal approximation to the binomial · Continuity correction", marks: 50, qp: "papers/9709/Infinity_Topic__9709_S1__The_normal_distribution__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_S1__The_normal_distribution__Mark_Scheme.pdf" }
+    ],
     booklets: [
       { title: "Formula booklet — Pure 1", desc: "", href: "" },
       { title: "Formula booklet — Statistics 1", desc: "", href: "" }
@@ -251,6 +277,27 @@ const CATALOG = [
     code: "Cambridge 9709 · A Level",
     board: "cambridge",
     tab: { code: "9709 A2", name: "A Level" },
+    topicMeta: "Calculator · 1 hour · 50 marks each",
+    topicSheets: [
+      { group: "Pure 3", title: "Algebra", topics: "Modulus equations and inequalities · Graphs of y = |ax + b| · Polynomial division · Factor and remainder theorems · Partial fractions · Binomial expansion for rational n", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P3__Algebra__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P3__Algebra__Mark_Scheme.pdf" },
+      { group: "Pure 3", title: "Complex numbers", topics: "Arithmetic and conjugates · Modulus, argument and exponential form · Square roots · Roots of polynomials · Argand diagrams · Loci and regions", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P3__Complex_numbers__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P3__Complex_numbers__Mark_Scheme.pdf" },
+      { group: "Pure 3", title: "Differential equations", topics: "Separating the variables · General and particular solutions · Forming equations from a context · Partial fractions and by parts in solutions · Interpreting solutions", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P3__Differential_equations__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P3__Differential_equations__Mark_Scheme.pdf" },
+      { group: "Pure 3", title: "Differentiation", topics: "Product and quotient rules · Chain rule with e^x, ln x and trigonometric functions · Derivative of tan⁻¹ x · Implicit differentiation · Parametric differentiation · Stationary points, tangents and normals", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P3__Differentiation__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P3__Differentiation__Mark_Scheme.pdf" },
+      { group: "Pure 3", title: "Integration", topics: "Exponential and logarithmic integrals · Trigonometric identities · Substitution · Integration by parts · Partial fractions · Area under a curve · Trapezium rule", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P3__Integration__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P3__Integration__Mark_Scheme.pdf" },
+      { group: "Pure 3", title: "Logarithmic and exponential functions", topics: "Laws of logarithms · Exponential equations and inequalities · e and ln · Graphs of y = e^(kx) · Linearising y = kx^n and y = ka^x", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P3__Logarithms_and_exponential_functions__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P3__Logarithms_and_exponential_functions__Mark_Scheme.pdf" },
+      { group: "Pure 3", title: "Numerical solution of equations", topics: "Locating roots by change of sign · Sketching graphs to show roots · Iterative formulae x = F(x) · Convergence and failure to converge · Roots to a given accuracy", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P3__Numerical_solution_of_equations__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P3__Numerical_solution_of_equations__Mark_Scheme.pdf" },
+      { group: "Pure 3", title: "Trigonometry", topics: "Secant, cosecant and cotangent · Compound angle formulae · Double angle formulae · R cos(θ − α) form · Proving identities · Solving trigonometric equations", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P3__Trigonometry__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P3__Trigonometry__Mark_Scheme.pdf" },
+      { group: "Pure 3", title: "Vectors", topics: "Vector equation of a line · Intersecting, parallel and skew lines · Angle between two lines · Foot of the perpendicular · Perpendicular distance · Vectors in a cuboid and a pyramid", marks: 50, qp: "papers/9709/Infinity_Topic__9709_P3__Vectors__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_P3__Vectors__Mark_Scheme.pdf" },
+      { group: "Mechanics", title: "Energy, work and power", topics: "Work done by a force · Kinetic and potential energy · Work–energy principle · Conservation of energy · Power and driving force · Motion on hills against resistance", marks: 50, qp: "papers/9709/Infinity_Topic__9709_M1__Energy_work_and_power__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_M1__Energy_work_and_power__Mark_Scheme.pdf" },
+      { group: "Mechanics", title: "Forces and equilibrium", topics: "Resolving forces · Resultant of coplanar forces · Equilibrium of a particle · Friction and limiting friction · Particles on rough inclined planes", marks: 50, qp: "papers/9709/Infinity_Topic__9709_M1__Forces_and_equilibrium__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_M1__Forces_and_equilibrium__Mark_Scheme.pdf" },
+      { group: "Mechanics", title: "Kinematics", topics: "Displacement, velocity and acceleration · Constant acceleration (suvat) · Vertical motion under gravity · Velocity–time graphs · Variable acceleration using calculus", marks: 50, qp: "papers/9709/Infinity_Topic__9709_M1__Kinematics__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_M1__Kinematics__Mark_Scheme.pdf" },
+      { group: "Mechanics", title: "Momentum", topics: "Linear momentum · Conservation of momentum · Coalescing particles · Changes of direction · Loss of kinetic energy · Collisions with suvat and friction", marks: 50, qp: "papers/9709/Infinity_Topic__9709_M1__Momentum__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_M1__Momentum__Mark_Scheme.pdf" },
+      { group: "Mechanics", title: "Newton\'s laws of motion", topics: "Newton's second law · Motion on rough surfaces · Lifts · Inclined planes · Connected particles and pulleys · Tow-bars", marks: 50, qp: "papers/9709/Infinity_Topic__9709_M1__Newtons_laws_of_motion__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_M1__Newtons_laws_of_motion__Mark_Scheme.pdf" },
+      { group: "Statistics 2", title: "Continuous random variables", topics: "Probability density functions · Finding k · Probabilities by integration · Mean and variance · Median and percentiles · Sketching a pdf · Infinite domains", marks: 50, qp: "papers/9709/Infinity_Topic__9709_S2__Continuous_random_variables__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_S2__Continuous_random_variables__Mark_Scheme.pdf" },
+      { group: "Statistics 2", title: "Linear combinations of random variables", topics: "E and Var of aX + b · E and Var of aX + bY · Sums of independent Poisson variables · Sums of independent normal variables · Comparing two variables · Sum of n observations vs nX", marks: 50, qp: "papers/9709/Infinity_Topic__9709_S2__Linear_combinations_of_random_variables__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_S2__Linear_combinations_of_random_variables__Mark_Scheme.pdf" },
+      { group: "Statistics 2", title: "Sampling and estimation", topics: "Random sampling · Distribution of the sample mean · Central limit theorem · Unbiased estimates · Confidence intervals for a mean · Confidence intervals for a proportion", marks: 50, qp: "papers/9709/Infinity_Topic__9709_S2__Sampling_and_estimation__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_S2__Sampling_and_estimation__Mark_Scheme.pdf" },
+      { group: "Statistics 2", title: "The Poisson distribution", topics: "Poisson probabilities · Mean and variance · Sums of independent Poisson variables · Poisson approximation to the binomial · Normal approximation with continuity correction", marks: 50, qp: "papers/9709/Infinity_Topic__9709_S2__The_Poisson_distribution__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_S2__The_Poisson_distribution__Mark_Scheme.pdf" }
+    ],
     booklets: [
       { title: "Formula booklet — Pure 3", desc: "", href: "" },
       { title: "Formula booklet — Statistics 2", desc: "", href: "" }
@@ -442,7 +489,16 @@ function topicSheetsHTML(sheets, step, meta) {
   if (!sheets || sheets.length === 0) {
     body = `<p class="lane-empty">Topic sheets are being added — check back soon.</p>`;
   } else {
-    const options = sheets.map((s, i) => `<option value="${i}">${s.title}</option>`).join("");
+    let options = "", open = null;
+    sheets.forEach((s, i) => {
+      if (s.group && s.group !== open) {
+        if (open) options += `</optgroup>`;
+        options += `<optgroup label="${s.group}">`;
+        open = s.group;
+      }
+      options += `<option value="${i}">${s.title}</option>`;
+    });
+    if (open) options += `</optgroup>`;
     body = `<div class="topic-picker">
         <label class="topic-select-label" for="topic-select">Choose a topic</label>
         <div class="topic-select-wrap">
@@ -466,7 +522,9 @@ function panelHTML(course) {
   const liveCount = courseLiveCount(course);
   const status = liveCount > 0
     ? `<span class="panel-status ready">${liveCount} paper${liveCount > 1 ? "s" : ""} ready to download</span>`
-    : `<span class="panel-status">New sets coming soon</span>`;
+    : (course.topicSheets && course.topicSheets.length)
+      ? `<span class="panel-status ready">${course.topicSheets.length} topic sheets ready to download</span>`
+      : `<span class="panel-status">New sets coming soon</span>`;
 
   return `<div class="course-panel active" id="${course.id}-panel" role="tabpanel" aria-labelledby="${course.id}-tab">
       <div class="panel-head">
@@ -514,7 +572,7 @@ function renderCatalogue() {
 
     courseRow.innerHTML = boardCourses(boardId).map(c => {
       const on = c.id === courseId;
-      const dot = courseLiveCount(c) > 0 ? `<span class="tab-dot" aria-hidden="true"></span>` : "";
+      const dot = courseLiveCount(c) > 0 || (c.topicSheets && c.topicSheets.length) ? `<span class="tab-dot" aria-hidden="true"></span>` : "";
       return `<button class="course-tab${on ? " active" : ""}" type="button" role="tab"
           id="${c.id}-tab" data-course="${c.id}" aria-selected="${on}" aria-controls="${c.id}-panel">
           <span class="tab-code">${c.tab.code}</span>
