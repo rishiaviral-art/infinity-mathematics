@@ -52,8 +52,8 @@ const CATALOG = [
             title: "Advanced Set A",
             topics: "Indices & surds · Sequences · Variation · Differentiation · Vectors · Functions · Probability",
             marks: 100,
-            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__QP.pdf?v=2",
-            ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__Mark_Scheme.pdf"
+            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__QP.pdf?v=3",
+            ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__Mark_Scheme.pdf?v=3"
           },
           {
             title: "Advanced Set B",
