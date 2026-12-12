@@ -19,6 +19,169 @@ const BOARDS = [
   { id: "ib", name: "IB", sub: "Diploma Programme" }
 ];
 
+const IB_EXTRAS = {
+  "ib-aa-sl": {
+    "booklet": "papers/ib-aa-sl/Infinity_IB_AA_SL_Formula_Booklet.pdf",
+    "sheets": [
+      {
+        "title": "Calculus",
+        "topics": "Chain, product and quotient rules · Tangents and normals · Stationary points and optimisation · Kinematics · Integration · Areas under and between curves",
+        "marks": 50,
+        "qp": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Calculus__QP.pdf",
+        "ms": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Calculus__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Functions",
+        "topics": "Domain and range · Composite and inverse functions · Quadratics and the discriminant · Rational functions · Exponential and logarithmic functions · Transformations of graphs",
+        "marks": 50,
+        "qp": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Functions__QP.pdf",
+        "ms": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Functions__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Geometry and trigonometry",
+        "topics": "Volume and angles in 3D solids · Sine and cosine rules · Radians, arcs and sectors · Unit circle and exact values · Double angle identities · Trigonometric equations · Circular functions and their graphs",
+        "marks": 50,
+        "qp": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Geometry_and_trigonometry__QP.pdf",
+        "ms": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Geometry_and_trigonometry__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Number and algebra",
+        "topics": "Arithmetic and geometric sequences · Infinite geometric series · Financial applications · Exponents and logarithms · Binomial theorem · Proof",
+        "marks": 50,
+        "qp": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Number_and_algebra__QP.pdf",
+        "ms": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Number_and_algebra__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Statistics and probability",
+        "topics": "Cumulative frequency and box plots · Correlation and regression · Venn and tree diagrams · Conditional probability and independence · Discrete random variables · Binomial distribution · Normal distribution",
+        "marks": 50,
+        "qp": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Statistics_and_probability__QP.pdf",
+        "ms": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Statistics_and_probability__Mark_Scheme.pdf"
+      }
+    ]
+  },
+  "ib-aa-hl": {
+    "booklet": "papers/ib-aa-hl/Infinity_IB_AA_HL_Formula_Booklet.pdf",
+    "sheets": [
+      {
+        "title": "Calculus",
+        "topics": "Limits and L'Hôpital's rule · Implicit differentiation · Related rates · Integration by substitution and by parts · Volumes of revolution · Maclaurin series · Differential equations",
+        "marks": 50,
+        "qp": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Calculus__QP.pdf",
+        "ms": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Calculus__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Functions",
+        "topics": "Sum and product of roots · Odd, even and self-inverse functions · Factor and remainder theorems · Inequalities · Modulus and reciprocal graphs · Rational functions",
+        "marks": 50,
+        "qp": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Functions__QP.pdf",
+        "ms": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Functions__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Geometry and trigonometry",
+        "topics": "Reciprocal trigonometric ratios · Inverse trigonometric functions · Compound angle identities · Vector equations of lines · Scalar and vector products · Planes, angles and intersections",
+        "marks": 50,
+        "qp": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Geometry_and_trigonometry__QP.pdf",
+        "ms": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Geometry_and_trigonometry__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Number and algebra",
+        "topics": "Counting principles · Complex numbers and De Moivre · Proof by induction and contradiction · Systems of linear equations · Partial fractions · Extended binomial theorem",
+        "marks": 50,
+        "qp": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Number_and_algebra__QP.pdf",
+        "ms": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Number_and_algebra__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Statistics and probability",
+        "topics": "Independent events · Bayes' theorem · Discrete random variables · Binomial distribution · Normal distribution · Continuous random variables",
+        "marks": 50,
+        "qp": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Statistics_and_probability__QP.pdf",
+        "ms": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Statistics_and_probability__Mark_Scheme.pdf"
+      }
+    ]
+  },
+  "ib-ai-sl": {
+    "booklet": "papers/ib-ai-sl/Infinity_IB_AI_SL_Formula_Booklet.pdf",
+    "sheets": [
+      {
+        "title": "Calculus",
+        "topics": "Derivatives of polynomials · Tangents and normals · Stationary points · Optimisation in context · Integration and area · Trapezoidal rule",
+        "marks": 50,
+        "qp": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Calculus__QP.pdf",
+        "ms": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Calculus__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Functions",
+        "topics": "Linear models · Inverse functions · Quadratic models · Exponential models · Direct and inverse variation · Cubic models · Sinusoidal models",
+        "marks": 50,
+        "qp": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Functions__QP.pdf",
+        "ms": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Functions__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Geometry and trigonometry",
+        "topics": "3D coordinates and solids · Angles of elevation and depression · Sine and cosine rules · Bearings · Arcs and sectors · Voronoi diagrams",
+        "marks": 50,
+        "qp": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Geometry_and_trigonometry__QP.pdf",
+        "ms": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Geometry_and_trigonometry__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Number and algebra",
+        "topics": "Standard form · Approximation and errors · Sequences and series · Compound interest and depreciation · Loans and annuities · Exponents and logarithms",
+        "marks": 50,
+        "qp": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Number_and_algebra__QP.pdf",
+        "ms": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Number_and_algebra__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Statistics and probability",
+        "topics": "Sampling · Cumulative frequency and box plots · Correlation and regression · Chi-squared and t-tests · Normal and binomial distributions · Venn and tree diagrams",
+        "marks": 50,
+        "qp": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Statistics_and_probability__QP.pdf",
+        "ms": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Statistics_and_probability__Mark_Scheme.pdf"
+      }
+    ]
+  },
+  "ib-ai-hl": {
+    "booklet": "papers/ib-ai-hl/Infinity_IB_AI_HL_Formula_Booklet.pdf",
+    "sheets": [
+      {
+        "title": "Calculus",
+        "topics": "Related rates · Further integration · Volumes of revolution · Kinematics · Slope fields and Euler's method · Separable differential equations · Coupled systems, phase portraits and second-order equations",
+        "marks": 50,
+        "qp": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Calculus__QP.pdf",
+        "ms": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Calculus__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Functions",
+        "topics": "Composite and inverse functions · Transformations of graphs · Piecewise models · Logarithmic scales · Sinusoidal models · Linearising data with logarithms · Logistic models",
+        "marks": 50,
+        "qp": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Functions__QP.pdf",
+        "ms": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Functions__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Geometry and trigonometry",
+        "topics": "Scalar and vector product · Vector kinematics · Matrix transformations · Voronoi diagrams · Adjacency matrices · Minimum spanning trees · Chinese postman and travelling salesman",
+        "marks": 50,
+        "qp": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Geometry_and_trigonometry__QP.pdf",
+        "ms": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Geometry_and_trigonometry__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Number and algebra",
+        "topics": "Complex numbers and the Argand diagram · Polar and Euler form · Phase shift in AC circuits · Matrices, inverses and systems · Eigenvalues, eigenvectors and matrix powers · Amortisation",
+        "marks": 50,
+        "qp": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Number_and_algebra__QP.pdf",
+        "ms": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Number_and_algebra__Mark_Scheme.pdf"
+      },
+      {
+        "title": "Statistics and probability",
+        "topics": "Unbiased estimates and confidence intervals · Poisson distribution · Linear combinations of random variables · Chi-squared, t, binomial and Poisson tests · Markov chains · Non-linear regression",
+        "marks": 50,
+        "qp": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Statistics_and_probability__QP.pdf",
+        "ms": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Statistics_and_probability__Mark_Scheme.pdf"
+      }
+    ]
+  }
+};
+
 const CATALOG = [
   {
     id: "igcse-0580",
@@ -251,22 +414,22 @@ const CATALOG = [
       { group: "Statistics 1", title: "The normal distribution", topics: "Standardising · Normal probabilities · Finding μ and σ · Sketching normal curves · Normal approximation to the binomial · Continuity correction", marks: 50, qp: "papers/9709/Infinity_Topic__9709_S1__The_normal_distribution__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_S1__The_normal_distribution__Mark_Scheme.pdf" }
     ],
     booklets: [
-      { title: "Formula booklet — Pure 1", desc: "", href: "" },
-      { title: "Formula booklet — Statistics 1", desc: "", href: "" }
+      { title: "Formula booklet — Pure 1", desc: "", href: "papers/9709/Infinity_9709_Formula_Booklet_Pure_1.pdf" },
+      { title: "Formula booklet — Statistics 1", desc: "", href: "papers/9709/Infinity_9709_Formula_Booklet_Statistics_1.pdf" }
     ],
     papers: [
       {
         name: "Paper 1 — Pure Mathematics 1",
-        meta: "Calculator · 1 h 50 min · 75 marks",
+        meta: "Calculator · 1 hour 50 minutes · 75 marks",
         note: "Quadratics, functions, circular measure, calculus.",
-        sample: [{ title: "Infinity Set A", topics: "Quadratics · Coordinate geometry · Differentiation · Integration", marks: 75, qp: "", ms: "" }],
+        sample: [{ title: "Infinity Set A", topics: "Quadratics and functions · Coordinate geometry and circles · Circular measure and trigonometry · Series · Differentiation · Integration", marks: 75, qp: "papers/9709/Infinity_Set_A__9709_Paper1__QP.pdf", ms: "papers/9709/Infinity_Set_A__9709_Paper1__Mark_Scheme.pdf" }],
         bonus: []
       },
       {
         name: "Paper 5 — Probability & Statistics 1",
-        meta: "Calculator · 1 h 15 min · 50 marks",
+        meta: "Calculator · 1 hour 15 minutes · 50 marks",
         note: "Representation, permutations, probability, distributions.",
-        sample: [{ title: "Infinity Set A", topics: "Data · Permutations & combinations · Probability · Normal distribution", marks: 50, qp: "", ms: "" }],
+        sample: [{ title: "Infinity Set A", topics: "Representation of data · Permutations and combinations · Probability · Discrete random variables · Binomial and geometric distributions · Normal distribution", marks: 50, qp: "papers/9709/Infinity_Set_A__9709_Paper5__QP.pdf", ms: "papers/9709/Infinity_Set_A__9709_Paper5__Mark_Scheme.pdf" }],
         bonus: []
       }
     ]
@@ -299,29 +462,30 @@ const CATALOG = [
       { group: "Statistics 2", title: "The Poisson distribution", topics: "Poisson probabilities · Mean and variance · Sums of independent Poisson variables · Poisson approximation to the binomial · Normal approximation with continuity correction", marks: 50, qp: "papers/9709/Infinity_Topic__9709_S2__The_Poisson_distribution__QP.pdf", ms: "papers/9709/Infinity_Topic__9709_S2__The_Poisson_distribution__Mark_Scheme.pdf" }
     ],
     booklets: [
-      { title: "Formula booklet — Pure 3", desc: "", href: "" },
-      { title: "Formula booklet — Statistics 2", desc: "", href: "" }
+      { title: "Formula booklet — Pure 3", desc: "", href: "papers/9709/Infinity_9709_Formula_Booklet_Pure_3.pdf" },
+      { title: "Formula booklet — Mechanics", desc: "", href: "papers/9709/Infinity_9709_Formula_Booklet_Mechanics.pdf" },
+      { title: "Formula booklet — Statistics 2", desc: "", href: "papers/9709/Infinity_9709_Formula_Booklet_Statistics_2.pdf" }
     ],
     papers: [
       {
         name: "Paper 3 — Pure Mathematics 3",
-        meta: "Calculator · 1 h 50 min · 75 marks",
+        meta: "Calculator · 1 hour 50 minutes · 75 marks",
         note: "Algebra, trigonometry, differential equations, vectors.",
-        sample: [{ title: "Infinity Set A", topics: "Logarithms · Trig identities · Integration by parts · Vectors", marks: 75, qp: "", ms: "" }],
+        sample: [{ title: "Infinity Set A", topics: "Algebra and logarithms · Trigonometry · Differentiation and integration · Numerical methods · Differential equations · Vectors and complex numbers", marks: 75, qp: "papers/9709/Infinity_Set_A__9709_Paper3__QP.pdf", ms: "papers/9709/Infinity_Set_A__9709_Paper3__Mark_Scheme.pdf" }],
         bonus: []
       },
       {
         name: "Paper 6 — Probability & Statistics 2",
-        meta: "Calculator · 1 h 15 min · 50 marks",
+        meta: "Calculator · 1 hour 15 minutes · 50 marks",
         note: "Poisson, sampling, hypothesis testing.",
-        sample: [{ title: "Infinity Set A", topics: "Poisson · Sampling · Hypothesis testing · Continuous random variables", marks: 50, qp: "", ms: "" }],
+        sample: [{ title: "Infinity Set A", topics: "Poisson distribution and approximations · Linear combinations of random variables · Continuous random variables · Sampling and estimation · Hypothesis tests and errors", marks: 50, qp: "papers/9709/Infinity_Set_A__9709_Paper6__QP.pdf", ms: "papers/9709/Infinity_Set_A__9709_Paper6__Mark_Scheme.pdf" }],
         bonus: []
       },
       {
         name: "Paper 4 — Mechanics",
-        meta: "Calculator · 1 h 15 min · 50 marks",
+        meta: "Calculator · 1 hour 15 minutes · 50 marks",
         note: "Forces, kinematics, momentum, energy.",
-        sample: [{ title: "Infinity Set A", topics: "Forces · Kinematics · Newton's laws · Work & energy", marks: 50, qp: "", ms: "" }],
+        sample: [{ title: "Infinity Set A", topics: "Momentum · Forces and equilibrium · Kinematics and velocity–time graphs · Work, energy and power · Connected particles · Variable acceleration", marks: 50, qp: "papers/9709/Infinity_Set_A__9709_Paper4__QP.pdf", ms: "papers/9709/Infinity_Set_A__9709_Paper4__Mark_Scheme.pdf" }],
         bonus: []
       }
     ]
@@ -339,7 +503,9 @@ const CATALOG = [
       code: (aa ? "Analysis & Approaches" : "Applications & Interpretation") + " · " + (hl ? "Higher Level" : "Standard Level"),
       board: "ib",
       tab: { code: c, name: (aa ? "Analysis" : "Applications") + (hl ? " · HL" : " · SL") },
-      booklets: [{ title: "Formula booklet — " + c, desc: "", href: "" }],
+      booklets: [{ title: "Formula booklet — " + c, desc: "", href: (IB_EXTRAS["ib-" + c.replace(" ", "-").toLowerCase()] || {}).booklet || "" }],
+      topicSheets: (IB_EXTRAS["ib-" + c.replace(" ", "-").toLowerCase()] || {}).sheets || [],
+      topicMeta: "1 hour · 50 marks each",
       papers
     };
   })
@@ -359,6 +525,10 @@ function courseLiveCount(course) {
 }
 
 function boardCourses(boardId) { return CATALOG.filter(c => c.board === boardId); }
+
+function boardSheetCount(boardId) {
+  return boardCourses(boardId).reduce((n, c) => n + ((c.topicSheets || []).length), 0);
+}
 
 function boardLiveCount(boardId) {
   return boardCourses(boardId).reduce((n, c) => n + courseLiveCount(c), 0);
@@ -566,7 +736,7 @@ function renderCatalogue() {
           data-board="${b.id}" aria-selected="${on}">
           <span class="board-name">${b.name}</span>
           <span class="board-sub">${b.sub}</span>
-          <span class="board-count">${count} courses · ${n > 0 ? n + " papers ready" : "coming soon"}</span>
+          <span class="board-count">${count} courses · ${n > 0 ? n + " papers ready" : (boardSheetCount(b.id) > 0 ? boardSheetCount(b.id) + " topic sheets ready" : "coming soon")}</span>
         </button>`;
     }).join("");
 
