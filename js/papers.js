@@ -52,14 +52,14 @@ const CATALOG = [
             title: "Advanced Set A",
             topics: "Indices & surds · Sequences · Variation · Differentiation · Vectors · Functions · Probability",
             marks: 100,
-            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__QP.pdf",
+            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__QP.pdf?v=2",
             ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__Mark_Scheme.pdf"
           },
           {
             title: "Advanced Set B",
             topics: "Standard form & surds · Indices · Expanding & factorising · Index equations · Percentages · Ratio · Rearranging · Simultaneous equations · Inequalities · Sequences · Proportion · Bounds · Algebraic fractions · Similar shapes · Mensuration · Differentiation · Probability · Vectors · Functions",
             marks: 100,
-            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__Set_B__QP.pdf",
+            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__Set_B__QP.pdf?v=2",
             ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__Set_B__Mark_Scheme.pdf"
           }
         ]
@@ -89,14 +89,14 @@ const CATALOG = [
             title: "Advanced Set A",
             topics: "Finance · Mensuration · Algebra & quadratics · Trigonometry · Kinematics · Probability · Sequences · Functions · Differentiation · Coordinate geometry · Statistics",
             marks: 100,
-            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__QP.pdf",
+            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__QP.pdf?v=2",
             ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__Mark_Scheme.pdf"
           },
           {
             title: "Advanced Set B",
             topics: "Finance & growth · Mensuration & density · Algebra & quadratics · Bearings · Kinematics · Probability · Sequences · Functions · Differentiation · Vectors · Statistics",
             marks: 100,
-            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__Set_B__QP.pdf",
+            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__Set_B__QP.pdf?v=2",
             ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__Set_B__Mark_Scheme.pdf"
           }
         ]
