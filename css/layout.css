@@ -67,3 +67,5 @@ footer .wrap{justify-content:center;text-align:center}
  .cl-grid img{flex:none;width:auto;height:340px;aspect-ratio:3/4;scroll-snap-align:center}
  .cl-grid img.lead{aspect-ratio:4/3}
 }
+.contact-side .eyebrow{text-shadow:none}
+section[id]{scroll-margin-top:84px}
