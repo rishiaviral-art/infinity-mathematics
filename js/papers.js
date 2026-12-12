@@ -50,7 +50,7 @@ const CATALOG = [
         bonus: [
           {
             title: "Advanced Set A",
-            topics: "Indices & surds · Sequences · Variation · Differentiation · Vectors · Functions · Probability",
+            topics: "Indices & surds · Polygons & circle theorems · Sets · Bearings · Transformations · Sequences · Inequalities · Mensuration · Probability · Vectors · Functions · Trig graphs · Differentiation",
             marks: 100,
             qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__QP.pdf?v=3",
             ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__Mark_Scheme.pdf?v=3"
