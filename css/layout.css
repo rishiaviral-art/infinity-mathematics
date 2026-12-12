@@ -1,0 +1,69 @@
+/* Layout on top of the original gold theme (home.css) */
+
+/* loader, as on the resources page */
+#splash{position:fixed;inset:0;background:var(--off);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:9999;transition:opacity .8s ease}
+#splash.hidden{opacity:0;pointer-events:none}
+#splash hr{width:120px;border:0;border-top:1px solid var(--line);margin:6px 0 10px}
+#splash p{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);font-weight:400}
+.infinity-loader{width:120px;height:120px;color:var(--charcoal)}
+.infinity-loader path{stroke-width:1.8;stroke-dasharray:120;stroke-dashoffset:120;animation:infinityTrace 2s ease-in-out forwards}
+@keyframes infinityTrace{from{stroke-dashoffset:120}to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.infinity-loader path{animation-duration:.01s}}
+
+/* header: centred, stacked logo with nav either side on laptop */
+header .hdr{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:auto;padding-top:12px;padding-bottom:12px}
+header .nav-l{justify-self:start}
+header .nav-r{justify-self:end}
+header .brand{display:flex;flex-direction:column;align-items:center;gap:0;text-align:center;line-height:1}
+header .brand b{font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:500;letter-spacing:.12em;line-height:1}
+header .brand span{font-size:11px;letter-spacing:.34em;margin:5px 0 0 .34em;color:var(--grey)}
+header .brand small{font-size:10px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-top:6px;padding-top:6px;border-top:1px solid var(--line)}
+@media(max-width:820px){
+ header .hdr{grid-template-columns:1fr;justify-items:center;padding-top:10px;padding-bottom:10px}
+ header nav{display:none}
+ header .brand b{font-size:30px}
+ header .brand span{font-size:10px;letter-spacing:.3em}
+ header .brand small{font-size:9px;letter-spacing:.24em}
+}
+
+/* hero centred */
+.hero .wrap{text-align:center}
+.hero h1,.hero p{margin-left:auto;margin-right:auto}
+.hero h1{max-width:760px}
+.hero p{max-width:560px}
+.hero .ctas{justify-content:center}
+.hero:before{background:rgba(0,0,0,.6)}
+.btn.gold:hover,.mail-btn:hover{background:#b8954d}
+
+/* everything centred */
+.about > div:last-child{text-align:center}
+.about p{margin-left:auto;margin-right:auto;max-width:620px}
+.secret{border-left:0;padding-left:0;max-width:560px}
+.secret:before{content:"";display:block;width:40px;height:1px;background:var(--gold);margin:0 auto 14px}
+.schools div{justify-content:center}
+.board{text-align:center}
+.board li{text-align:left}
+.contact-side{text-align:center}
+.cline{justify-content:center}
+.cline b{width:auto}
+footer .wrap{justify-content:center;text-align:center}
+
+/* mail button steps aside over the waitlist form */
+.mail-btn{transition:opacity .25s,transform .25s}
+.mail-btn.away{opacity:0;transform:scale(.8);pointer-events:none}
+
+/* inside the classroom: moving strip first, then the photos */
+.classroom{padding-bottom:88px}
+.classroom .sec-head{margin-bottom:28px}
+.classroom .wall-reel{margin-bottom:28px}
+.cl-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.cl-grid img{grid-column:span 2;width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:4px;background:#eee}
+.cl-grid img.lead{grid-column:span 6;aspect-ratio:16/9;object-position:center 55%}
+@media(max-width:820px){
+ .classroom{padding-bottom:64px}
+ .classroom .wall-reel{margin-bottom:18px}
+ .cl-grid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:0 -28px;padding:0 28px 6px;scroll-padding:0 28px;scrollbar-width:none}
+ .cl-grid::-webkit-scrollbar{display:none}
+ .cl-grid img{flex:none;width:auto;height:340px;aspect-ratio:3/4;scroll-snap-align:center}
+ .cl-grid img.lead{aspect-ratio:4/3}
+}
