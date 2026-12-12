@@ -125,7 +125,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .unis{background:var(--charcoal);color:#fff}
 .unis .sec-head p{color:#bbb}
 .marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.mtrack{display:flex;width:max-content;animation:run 70s linear infinite}
+.mtrack{display:flex;width:max-content;animation:run 55s linear infinite}
 .marquee:hover .mtrack{animation-play-state:paused}
 @keyframes run{to{transform:translateX(-50%)}}
 .uni{width:170px;flex:none;display:flex;flex-direction:column;align-items:center;gap:12px;padding:8px 10px;text-align:center}
