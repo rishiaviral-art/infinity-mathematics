@@ -1,0 +1,47 @@
+/* Apple-style type: one system font everywhere */
+body,h1,h2,h3,.brand b,.secret,.stat b,.step b,.uni .logo,button,input,select,textarea{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Inter,system-ui,sans-serif}
+body{font-weight:400;-webkit-font-smoothing:antialiased;letter-spacing:-.005em;background:var(--bg);color:var(--text)}
+h1,h2,h3{font-weight:600;letter-spacing:-.025em;line-height:1.08}
+.hero h1{font-weight:700;letter-spacing:-.035em}
+.brand b{font-weight:600;font-size:24px;letter-spacing:-.02em}
+.brand span{color:var(--muted2)}
+.secret{font-style:normal;font-weight:500;font-size:19px;color:var(--text)!important;border-left-color:var(--accent)}
+.btn{border-radius:980px;padding:11px 22px;font-weight:500;background:var(--btn);color:var(--btntext)}
+.btn.gold{background:var(--accent);color:var(--accenttext)}
+.btn.ghost{border-radius:980px}
+header{background:var(--hdr);border-bottom:1px solid var(--line);backdrop-filter:saturate(180%) blur(20px)}
+nav a:not(.btn){color:var(--muted2)}
+nav a:not(.btn):hover{color:var(--text)}
+.unis{background:var(--band);color:var(--bandtext)}
+.unis .sec-head h2{font-size:22px;font-weight:600;letter-spacing:-.01em;color:var(--bandtext)}
+.unis .uni span{color:var(--bandmuted)}
+.unis .uni .logo{border-radius:12px}
+.sec-head p,.about p,.step p,.tool p{color:var(--muted2)}
+.rule{background:var(--accent)}
+.role{color:var(--accent);letter-spacing:.02em}
+.photo .frame{border-color:var(--accent)}
+.photo img{border-radius:18px}
+.photo .frame{border-radius:20px}
+.schools small{color:var(--muted2)}
+.schools span{background:var(--card);border-color:var(--line);border-radius:980px;color:var(--text)}
+.schools{border-top-color:var(--line)}
+.courses{background:var(--bg2);border-color:var(--line)}
+.board{background:var(--card);border-color:var(--line);border-radius:18px}
+.board li{border-top-color:var(--line)}
+.board .sub,.board li em{color:var(--muted2)}
+.wall{background:var(--bg)}
+.wall-track img{border-radius:14px;border-color:var(--line)}
+.contact-sec{background:var(--bg)}
+.contact-card{background:var(--card);border-color:var(--line);border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.08)}
+.contact-side{background:var(--side);color:var(--sidetext)}
+.contact-side p{color:var(--sidemuted)}
+.cline{border-top-color:var(--sideline);color:var(--sidetext)}
+.cline b{color:var(--accent)}
+.eyebrow{color:var(--accent)}
+.cform{background:var(--card)}
+.cform label{color:var(--muted2)}
+.cform input,.cform select,.cform textarea{background:var(--field);border-color:var(--line);color:var(--text);border-radius:10px}
+footer{background:var(--foot);color:var(--footmuted)}
+.mail-btn{background:var(--accent)}
+.mail-btn svg{stroke:var(--accenttext)}
+@media(max-width:820px){header nav .btn{background:transparent;color:var(--text);border:1px solid var(--text);border-radius:980px}}
