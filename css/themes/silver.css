@@ -1,10 +1,10 @@
 /* Silver (Apple light, navy text) */
-:root{--bg:#f5f5f7;--bg2:#fff;--card:#fff;--field:#f5f5f7;--text:#1d1d1f;--muted2:#6e6e73;--line:#d2d2d7;--accent:#0071e3;--accenttext:#fff;--btn:#1d1d1f;--btntext:#fff;--hdr:rgba(245,245,247,.8);--band:#e8e8ed;--bandtext:#1d2a44;--bandmuted:#6e6e73;--side:#1d2a44;--sidetext:#fff;--sidemuted:#c7cbd6;--sideline:#34405a;--foot:#e8e8ed;--footmuted:#6e6e73;--charcoal:#1d1d1f;--off:#f5f5f7;--grey:#6e6e73;--muted:#86868b}
+:root{--bg:#f5f5f7;--bg2:#fff;--card:#fff;--field:#f5f5f7;--text:#1d1d1f;--muted2:#6e6e73;--line:#d2d2d7;--accent:#c9a96e;--accenttext:#1d2a44;--btn:#1d1d1f;--btntext:#fff;--hdr:rgba(245,245,247,.8);--band:#e8e8ed;--bandtext:#1d2a44;--bandmuted:#6e6e73;--side:#1d2a44;--sidetext:#fff;--sidemuted:#c7cbd6;--sideline:#34405a;--foot:#e8e8ed;--footmuted:#6e6e73;--charcoal:#1d1d1f;--off:#f5f5f7;--grey:#6e6e73;--muted:#86868b}
 h1,h2,h3,.brand b{color:#1d2a44}
 .hero h1{color:#fff}
 /* navy waitlist panel: heading and labels must read on navy */
 .contact-side h2{color:#fff}
-.contact-side .eyebrow,.contact-side .cline b{color:#8ec5ff}
+.contact-side .eyebrow,.contact-side .cline b{color:#d9bf8c}
 /* floating mail button steps aside over the waitlist section */
 .mail-btn{transition:opacity .25s,transform .25s}
 .mail-btn.away{opacity:0;transform:scale(.8);pointer-events:none}
@@ -32,3 +32,17 @@ h1,h2,h3,.brand b{color:#1d2a44}
  .cl-grid img,.cl-grid img.wide{flex:none;width:auto;height:340px;aspect-ratio:3/4;scroll-snap-align:center}
  .cl-grid img.wide,.cl-grid img.lead{aspect-ratio:4/3}
 }
+/* champagne gold accent */
+.btn.gold:hover,.mail-btn:hover{background:#b8955a}
+.role,.eyebrow,.cline b{color:#a8864a}
+.cform button,.cform .btn{background:#c9a96e;color:#1d2a44}
+.cform button:hover,.cform .btn:hover{background:#b8955a}
+.cform input:focus,.cform select:focus,.cform textarea:focus{border-color:#c9a96e;outline:none;box-shadow:0 0 0 3px rgba(201,169,110,.25)}
+/* hero centred */
+.hero .wrap{text-align:center}
+.hero h1,.hero p{margin-left:auto;margin-right:auto}
+.hero h1{max-width:760px}
+.hero p{max-width:560px}
+.hero .ctas{justify-content:center}
+.hero:before{background:rgba(0,0,0,.6)}
+.hero .btn.ghost:hover{background:rgba(255,255,255,.12)}

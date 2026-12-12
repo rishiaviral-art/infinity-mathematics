@@ -1,5 +1,5 @@
 /* Silver theme for the resources page: Apple system font, soft grey, navy and blue */
-:root{--charcoal:#1d1d1f;--off-white:#f5f5f7;--gold:#0071e3;--light-gray:#d2d2d7;--text-gray:#6e6e73}
+:root{--charcoal:#1d1d1f;--off-white:#f5f5f7;--gold:#c9a96e;--light-gray:#d2d2d7;--text-gray:#6e6e73}
 body,h1,h2,h3,h4,p,a,span,button,select,input,label,strong,em,li{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Inter,system-ui,sans-serif!important}
 body{-webkit-font-smoothing:antialiased;font-weight:400;background:#f5f5f7;color:#1d1d1f}
 h1,h2,h3,h4{font-weight:600!important;letter-spacing:-.02em;color:#1d2a44}
@@ -11,6 +11,6 @@ h1,h2,h3,h4{font-weight:600!important;letter-spacing:-.02em;color:#1d2a44}
 .course-tab{border-radius:12px}
 .dl-btn,.ms-btn,.cta-button{border-radius:980px}
 #papers-footer{background:#e8e8ed;color:#6e6e73}
-.board-tab.active{background:rgba(0,113,227,.06)}
+.board-tab.active{background:rgba(201,169,110,.06)}
 .booklets-panel{background:#fff}
-.course-tab.active,.panel-status.ready{background:rgba(0,113,227,.07)}
+.course-tab.active,.panel-status.ready{background:rgba(201,169,110,.07)}
