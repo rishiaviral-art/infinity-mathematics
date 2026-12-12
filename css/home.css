@@ -20,7 +20,7 @@ nav a:not(.btn):hover{color:var(--charcoal)}
 .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.7);color:#fff}
 
 /* hero */
-.hero{position:relative;min-height:82vh;display:flex;align-items:center;color:#fff;background:#222 url(../assets/hero.jpeg) center/cover}
+.hero{position:relative;min-height:82vh;display:flex;align-items:center;color:#fff;background:#222 url(../assets/hero-wall.jpeg) center/cover}
 .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.7) 0%,rgba(0,0,0,.62) 55%,rgba(0,0,0,.4) 100%)}
 .hero h1,.hero p,.eyebrow{text-shadow:0 2px 14px rgba(0,0,0,.6)}
 .hero .wrap{position:relative}
