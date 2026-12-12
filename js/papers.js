@@ -57,10 +57,10 @@ const CATALOG = [
           },
           {
             title: "Advanced Set B",
-            topics: "Standard form & surds · Indices · Expanding & factorising · Index equations · Percentages · Ratio · Rearranging · Simultaneous equations · Inequalities · Sequences · Proportion · Bounds · Algebraic fractions · Similar shapes · Mensuration · Differentiation · Probability · Vectors · Functions",
+            topics: "Standard form · Recurring decimals · Parallel lines · Proportion · Speed–time graphs · Constructions · Algebra · Coordinate geometry · Similar shapes · Probability · Circle theorems · Indices · Transformations · Sequences · Functions · Vectors · Differentiation · Trig graphs",
             marks: 100,
-            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__Set_B__QP.pdf?v=2",
-            ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__Set_B__Mark_Scheme.pdf"
+            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__Set_B__QP.pdf?v=3",
+            ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper2__Set_B__Mark_Scheme.pdf?v=3"
           }
         ]
       },
@@ -87,17 +87,17 @@ const CATALOG = [
         bonus: [
           {
             title: "Advanced Set A",
-            topics: "Finance · Mensuration · Algebra & quadratics · Trigonometry · Kinematics · Probability · Sequences · Functions · Differentiation · Coordinate geometry · Statistics",
+            topics: "Finance · Cubic graphs · Sine & cosine rules · Cumulative frequency · Mensuration · 3-D trigonometry · Probability · Functions · Differentiation · Sequences",
             marks: 100,
-            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__QP.pdf?v=2",
-            ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__Mark_Scheme.pdf"
+            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__QP.pdf?v=3",
+            ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__Mark_Scheme.pdf?v=3"
           },
           {
             title: "Advanced Set B",
-            topics: "Finance & growth · Mensuration & density · Algebra & quadratics · Bearings · Kinematics · Probability · Sequences · Functions · Differentiation · Vectors · Statistics",
+            topics: "Money & percentages · Transformations · Histograms · Bearings · Sectors & cones · Quadratics · Vectors · Scatter diagrams · Differentiation · Venn diagrams · Functions",
             marks: 100,
-            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__Set_B__QP.pdf?v=2",
-            ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__Set_B__Mark_Scheme.pdf"
+            qp: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__Set_B__QP.pdf?v=3",
+            ms: "papers/0580/Infinity_Advanced__0580_Bonus_Paper4__Set_B__Mark_Scheme.pdf?v=3"
           }
         ]
       }
