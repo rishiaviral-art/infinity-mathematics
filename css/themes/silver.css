@@ -46,3 +46,4 @@ h1,h2,h3,.brand b{color:#1d2a44}
 .hero .ctas{justify-content:center}
 .hero:before{background:rgba(0,0,0,.6)}
 .hero .btn.ghost:hover{background:rgba(255,255,255,.12)}
+@media(max-width:820px){header .hdr{justify-content:center}header nav{display:none}}
