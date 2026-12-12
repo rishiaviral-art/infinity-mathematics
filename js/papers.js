@@ -412,7 +412,6 @@ function topicSheetsHTML(sheets, step) {
         <span class="step-mark" aria-hidden="true">${step || 3}</span>
         <h3>Topic-wise sets</h3>
         ${sheets && sheets.length ? `<span class="paper-meta">Calculator · 45–50 marks each</span>` : ""}
-        <span class="paper-note">${sheets && sheets.length ? "Genuine Cambridge Paper 4 questions (2017 onwards), one focused sheet per topic, each with a full mark scheme." : "One focused sheet per topic, each with a full mark scheme."}</span>
       </div>
       ${body}
     </div>`;
