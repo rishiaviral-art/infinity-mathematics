@@ -131,7 +131,26 @@ const CATALOG = [
     code: "Cambridge 0606",
     board: "cambridge",
     tab: { code: "0606", name: "Add Maths" },
-    booklets: [{ title: "Formula booklet — 0606", desc: "", href: "" }],
+    booklets: [{ title: "Formula booklet — 0606", desc: "", href: "papers/0606/Infinity_0606_Formula_Booklet.pdf" }],
+    topicMeta: "50 marks each",
+    topicSheets: [
+      { title: "Arithmetic and geometric progressions", topics: "Recognising APs and GPs · nth term and sums · Sum to infinity · Convergence · Least n problems · Savings and salaries", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Arithmetic_and_geometric_progressions__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Arithmetic_and_geometric_progressions__Mark_Scheme.pdf" },
+      { title: "Binomial expansion", topics: "Expanding (a + b)^n · General term · Coefficient of a power · Term independent of x · Products of expansions · Unknown n or constant", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Binomial_expansion__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Binomial_expansion__Mark_Scheme.pdf" },
+      { title: "Circular measure", topics: "Radians · Arc length · Sector area · Segments · Perimeters · Composite shapes", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Circular_measure__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Circular_measure__Mark_Scheme.pdf" },
+      { title: "Coordinate geometry of the circle", topics: "Equation of a circle · Centre and radius · Tangents · Line meets circle · Chords · Two circles", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Coordinate_geometry_of_the_circle__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Coordinate_geometry_of_the_circle__Mark_Scheme.pdf" },
+      { title: "Differentiation", topics: "Standard derivatives · Chain, product and quotient rules · Tangents and normals · Stationary points · Rates of change · Small increments · Maxima and minima", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Differentiation__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Differentiation__Mark_Scheme.pdf" },
+      { title: "Equations, inequalities and graphs", topics: "Modulus equations · Modulus inequalities · Substitution to a quadratic · Cubic graphs and their moduli · Cubic inequalities · Simultaneous equations", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Equations_inequalities_and_graphs__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Equations_inequalities_and_graphs__Mark_Scheme.pdf" },
+      { title: "Functions", topics: "Domain and range · Composite functions · Inverse functions · Modulus graphs · Restricted domains · Reflection in y = x", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Functions__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Functions__Mark_Scheme.pdf" },
+      { title: "Integration", topics: "Indefinite integrals · Finding a curve from its gradient · Differentiate then integrate · Definite integrals · Area under a curve · Area between a curve and a line", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Integration__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Integration__Mark_Scheme.pdf" },
+      { title: "Kinematics", topics: "Displacement, velocity and acceleration · Instantaneous rest · Distance travelled · Exponential and trigonometric motion · Displacement–time graphs · Velocity–time and acceleration–time graphs", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Kinematics__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Kinematics__Mark_Scheme.pdf" },
+      { title: "Logarithms and exponentials", topics: "Laws of logarithms · Change of base · Exponential equations · Logarithmic equations · Graphs of exponential and logarithmic functions", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Logarithms_and_exponentials__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Logarithms_and_exponentials__Mark_Scheme.pdf" },
+      { title: "Permutations and combinations", topics: "Factorials · nPr and nCr · Arrangements with conditions · Numbers from digits · Committees · At least one", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Permutations_and_combinations__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Permutations_and_combinations__Mark_Scheme.pdf" },
+      { title: "Polynomials", topics: "Remainder theorem · Factor theorem · Unknown coefficients · Algebraic division · Factorising cubics · Solving cubic equations", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Polynomials__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Polynomials__Mark_Scheme.pdf" },
+      { title: "Quadratic functions", topics: "Completing the square · Maximum and minimum · Sketching and range · Discriminant · Line and curve · Quadratic inequalities", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Quadratic_functions__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Quadratic_functions__Mark_Scheme.pdf" },
+      { title: "Straight-line graphs", topics: "Equation of a line · Parallel and perpendicular · Midpoint and length · Areas from coordinates · Line meets curve · Linear law", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Straight-line_graphs__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Straight-line_graphs__Mark_Scheme.pdf" },
+      { title: "Trigonometry", topics: "Six trigonometric functions · Amplitude and period · Graphs · Identities · Equations in degrees and radians · Proofs", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Trigonometry__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Trigonometry__Mark_Scheme.pdf" },
+      { title: "Vectors", topics: "Position and unit vectors · Magnitude · Vector geometry with ratios · Resultant velocity · r = r₀ + tv · Collisions · River and wind problems", marks: 50, qp: "papers/0606/Infinity_Topic__0606__Vectors__QP.pdf", ms: "papers/0606/Infinity_Topic__0606__Vectors__Mark_Scheme.pdf" }
+    ],
     papers: [
       {
         name: "Paper 1",
@@ -155,7 +174,25 @@ const CATALOG = [
     code: "Cambridge 0607 · Extended",
     board: "cambridge",
     tab: { code: "0607", name: "Intl Maths" },
-    booklets: [{ title: "Formula booklet — 0607", desc: "", href: "" }],
+    booklets: [{ title: "Formula booklet — 0607", desc: "", href: "papers/0607/Infinity_0607_Formula_Booklet.pdf" }],
+    topicMeta: "50 marks each",
+    topicSheets: [
+      { title: "Algebraic manipulation", topics: "Expanding brackets · Factorising · Cubics with a given factor · Algebraic fractions · Indices · Changing the subject", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Algebraic_manipulation__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Algebraic_manipulation__Mark_Scheme.pdf" },
+      { title: "Coordinate geometry", topics: "Length and midpoint · Gradient · Equations of lines · Parallel and perpendicular lines · Perpendicular bisectors · Areas from coordinates", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Coordinate_geometry__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Coordinate_geometry__Mark_Scheme.pdf" },
+      { title: "Equations and inequalities", topics: "Linear and fractional equations · Simultaneous equations · Quadratic equations · Forming equations · Linear and quadratic inequalities · Regions", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Equations_and_inequalities__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Equations_and_inequalities__Mark_Scheme.pdf" },
+      { title: "Functions", topics: "Function notation · Domain and range · Composite functions · Inverse functions · Quadratic functions · Logarithms", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Functions__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Functions__Mark_Scheme.pdf" },
+      { title: "Geometry", topics: "Angle facts · Polygons · Symmetry · Congruence · Similarity and scale factors · Circle theorems", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Geometry__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Geometry__Mark_Scheme.pdf" },
+      { title: "Graphs and the GDC", topics: "Recognising graphs · Zeros and turning points · Intersections · Asymptotes · Transformations · Inequalities from graphs", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Graphs_and_the_GDC__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Graphs_and_the_GDC__Mark_Scheme.pdf" },
+      { title: "Mensuration", topics: "Unit conversions · Compound shapes · Arcs and sectors · Prisms and cylinders · Cones, pyramids and spheres · Frustums · Compound solids", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Mensuration__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Mensuration__Mark_Scheme.pdf" },
+      { title: "Number", topics: "Types of number · Primes, HCF and LCM · Recurring decimals · Indices · Standard form · Bounds · Surds", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Number__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Number__Mark_Scheme.pdf" },
+      { title: "Percentages and growth", topics: "Ratio and rates · Percentage change · Reverse percentages · Simple and compound interest · Exponential growth and decay · Currency conversion", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Percentages_and_growth__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Percentages_and_growth__Mark_Scheme.pdf" },
+      { title: "Probability and sets", topics: "Set notation · Venn diagrams · Relative and expected frequency · Sample spaces · Tree diagrams · Mutually exclusive and independent events", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Probability_and_sets__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Probability_and_sets__Mark_Scheme.pdf" },
+      { title: "Proportion and variation", topics: "Direct variation · Inverse variation · Squares, cubes and roots · Percentage change effects · Rates · Best value", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Proportion_and_variation__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Proportion_and_variation__Mark_Scheme.pdf" },
+      { title: "Sequences", topics: "Term-to-term rules · Linear nth term · Patterns from diagrams · Quadratic sequences · Cubic sequences · Exponential sequences", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Sequences__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Sequences__Mark_Scheme.pdf" },
+      { title: "Statistics", topics: "Averages and range · Quartiles and IQR · Grouped data · Cumulative frequency · Scatter diagrams · Linear regression on a GDC", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Statistics__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Statistics__Mark_Scheme.pdf" },
+      { title: "Transformations and vectors", topics: "Reflections and rotations · Enlargement · Translation · Combined and inverse transformations · Column vectors and magnitude · Vector geometry", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Transformations_and_vectors__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Transformations_and_vectors__Mark_Scheme.pdf" },
+      { title: "Trigonometry", topics: "Right-angled triangles · Elevation and depression · Sine and cosine rules · Bearings · Ambiguous case · 3D trigonometry · Trig graphs and equations", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Trigonometry__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Trigonometry__Mark_Scheme.pdf" }
+    ],
     papers: [
       {
         name: "Paper 2",
@@ -392,7 +429,7 @@ function topicCardHTML(s) {
       </div>`;
 }
 
-function topicSheetsHTML(sheets, step) {
+function topicSheetsHTML(sheets, step, meta) {
   let body;
   if (!sheets || sheets.length === 0) {
     body = `<p class="lane-empty">Topic sheets are being added — check back soon.</p>`;
@@ -411,7 +448,7 @@ function topicSheetsHTML(sheets, step) {
       <div class="paper-head">
         <span class="step-mark" aria-hidden="true">${step || 3}</span>
         <h3>Topic-wise sets</h3>
-        ${sheets && sheets.length ? `<span class="paper-meta">Calculator · 45–50 marks each</span>` : ""}
+        ${sheets && sheets.length ? `<span class="paper-meta">${meta || "Calculator · 45–50 marks each"}</span>` : ""}
       </div>
       ${body}
     </div>`;
@@ -432,7 +469,7 @@ function panelHTML(course) {
       ${bookletsHTML(course.booklets)}
       ${papersHTML(course.papers)}
       ${bonusHTML(course.papers)}
-      ${topicSheetsHTML(course.topicSheets, bonusHTML(course.papers) ? 4 : 3)}
+      ${topicSheetsHTML(course.topicSheets, bonusHTML(course.papers) ? 4 : 3, course.topicMeta)}
     </div>`;
 }
 
