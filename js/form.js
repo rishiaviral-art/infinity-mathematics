@@ -26,7 +26,7 @@ function getFormData() {
         name: document.getElementById("name").value.trim(),
         phone: iti.getNumber(),
         email: document.getElementById("email").value.trim(),
-        school: document.getElementById("school").value.trim(),
+        school: (document.getElementById("schoolSel").value === "other" ? document.getElementById("school").value.trim() : document.getElementById("schoolSel").value),
         board: document.getElementById("board").value,
         year: document.getElementById("year").value,
         term: document.getElementById("term").value
@@ -127,7 +127,7 @@ form.addEventListener("submit", async function(e){
         setButtonSuccess();
 
         isSubmitted = true;
-        form.reset();
+        form.reset(); document.getElementById("school").style.display = "none";
 
     } catch(err){
 
@@ -151,4 +151,15 @@ form.addEventListener("submit", async function(e){
     new IntersectionObserver(function(entries){
         mailBtn.classList.toggle("away", entries[0].isIntersecting);
     }, { threshold: 0 }).observe(contact);
+})();
+
+// School dropdown: "Other" reveals a text box
+(function(){
+    const sel = document.getElementById("schoolSel"), box = document.getElementById("school");
+    if(!sel || !box) return;
+    sel.addEventListener("change", function(){
+        const other = sel.value === "other";
+        box.style.display = other ? "block" : "none";
+        if(other) box.focus(); else box.value = "";
+    });
 })();

@@ -87,3 +87,13 @@ section[id]{scroll-margin-top:84px}
  #about{padding-bottom:36px}
  .classroom{padding-top:36px}
 }
+/* hero fades into the page; universities strip on the page colour */
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:110px;z-index:1;pointer-events:none;background:linear-gradient(to bottom,rgba(248,248,246,0) 0%,rgba(248,248,246,.55) 55%,var(--off) 100%)}
+.hero .wrap{padding-bottom:40px}
+.unis{background:var(--off);color:var(--charcoal);padding:6px 0 26px}
+.unis .wrap{border-top:1px solid rgba(201,169,97,.5);border-bottom:1px solid rgba(201,169,97,.5);padding-top:20px;padding-bottom:18px}
+.unis .sec-head h2{color:var(--charcoal)}
+.unis .uni span{color:var(--grey)}
+.unis .uni .logo{background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.08);border:1px solid #eeeeea}
+.unis .marquee{padding:4px 0 8px}
+@media(max-width:820px){.hero:after{height:80px}.hero .wrap{padding-bottom:72px}.unis{padding:4px 0 20px}.unis .wrap{padding-top:16px;padding-bottom:14px}}
