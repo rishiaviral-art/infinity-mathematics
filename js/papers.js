@@ -156,14 +156,16 @@ const CATALOG = [
         name: "Paper 1",
         meta: "Non-calculator · 2 hours · 80 marks",
         note: "Functions, calculus, trigonometry.",
-        sample: [{ title: "Infinity Set A", topics: "Quadratics · Circular measure · Logarithms · Calculus · Functions", marks: 80, qp: "papers/0606/Infinity_Set_A__0606_Paper1__QP.pdf?v=2", ms: "papers/0606/Infinity_Set_A__0606_Paper1__Mark_Scheme.pdf?v=2" }],
+        sample: [{ title: "Infinity Set A", topics: "Quadratics · Circular measure · Logarithms · Calculus · Functions", marks: 80, qp: "papers/0606/Infinity_Set_A__0606_Paper1__QP.pdf?v=2", ms: "papers/0606/Infinity_Set_A__0606_Paper1__Mark_Scheme.pdf?v=2" },
+          { title: "Infinity Set B", topics: "Modulus graphs · Permutations · Logarithms · Binomial · Polynomials · Calculus · Kinematics", marks: 80, qp: "papers/0606/Infinity_Set_B__0606_Paper1__QP.pdf", ms: "papers/0606/Infinity_Set_B__0606_Paper1__Mark_Scheme.pdf" }],
         bonus: []
       },
       {
         name: "Paper 2",
         meta: "Calculator · 2 hours · 80 marks",
         note: "Structured problem solving.",
-        sample: [{ title: "Infinity Set A", topics: "Kinematics · Vectors · Binomial · Calculus · Functions", marks: 80, qp: "papers/0606/Infinity_Set_A__0606_Paper2__QP.pdf?v=2", ms: "papers/0606/Infinity_Set_A__0606_Paper2__Mark_Scheme.pdf?v=2" }],
+        sample: [{ title: "Infinity Set A", topics: "Kinematics · Vectors · Binomial · Calculus · Functions", marks: 80, qp: "papers/0606/Infinity_Set_A__0606_Paper2__QP.pdf?v=2", ms: "papers/0606/Infinity_Set_A__0606_Paper2__Mark_Scheme.pdf?v=2" },
+          { title: "Infinity Set B", topics: "Trig graphs · Coordinate geometry · Circular measure · Vectors · Calculus · Kinematics", marks: 80, qp: "papers/0606/Infinity_Set_B__0606_Paper2__QP.pdf", ms: "papers/0606/Infinity_Set_B__0606_Paper2__Mark_Scheme.pdf" }],
         bonus: []
       }
     ]
@@ -196,16 +198,22 @@ const CATALOG = [
     papers: [
       {
         name: "Paper 2",
-        meta: "Non-calculator",
+        meta: "Non-calculator · 1 hour 30 minutes · 75 marks",
         note: "",
-        sample: [],
+        sample: [
+          { title: "Infinity Set A", topics: "Standard form · Surds · Statistics · Sequences · Graphs · Probability · Trigonometry · Functions", marks: 75, qp: "papers/0607/Infinity_Set_A__0607_Paper2__QP.pdf", ms: "papers/0607/Infinity_Set_A__0607_Paper2__Mark_Scheme.pdf" },
+          { title: "Infinity Set B", topics: "Number · Factorising · Surds · Sequences · Cumulative frequency · Functions · Graphs", marks: 75, qp: "papers/0607/Infinity_Set_B__0607_Paper2__QP.pdf", ms: "papers/0607/Infinity_Set_B__0607_Paper2__Mark_Scheme.pdf" }
+        ],
         bonus: []
       },
       {
         name: "Paper 4",
-        meta: "Calculator",
+        meta: "Calculator · 1 hour 30 minutes · 75 marks",
         note: "Extended structured questions.",
-        sample: [{ title: "Infinity Set A", topics: "Number · Algebra · Geometry · Statistics · Trigonometry", marks: 75, qp: "", ms: "" }],
+        sample: [
+          { title: "Infinity Set A", topics: "Compound interest · Cumulative frequency · Regression · Mensuration · Probability · Bearings", marks: 75, qp: "papers/0607/Infinity_Set_A__0607_Paper4__QP.pdf", ms: "papers/0607/Infinity_Set_A__0607_Paper4__Mark_Scheme.pdf" },
+          { title: "Infinity Set B", topics: "Currency · Sectors · Probability · Regression · Functions · Vectors · Bearings", marks: 75, qp: "papers/0607/Infinity_Set_B__0607_Paper4__QP.pdf", ms: "papers/0607/Infinity_Set_B__0607_Paper4__Mark_Scheme.pdf" }
+        ],
         bonus: []
       }
     ]
