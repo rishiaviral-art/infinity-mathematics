@@ -102,3 +102,7 @@ section[id]{scroll-margin-top:84px}
 /* clean hero: even warm overlay, straight edge */
 @media(max-width:820px){.hero:before{background:rgba(24,19,12,.66)}}
 .unis{padding-top:28px}
+/* hero: one flat tint, no fade anywhere */
+.hero:after{content:none!important;display:none!important;background:none!important}
+.hero:before{background:rgba(24,19,12,.66)!important;-webkit-mask-image:none;mask-image:none}
+.hero{-webkit-mask-image:none;mask-image:none}
