@@ -179,7 +179,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 }
 
 /* moving banner: photos drift left to right; the track holds the set twice so the loop is seamless */
-.hero{background:#222;overflow:hidden}
+.hero{background:#222 url(../assets/hero-wall.jpeg) center/cover;overflow:hidden}
 .hero-reel{position:absolute;inset:0;overflow:hidden}
 .hero-track{display:flex;height:100%;width:max-content;animation:reel 70s linear infinite;will-change:transform}
 .hero-track img{height:100%;width:auto;display:block;flex:none}
