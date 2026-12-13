@@ -1027,6 +1027,24 @@ body {
     margin-bottom: 0.6rem;
 }
 
+/* Equal-height set cards: every card in a stack or grid gets the same
+   height, the two columns of a pair stretch to match, and the buttons
+   sit along the bottom of each card. */
+.card-stack,
+.card-grid { grid-auto-rows: 1fr; }
+
+.bonus-col,
+.paper-pair .paper-panel,
+.paper-pair .set-lane {
+    display: flex;
+    flex-direction: column;
+}
+.paper-pair .set-lane { flex: 1; }
+.bonus-col > .card-stack,
+.paper-pair .set-lane > .card-stack { flex: 1; }
+
+.paper-card .card-actions { margin-top: auto; }
+
 /* ================================
    SAMPLE PAPERS — FOOTER
    ================================ */
