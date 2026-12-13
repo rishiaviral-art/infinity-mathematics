@@ -28,7 +28,7 @@ function getFormData() {
         email: document.getElementById("email").value.trim(),
         school: (document.getElementById("schoolSel").value === "other" ? document.getElementById("school").value.trim() : document.getElementById("schoolSel").value),
         board: document.getElementById("board").value,
-        year: document.getElementById("year").value,
+        year: (document.getElementById("year").value === "other" ? document.getElementById("yearOther").value.trim() : document.getElementById("year").value),
         term: document.getElementById("term").value
     };
 }
@@ -127,7 +127,7 @@ form.addEventListener("submit", async function(e){
         setButtonSuccess();
 
         isSubmitted = true;
-        form.reset(); document.getElementById("school").style.display = "none";
+        form.reset(); document.getElementById("school").style.display = "none"; document.getElementById("yearOther").style.display = "none";
 
     } catch(err){
 
@@ -156,6 +156,17 @@ form.addEventListener("submit", async function(e){
 // School dropdown: "Other" reveals a text box
 (function(){
     const sel = document.getElementById("schoolSel"), box = document.getElementById("school");
+    if(!sel || !box) return;
+    sel.addEventListener("change", function(){
+        const other = sel.value === "other";
+        box.style.display = other ? "block" : "none";
+        if(other) box.focus(); else box.value = "";
+    });
+})();
+
+// Year dropdown: "Others" reveals a text box (for students below Year 9)
+(function(){
+    const sel = document.getElementById("year"), box = document.getElementById("yearOther");
     if(!sel || !box) return;
     sel.addEventListener("change", function(){
         const other = sel.value === "other";
