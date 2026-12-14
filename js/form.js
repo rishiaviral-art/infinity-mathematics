@@ -29,7 +29,8 @@ function getFormData() {
         school: (document.getElementById("schoolSel").value === "other" ? document.getElementById("school").value.trim() : document.getElementById("schoolSel").value),
         board: document.getElementById("board").value,
         year: (document.getElementById("year").value === "other" ? document.getElementById("yearOther").value.trim() : document.getElementById("year").value),
-        term: document.getElementById("term").value
+        term: document.getElementById("term").value,
+        note: document.getElementById("note").value.trim().replace(/\s+/g, " ")
     };
 }
 
@@ -111,7 +112,10 @@ form.addEventListener("submit", async function(e){
 
         // The sign-up sheet has no academic-year column yet, so the year
         // also rides in the "Year group" column, e.g. "11 (2027-2028)".
-        const payload = Object.assign({}, data, { year: data.year + " (" + data.term + ")" });
+        // The optional note has no column either, so it rides there too.
+        const yearCell = data.year + " (" + data.term + ")" + (data.note ? " · Note: " + data.note : "");
+        const payload = Object.assign({}, data, { year: yearCell });
+        delete payload.note;
 
         const res = await fetch(
             "https://script.google.com/macros/s/AKfycbyNBuBRcmQiWkbkmMmFJHz44MPk5JpwadJj7SPNqJfW_hCORbduAzzAbpd-WqF6lle3tw/exec",
@@ -127,7 +131,7 @@ form.addEventListener("submit", async function(e){
         setButtonSuccess();
 
         isSubmitted = true;
-        form.reset(); document.getElementById("school").style.display = "none"; document.getElementById("yearOther").style.display = "none";
+        form.reset(); document.getElementById("school").style.display = "none"; document.getElementById("yearOther").style.display = "none"; closeNote();
 
     } catch(err){
 
@@ -174,3 +178,17 @@ form.addEventListener("submit", async function(e){
         if(other) box.focus(); else box.value = "";
     });
 })();
+
+// Optional note: a small "+ Add a note" link that opens a one-line box which grows as they type
+const noteBtn = document.querySelector(".note-toggle"), noteBox = document.getElementById("note");
+function fitNote(){ noteBox.style.height = "auto"; noteBox.style.height = noteBox.scrollHeight + 2 + "px"; }
+function closeNote(){ if(!noteBtn || !noteBox) return; noteBox.hidden = true; noteBox.style.height = ""; noteBtn.setAttribute("aria-expanded", "false"); }
+if(noteBtn && noteBox){
+    noteBtn.addEventListener("click", function(){
+        noteBox.hidden = false;
+        noteBtn.setAttribute("aria-expanded", "true");
+        fitNote();
+        noteBox.focus();
+    });
+    noteBox.addEventListener("input", fitNote);
+}
