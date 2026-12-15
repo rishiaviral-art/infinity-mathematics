@@ -1115,6 +1115,13 @@ const IB_EXTRAS = {
           "marks": 80,
           "qp": "papers/ib-aa-sl/Infinity_Set_A__IB_AA_SL_Paper1__QP.pdf",
           "ms": "papers/ib-aa-sl/Infinity_Set_A__IB_AA_SL_Paper1__Mark_Scheme.pdf"
+        },
+        "setB": {
+          "title": "Infinity Set B",
+          "topics": "Functions and transformations · Integration and area · Statistics and probability distributions · Proof and the binomial theorem · Quadratics and tangents",
+          "marks": 80,
+          "qp": "papers/ib-aa-sl/Infinity_Set_B__IB_AA_SL_Paper1__QP.pdf",
+          "ms": "papers/ib-aa-sl/Infinity_Set_B__IB_AA_SL_Paper1__Mark_Scheme.pdf"
         }
       },
       "2": {
@@ -1125,6 +1132,13 @@ const IB_EXTRAS = {
           "marks": 80,
           "qp": "papers/ib-aa-sl/Infinity_Set_A__IB_AA_SL_Paper2__QP.pdf",
           "ms": "papers/ib-aa-sl/Infinity_Set_A__IB_AA_SL_Paper2__Mark_Scheme.pdf"
+        },
+        "setB": {
+          "title": "Infinity Set B",
+          "topics": "Trigonometry and 3D geometry · Exponential models · Statistics and discrete distributions · Kinematics and optimisation · Rational functions and inverses · Normal and binomial distributions",
+          "marks": 80,
+          "qp": "papers/ib-aa-sl/Infinity_Set_B__IB_AA_SL_Paper2__QP.pdf",
+          "ms": "papers/ib-aa-sl/Infinity_Set_B__IB_AA_SL_Paper2__Mark_Scheme.pdf"
         }
       }
     }
@@ -1177,6 +1191,13 @@ const IB_EXTRAS = {
           "marks": 110,
           "qp": "papers/ib-aa-hl/Infinity_Set_A__IB_AA_HL_Paper1__QP.pdf",
           "ms": "papers/ib-aa-hl/Infinity_Set_A__IB_AA_HL_Paper1__Mark_Scheme.pdf"
+        },
+        "setB": {
+          "title": "Infinity Set B",
+          "topics": "Functions and graphs · Statistics and probability · Trigonometry and complex numbers · Proof and polynomials · Series and calculus · Vectors and planes",
+          "marks": 110,
+          "qp": "papers/ib-aa-hl/Infinity_Set_B__IB_AA_HL_Paper1__QP.pdf",
+          "ms": "papers/ib-aa-hl/Infinity_Set_B__IB_AA_HL_Paper1__Mark_Scheme.pdf"
         }
       },
       "2": {
@@ -1187,6 +1208,13 @@ const IB_EXTRAS = {
           "marks": 110,
           "qp": "papers/ib-aa-hl/Infinity_Set_A__IB_AA_HL_Paper2__QP.pdf",
           "ms": "papers/ib-aa-hl/Infinity_Set_A__IB_AA_HL_Paper2__Mark_Scheme.pdf"
+        },
+        "setB": {
+          "title": "Infinity Set B",
+          "topics": "Statistics and conditional probability · Circular functions and modelling · Binomial theorem and complex numbers · Limits, lines and planes · Areas, volumes of revolution and related rates · Continuous random variables",
+          "marks": 110,
+          "qp": "papers/ib-aa-hl/Infinity_Set_B__IB_AA_HL_Paper2__QP.pdf",
+          "ms": "papers/ib-aa-hl/Infinity_Set_B__IB_AA_HL_Paper2__Mark_Scheme.pdf"
         }
       },
       "3": {
@@ -1197,6 +1225,13 @@ const IB_EXTRAS = {
           "marks": 55,
           "qp": "papers/ib-aa-hl/Infinity_Set_A__IB_AA_HL_Paper3__QP.pdf",
           "ms": "papers/ib-aa-hl/Infinity_Set_A__IB_AA_HL_Paper3__Mark_Scheme.pdf"
+        },
+        "setB": {
+          "title": "Infinity Set B",
+          "topics": "Regular polygons and trigonometry · Maclaurin series and limits · Diophantine equations · Surface area of revolution · Implicit and chain-rule differentiation · Transformations of graphs",
+          "marks": 55,
+          "qp": "papers/ib-aa-hl/Infinity_Set_B__IB_AA_HL_Paper3__QP.pdf",
+          "ms": "papers/ib-aa-hl/Infinity_Set_B__IB_AA_HL_Paper3__Mark_Scheme.pdf"
         }
       }
     }
@@ -1249,6 +1284,13 @@ const IB_EXTRAS = {
           "marks": 80,
           "qp": "papers/ib-ai-sl/Infinity_Set_A__IB_AI_SL_Paper1__QP.pdf",
           "ms": "papers/ib-ai-sl/Infinity_Set_A__IB_AI_SL_Paper1__Mark_Scheme.pdf"
+        },
+        "setB": {
+          "title": "Infinity Set B",
+          "topics": "Trigonometry, 3D geometry and bounds · Financial maths, sequences and logarithms · t-test and conditional probability · Normal distribution · Functions, models and calculus",
+          "marks": 80,
+          "qp": "papers/ib-ai-sl/Infinity_Set_B__IB_AI_SL_Paper1__QP.pdf",
+          "ms": "papers/ib-ai-sl/Infinity_Set_B__IB_AI_SL_Paper1__Mark_Scheme.pdf"
         }
       },
       "2": {
@@ -1259,6 +1301,13 @@ const IB_EXTRAS = {
           "marks": 80,
           "qp": "papers/ib-ai-sl/Infinity_Set_A__IB_AI_SL_Paper2__QP.pdf",
           "ms": "papers/ib-ai-sl/Infinity_Set_A__IB_AI_SL_Paper2__Mark_Scheme.pdf"
+        },
+        "setB": {
+          "title": "Infinity Set B",
+          "topics": "Cumulative frequency and the χ² goodness of fit test · Right-angled trigonometry and circular arcs · Loans and amortization · Sinusoidal models · Differentiation and optimisation",
+          "marks": 80,
+          "qp": "papers/ib-ai-sl/Infinity_Set_B__IB_AI_SL_Paper2__QP.pdf",
+          "ms": "papers/ib-ai-sl/Infinity_Set_B__IB_AI_SL_Paper2__Mark_Scheme.pdf"
         }
       }
     }
@@ -1311,6 +1360,13 @@ const IB_EXTRAS = {
           "marks": 110,
           "qp": "papers/ib-ai-hl/Infinity_Set_A__IB_AI_HL_Paper1__QP.pdf",
           "ms": "papers/ib-ai-hl/Infinity_Set_A__IB_AI_HL_Paper1__Mark_Scheme.pdf"
+        },
+        "setB": {
+          "title": "Infinity Set B",
+          "topics": "Linear systems, loans and logarithmic scales · 3D trigonometry, vectors and graph transformations · Chi-squared, normal and binomial hypothesis tests · Graph theory and adjacency matrices · Related rates, phase portraits and Euler's method",
+          "marks": 110,
+          "qp": "papers/ib-ai-hl/Infinity_Set_B__IB_AI_HL_Paper1__QP.pdf",
+          "ms": "papers/ib-ai-hl/Infinity_Set_B__IB_AI_HL_Paper1__Mark_Scheme.pdf"
         }
       },
       "2": {
@@ -1321,6 +1377,13 @@ const IB_EXTRAS = {
           "marks": 110,
           "qp": "papers/ib-ai-hl/Infinity_Set_A__IB_AI_HL_Paper2__QP.pdf",
           "ms": "papers/ib-ai-hl/Infinity_Set_A__IB_AI_HL_Paper2__Mark_Scheme.pdf"
+        },
+        "setB": {
+          "title": "Infinity Set B",
+          "topics": "Quartiles, outliers and Spearman's rank · Circular segments and rates of change · Sampling and the t-test · Coupled differential equations and Euler's method · Binomial expected values · Transformations of graphs and matrices",
+          "marks": 110,
+          "qp": "papers/ib-ai-hl/Infinity_Set_B__IB_AI_HL_Paper2__QP.pdf",
+          "ms": "papers/ib-ai-hl/Infinity_Set_B__IB_AI_HL_Paper2__Mark_Scheme.pdf"
         }
       },
       "3": {
@@ -1331,6 +1394,13 @@ const IB_EXTRAS = {
           "marks": 55,
           "qp": "papers/ib-ai-hl/Infinity_Set_A__IB_AI_HL_Paper3__QP.pdf",
           "ms": "papers/ib-ai-hl/Infinity_Set_A__IB_AI_HL_Paper3__Mark_Scheme.pdf"
+        },
+        "setB": {
+          "title": "Infinity Set B",
+          "topics": "Optimisation with calculus and the GDC · Refraction-type route problems · Binomial model and χ² goodness of fit · Markov chains and transition matrices · Eigenvalues, eigenvectors and steady state",
+          "marks": 55,
+          "qp": "papers/ib-ai-hl/Infinity_Set_B__IB_AI_HL_Paper3__QP.pdf",
+          "ms": "papers/ib-ai-hl/Infinity_Set_B__IB_AI_HL_Paper3__Mark_Scheme.pdf"
         }
       }
     }
@@ -1577,14 +1647,14 @@ const CATALOG = [
         name: "Paper 1 — Pure Mathematics 1",
         meta: "Calculator · 1 hour 50 minutes · 75 marks",
         note: "Quadratics, functions, circular measure, calculus.",
-        sample: [{ title: "Infinity Set A", topics: "Quadratics and functions · Coordinate geometry and circles · Circular measure and trigonometry · Series · Differentiation · Integration", marks: 75, qp: "papers/9709/Infinity_Set_A__9709_Paper1__QP.pdf", ms: "papers/9709/Infinity_Set_A__9709_Paper1__Mark_Scheme.pdf" }],
+        sample: [{ title: "Infinity Set A", topics: "Quadratics and functions · Coordinate geometry and circles · Circular measure and trigonometry · Series · Differentiation · Integration", marks: 75, qp: "papers/9709/Infinity_Set_A__9709_Paper1__QP.pdf", ms: "papers/9709/Infinity_Set_A__9709_Paper1__Mark_Scheme.pdf" }, { title: "Infinity Set B", topics: "Series and binomial expansion · Functions and quadratics · Coordinate geometry and circles · Circular measure and trigonometry · Differentiation and optimisation · Integration", marks: 75, qp: "papers/9709/Infinity_Set_B__9709_Paper1__QP.pdf", ms: "papers/9709/Infinity_Set_B__9709_Paper1__Mark_Scheme.pdf" }],
         bonus: []
       },
       {
         name: "Paper 5 — Probability & Statistics 1",
         meta: "Calculator · 1 hour 15 minutes · 50 marks",
         note: "Representation, permutations, probability, distributions.",
-        sample: [{ title: "Infinity Set A", topics: "Representation of data · Permutations and combinations · Probability · Discrete random variables · Binomial and geometric distributions · Normal distribution", marks: 50, qp: "papers/9709/Infinity_Set_A__9709_Paper5__QP.pdf", ms: "papers/9709/Infinity_Set_A__9709_Paper5__Mark_Scheme.pdf" }],
+        sample: [{ title: "Infinity Set A", topics: "Representation of data · Permutations and combinations · Probability · Discrete random variables · Binomial and geometric distributions · Normal distribution", marks: 50, qp: "papers/9709/Infinity_Set_A__9709_Paper5__QP.pdf", ms: "papers/9709/Infinity_Set_A__9709_Paper5__Mark_Scheme.pdf" }, { title: "Infinity Set B", topics: "Representation of data · Probability · Discrete random variables · Binomial distribution · Permutations and combinations · Normal distribution", marks: 50, qp: "papers/9709/Infinity_Set_B__9709_Paper5__QP.pdf", ms: "papers/9709/Infinity_Set_B__9709_Paper5__Mark_Scheme.pdf" }],
         bonus: []
       }
     ]
@@ -1627,21 +1697,21 @@ const CATALOG = [
         name: "Paper 3 — Pure Mathematics 3",
         meta: "Calculator · 1 hour 50 minutes · 75 marks",
         note: "Algebra, trigonometry, differential equations, vectors.",
-        sample: [{ title: "Infinity Set A", topics: "Algebra and logarithms · Trigonometry · Differentiation and integration · Numerical methods · Differential equations · Vectors and complex numbers", marks: 75, qp: "papers/9709/Infinity_Set_A__9709_Paper3__QP.pdf", ms: "papers/9709/Infinity_Set_A__9709_Paper3__Mark_Scheme.pdf" }],
+        sample: [{ title: "Infinity Set A", topics: "Algebra and logarithms · Trigonometry · Differentiation and integration · Numerical methods · Differential equations · Vectors and complex numbers", marks: 75, qp: "papers/9709/Infinity_Set_A__9709_Paper3__QP.pdf", ms: "papers/9709/Infinity_Set_A__9709_Paper3__Mark_Scheme.pdf" }, { title: "Infinity Set B", topics: "Algebra and series · Trigonometry · Differentiation and integration · Numerical methods · Differential equations · Vectors and complex numbers", marks: 75, qp: "papers/9709/Infinity_Set_B__9709_Paper3__QP.pdf", ms: "papers/9709/Infinity_Set_B__9709_Paper3__Mark_Scheme.pdf" }],
         bonus: []
       },
       {
         name: "Paper 6 — Probability & Statistics 2",
         meta: "Calculator · 1 hour 15 minutes · 50 marks",
         note: "Poisson, sampling, hypothesis testing.",
-        sample: [{ title: "Infinity Set A", topics: "Poisson distribution and approximations · Linear combinations of random variables · Continuous random variables · Sampling and estimation · Hypothesis tests and errors", marks: 50, qp: "papers/9709/Infinity_Set_A__9709_Paper6__QP.pdf", ms: "papers/9709/Infinity_Set_A__9709_Paper6__Mark_Scheme.pdf" }],
+        sample: [{ title: "Infinity Set A", topics: "Poisson distribution and approximations · Linear combinations of random variables · Continuous random variables · Sampling and estimation · Hypothesis tests and errors", marks: 50, qp: "papers/9709/Infinity_Set_A__9709_Paper6__QP.pdf", ms: "papers/9709/Infinity_Set_A__9709_Paper6__Mark_Scheme.pdf" }, { title: "Infinity Set B", topics: "Sampling and the Central Limit theorem · Confidence intervals for a mean · Sums of Poisson variables · Linear combinations of random variables · Continuous random variables · Hypothesis tests and errors", marks: 50, qp: "papers/9709/Infinity_Set_B__9709_Paper6__QP.pdf", ms: "papers/9709/Infinity_Set_B__9709_Paper6__Mark_Scheme.pdf" }],
         bonus: []
       },
       {
         name: "Paper 4 — Mechanics",
         meta: "Calculator · 1 hour 15 minutes · 50 marks",
         note: "Forces, kinematics, momentum, energy.",
-        sample: [{ title: "Infinity Set A", topics: "Momentum · Forces and equilibrium · Kinematics and velocity–time graphs · Work, energy and power · Connected particles · Variable acceleration", marks: 50, qp: "papers/9709/Infinity_Set_A__9709_Paper4__QP.pdf", ms: "papers/9709/Infinity_Set_A__9709_Paper4__Mark_Scheme.pdf" }],
+        sample: [{ title: "Infinity Set A", topics: "Momentum · Forces and equilibrium · Kinematics and velocity–time graphs · Work, energy and power · Connected particles · Variable acceleration", marks: 50, qp: "papers/9709/Infinity_Set_A__9709_Paper4__QP.pdf", ms: "papers/9709/Infinity_Set_A__9709_Paper4__Mark_Scheme.pdf" }, { title: "Infinity Set B", topics: "Friction and work done · Resultant of coplanar forces · Momentum and coalescence · Newton's laws and connected particles · Work–energy principle · Variable acceleration", marks: 50, qp: "papers/9709/Infinity_Set_B__9709_Paper4__QP.pdf", ms: "papers/9709/Infinity_Set_B__9709_Paper4__Mark_Scheme.pdf" }],
         bonus: []
       }
     ]
@@ -1649,7 +1719,7 @@ const CATALOG = [
   ...["AA HL", "AA SL", "AI HL", "AI SL"].map(c => {
     const aa = c.startsWith("AA"), hl = c.endsWith("HL");
     const ex = (IB_EXTRAS["ib-" + c.replace(" ", "-").toLowerCase()] || {}).papers || {};
-    const pp = n => ex[n] ? { meta: ex[n].meta, sample: [ex[n].set] } : null;
+    const pp = n => ex[n] ? { meta: ex[n].meta, sample: [ex[n].set].concat(ex[n].setB ? [ex[n].setB] : []) } : null;
     const papers = [
       { name: "Paper 1", meta: (pp(1) || {}).meta || (aa ? "Non-calculator" : "Calculator"), note: "", sample: (pp(1) || {}).sample || [], bonus: [] },
       { name: "Paper 2", meta: (pp(2) || {}).meta || "Calculator", note: "", sample: (pp(2) || {}).sample || [], bonus: [] }
