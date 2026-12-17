@@ -410,6 +410,15 @@ const IB_CHAPTERS = {
       "ms": "papers/ib-aa-hl/Infinity_Chapter__IB_AA_HL__Mathematical_Induction__Mark_Scheme.pdf"
     },
     {
+      "group": "Number and algebra",
+      "title": "Matrices",
+      "topics": "Matrix algebra · Determinants and inverses · Matrix equations · Systems of linear equations · Transformation matrices · Area and invariant points",
+      "questions": 9,
+      "marks": 70,
+      "qp": "papers/ib-aa-hl/Infinity_Chapter__IB_AA_HL__Matrices__QP.pdf",
+      "ms": "papers/ib-aa-hl/Infinity_Chapter__IB_AA_HL__Matrices__Mark_Scheme.pdf"
+    },
+    {
       "group": "Functions",
       "title": "Functions and Roots",
       "topics": "Domain and range · Inverse functions · Rational functions and asymptotes · Odd and even functions · Sums and products of roots · Polynomial graphs · Proof by contradiction",
@@ -1062,6 +1071,15 @@ const IB_CHAPTERS = {
       "marks": 69,
       "qp": "papers/ib-ai-hl/Infinity_Chapter__IB_AI_HL__Kinematics__QP.pdf",
       "ms": "papers/ib-ai-hl/Infinity_Chapter__IB_AI_HL__Kinematics__Mark_Scheme.pdf"
+    },
+    {
+      "group": "Calculus",
+      "title": "Phase Portraits",
+      "topics": "Eigenvalues and eigenvectors · General solution · Six types of equilibrium · Sketching phase portraits · Predator-prey and competing species · Euler's method for coupled systems",
+      "questions": 8,
+      "marks": 94,
+      "qp": "papers/ib-ai-hl/Infinity_Chapter__IB_AI_HL__Phase_Portraits__QP.pdf",
+      "ms": "papers/ib-ai-hl/Infinity_Chapter__IB_AI_HL__Phase_Portraits__Mark_Scheme.pdf"
     }
   ]
 };
@@ -1072,36 +1090,41 @@ const IB_EXTRAS = {
     "sheets": [
       {
         "title": "Calculus",
-        "topics": "Chain and product rules · Indefinite and definite integrals · Area between a curve and the x-axis · Kinematics · Stationary points and concavity · Optimisation",
-        "marks": 50,
+        "topics": "Differentiation rules: chain, product, quotient · Tangents and normals · Stationary points, optimisation and concavity · Indefinite and definite integration, substitution by inspection · Area under and between curves · Kinematics",
+        "questions": 20,
+        "marks": 130,
         "qp": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Calculus__QP.pdf",
         "ms": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Calculus__Mark_Scheme.pdf"
       },
       {
         "title": "Functions",
-        "topics": "Composite and inverse functions · Transformations of graphs · Quadratics and the discriminant · Rational functions · Exponential models · Equations in e^x",
-        "marks": 50,
+        "topics": "Equations of lines · Domain, range, composite and inverse functions · Quadratics: discriminant, vertex and factorised forms · Rational (reciprocal) functions and asymptotes · Exponential and logarithmic functions and models · Transformations of graphs",
+        "questions": 20,
+        "marks": 129,
         "qp": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Functions__QP.pdf",
         "ms": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Functions__Mark_Scheme.pdf"
       },
       {
         "title": "Geometry and trigonometry",
-        "topics": "Area of a triangle and exact values · Sine rule and bearings · 3D coordinates and angles · Trigonometric equations · Circular functions and their graphs · Arcs and sectors · Trigonometric models",
-        "marks": 50,
+        "topics": "3D solids, volume, surface area and angles in 3D · Right-angled trigonometry, sine rule, cosine rule, area, bearings · Radian measure, arc length and sector area · Unit circle, identities and double angle formulas · Trigonometric equations · Graphs and models of circular functions",
+        "questions": 20,
+        "marks": 130,
         "qp": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Geometry_and_trigonometry__QP.pdf",
         "ms": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Geometry_and_trigonometry__Mark_Scheme.pdf"
       },
       {
         "title": "Number and algebra",
-        "topics": "Standard form · Arithmetic and geometric series · Compound interest · Proof · Binomial theorem · Laws of logarithms",
-        "marks": 50,
+        "topics": "Arithmetic sequences and series · Geometric sequences and series, sum to infinity · Financial applications: compound interest, depreciation · Exponents and logarithms, solving exponential equations · Binomial theorem · Approximation, scientific notation and simple deductive proof",
+        "questions": 22,
+        "marks": 130,
         "qp": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Number_and_algebra__QP.pdf",
         "ms": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Number_and_algebra__Mark_Scheme.pdf"
       },
       {
         "title": "Statistics and probability",
-        "topics": "Box plots and outliers · Regression lines · Expected values from data · Probability of combined events · Discrete random variables · Normal distribution · Binomial distribution",
-        "marks": 50,
+        "topics": "Sampling and descriptive statistics, box plots, cumulative frequency · Correlation and regression · Probability: Venn and tree diagrams, conditional probability, independence · Discrete random variables · Binomial distribution · Normal distribution",
+        "questions": 21,
+        "marks": 133,
         "qp": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Statistics_and_probability__QP.pdf",
         "ms": "papers/ib-aa-sl/Infinity_Topic__IB_AA_SL__Statistics_and_probability__Mark_Scheme.pdf"
       }
@@ -1148,36 +1171,41 @@ const IB_EXTRAS = {
     "sheets": [
       {
         "title": "Calculus",
-        "topics": "L'Hôpital's rule · Related rates · Areas and volumes of revolution · Kinematics · Differential equations · Euler's method · Maclaurin series",
-        "marks": 50,
+        "topics": "Limits, first principles, chain, product, quotient and implicit differentiation · Tangents, normals, optimisation and related rates · Integration by substitution, by parts and partial fractions · Areas and volumes of revolution · Kinematics · Differential equations: separable, homogeneous, integrating factor and Euler's method · Maclaurin series and l'Hôpital's rule",
+        "questions": 21,
+        "marks": 162,
         "qp": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Calculus__QP.pdf",
         "ms": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Calculus__Mark_Scheme.pdf"
       },
       {
         "title": "Functions",
-        "topics": "Reading and transforming graphs · Composite functions · Self-inverse functions · Graphs of f(|x|) · Rational functions and asymptotes · Oblique asymptotes",
-        "marks": 50,
+        "topics": "Lines, domain, range, composite and inverse functions · Quadratics and the discriminant · Transformations of graphs · Rational functions and asymptotes · Exponential and logarithmic functions and models · Polynomials: factor and remainder theorem, sum and product of roots · Modulus, inequalities, odd/even and self-inverse functions",
+        "questions": 21,
+        "marks": 150,
         "qp": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Functions__QP.pdf",
         "ms": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Functions__Mark_Scheme.pdf"
       },
       {
         "title": "Geometry and trigonometry",
-        "topics": "Reciprocal trigonometric ratios · Arcs and sectors · Trigonometric equations · Cosine rule in context · 3D coordinates and angles · Lines and planes",
-        "marks": 50,
+        "topics": "3D solids, radian measure, arcs and sectors · Sine rule, cosine rule (incl. ambiguous case), area, bearings · Trigonometric identities and equations (compound and double angle, reciprocal and inverse functions) · Graphs and models of circular functions · Vectors: scalar and vector product, angles, areas · Lines and planes in 3D: intersections, angles, distances",
+        "questions": 24,
+        "marks": 186,
         "qp": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Geometry_and_trigonometry__QP.pdf",
         "ms": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Geometry_and_trigonometry__Mark_Scheme.pdf"
       },
       {
         "title": "Number and algebra",
-        "topics": "Complex numbers · Binomial expansions · Counting principles · Proof by contradiction · Proof by induction · De Moivre's theorem and roots",
-        "marks": 50,
+        "topics": "Arithmetic and geometric sequences and series, sum to infinity, financial applications · Exponents and logarithms · Binomial theorem (incl. fractional/negative index) · Counting principles: permutations and combinations · Partial fractions and systems of linear equations · Complex numbers: Cartesian, polar and Euler form, De Moivre, roots · Proof: induction, contradiction, counterexample",
+        "questions": 22,
+        "marks": 150,
         "qp": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Number_and_algebra__QP.pdf",
         "ms": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Number_and_algebra__Mark_Scheme.pdf"
       },
       {
         "title": "Statistics and probability",
-        "topics": "Conditional probability · Box plots and regression lines · Bayes' theorem · Binomial distribution · Continuous random variables · Normal distribution",
-        "marks": 50,
+        "topics": "Descriptive statistics and sampling · Correlation and regression · Probability: Venn and tree diagrams, conditional probability, Bayes' theorem · Discrete random variables and the binomial distribution · Normal distribution, standardisation, inverse normal · Continuous random variables: pdf, median, mode, E(X), Var(X), linear transformations",
+        "questions": 22,
+        "marks": 167,
         "qp": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Statistics_and_probability__QP.pdf",
         "ms": "papers/ib-aa-hl/Infinity_Topic__IB_AA_HL__Statistics_and_probability__Mark_Scheme.pdf"
       }
@@ -1241,36 +1269,41 @@ const IB_EXTRAS = {
     "sheets": [
       {
         "title": "Calculus",
-        "topics": "Derivatives with negative powers · Normals · Integration with a boundary condition · Rates of change · Trapezoidal rule and exact areas · Optimisation",
-        "marks": 50,
+        "topics": "Derivatives, gradients and rates of change · Tangents and normals · Stationary points and optimisation · Integration: antiderivatives, definite integrals and areas · Trapezoidal rule",
+        "questions": 21,
+        "marks": 130,
         "qp": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Calculus__QP.pdf",
         "ms": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Calculus__Mark_Scheme.pdf"
       },
       {
         "title": "Functions",
-        "topics": "Equations of lines and perpendicular bisectors · Quadratic models · Graphs, asymptotes and GDC solutions · Sinusoidal models · Exponential models · Linear and quadratic models in business",
-        "marks": 50,
+        "topics": "Equations of lines and gradients · Properties of functions: domain, range, inverse, graphs · Linear and piecewise models · Quadratic models · Exponential models · Cubic, sinusoidal and direct/inverse variation models",
+        "questions": 24,
+        "marks": 130,
         "qp": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Functions__QP.pdf",
         "ms": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Functions__Mark_Scheme.pdf"
       },
       {
         "title": "Geometry and trigonometry",
-        "topics": "3D coordinates · Angles of elevation · Volume and surface area · Voronoi diagrams · Sine and cosine rules · Arcs, sectors and segments",
-        "marks": 50,
+        "topics": "3D shapes: volume, surface area, angles in 3D · Right-angled trigonometry, sine and cosine rules, area, bearings · Arcs and sectors · Coordinate geometry: distance, midpoint, perpendicular bisectors · Voronoi diagrams",
+        "questions": 21,
+        "marks": 131,
         "qp": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Geometry_and_trigonometry__QP.pdf",
         "ms": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Geometry_and_trigonometry__Mark_Scheme.pdf"
       },
       {
         "title": "Number and algebra",
-        "topics": "Percentage error and standard form · Systems of linear equations · Logarithmic models · Arithmetic and geometric sequences · Compound interest and depreciation · Loans and amortisation",
-        "marks": 50,
+        "topics": "Number skills: standard form, rounding, upper and lower bounds, percentage error · Arithmetic sequences and simple interest · Geometric sequences and compound interest · Financial mathematics: loans, annuities, amortization · Laws of exponents and logarithms · Systems of linear equations and polynomial equations with GDC",
+        "questions": 24,
+        "marks": 130,
         "qp": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Number_and_algebra__QP.pdf",
         "ms": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Number_and_algebra__Mark_Scheme.pdf"
       },
       {
         "title": "Statistics and probability",
-        "topics": "Frequency tables and the mean · Discrete distributions and fair games · Tree diagrams and conditional probability · Normal distribution · Chi-squared and t-tests · Sampling, box plots, regression and Spearman's rank",
-        "marks": 50,
+        "topics": "Descriptive statistics, box plots and cumulative frequency · Bivariate statistics: Pearson, Spearman and regression · Probability: Venn and tree diagrams, conditional probability · Discrete random variables and the binomial distribution · Normal distribution · Hypothesis testing: chi-squared test for independence, goodness of fit, t-test",
+        "questions": 24,
+        "marks": 130,
         "qp": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Statistics_and_probability__QP.pdf",
         "ms": "papers/ib-ai-sl/Infinity_Topic__IB_AI_SL__Statistics_and_probability__Mark_Scheme.pdf"
       }
@@ -1317,36 +1350,41 @@ const IB_EXTRAS = {
     "sheets": [
       {
         "title": "Calculus",
-        "topics": "Trapezoidal rule · Related rates · Slope fields · Euler's method for second-order equations · Volumes of revolution · Kinematics · Coupled differential equations",
-        "marks": 50,
+        "topics": "Differentiation, tangents and optimisation · Related rates and second derivatives · Integration: definite integrals, areas, trapezoidal rule, volumes of revolution · Kinematics · Differential equations: separation of variables, slope fields, Euler's method · Coupled differential equations and phase portraits",
+        "questions": 23,
+        "marks": 150,
         "qp": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Calculus__QP.pdf",
         "ms": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Calculus__Mark_Scheme.pdf"
       },
       {
         "title": "Functions",
-        "topics": "Transformations of graphs · Domain, range and inverse functions · Linearising data with logarithms · Logarithmic scales · Sinusoidal models · Exponential-trigonometric models · Logistic models",
-        "marks": 50,
+        "topics": "Linear models and properties of functions (domain, range, inverse, composite) · Quadratic, cubic and direct/inverse variation models · Exponential, logistic and logarithmic models · Sinusoidal models · Transformations of graphs · Linearising data with logarithms (semi-log and log-log)",
+        "questions": 21,
+        "marks": 150,
         "qp": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Functions__QP.pdf",
         "ms": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Functions__Mark_Scheme.pdf"
       },
       {
         "title": "Geometry and trigonometry",
-        "topics": "Vectors in three dimensions · Voronoi diagrams · Vector kinematics and closest approach · Matrix transformations · Adjacency matrices and walks · Travelling salesman bounds",
-        "marks": 50,
+        "topics": "3D shapes, right-angled trigonometry, sine and cosine rules, bearings, arcs and sectors · Trigonometric functions, identities and radians · Vectors: lines, scalar and vector product, vector kinematics · Geometric transformations with matrices · Graph theory: adjacency matrices, walks, minimum spanning trees, Chinese postman, travelling salesman · Voronoi diagrams",
+        "questions": 22,
+        "marks": 150,
         "qp": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Geometry_and_trigonometry__QP.pdf",
         "ms": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Geometry_and_trigonometry__Mark_Scheme.pdf"
       },
       {
         "title": "Number and algebra",
-        "topics": "Systems of linear equations · Geometric sequences and series · Annuities and compound interest · Complex numbers in exponential form · Argand diagrams · Transition matrices and diagonalisation",
-        "marks": 50,
+        "topics": "Number skills, percentage error and logarithmic scales · Sequences, series and financial mathematics (loans, amortization, annuities) · Systems of linear equations · Complex numbers: forms, operations and applications · Matrices: operations, determinants and inverses · Eigenvalues, eigenvectors, diagonalisation and Markov chains",
+        "questions": 22,
+        "marks": 150,
         "qp": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Number_and_algebra__QP.pdf",
         "ms": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Number_and_algebra__Mark_Scheme.pdf"
       },
       {
         "title": "Statistics and probability",
-        "topics": "Cumulative frequency · Chi-squared goodness of fit · Markov chains · Poisson hypothesis tests and Type I/II errors · Non-linear regression · Linear combinations of normal variables · Two-sample t-test",
-        "marks": 50,
+        "topics": "Descriptive statistics and sampling · Bivariate statistics: Pearson, Spearman, regression, non-linear regression · Probability and discrete distributions (binomial, Poisson) · Normal distribution and linear combinations of random variables · Estimation and confidence intervals · Hypothesis testing: chi-squared, t-tests, binomial/Poisson tests, Type I and II errors",
+        "questions": 24,
+        "marks": 150,
         "qp": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Statistics_and_probability__QP.pdf",
         "ms": "papers/ib-ai-hl/Infinity_Topic__IB_AI_HL__Statistics_and_probability__Mark_Scheme.pdf"
       }
@@ -1733,7 +1771,7 @@ const CATALOG = [
       tab: { code: c, name: (aa ? "Analysis" : "Applications") + (hl ? " · HL" : " · SL") },
       booklets: [{ title: "Formula booklet — " + c, desc: "", href: (IB_EXTRAS["ib-" + c.replace(" ", "-").toLowerCase()] || {}).booklet || "" }],
       topicSheets: (IB_EXTRAS["ib-" + c.replace(" ", "-").toLowerCase()] || {}).sheets || [],
-      topicMeta: "1 hour · 50 marks each",
+      topicMeta: "20+ questions each · the whole topic",
       papers
     };
   })
