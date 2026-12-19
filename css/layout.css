@@ -122,3 +122,6 @@ section[id]{scroll-margin-top:84px}
 .cform .note-toggle:hover{color:var(--gold)}
 .cform .note-toggle[aria-expanded="true"]{display:none}
 .cform textarea#note{resize:none;min-height:42px;max-height:110px;overflow-y:auto;line-height:1.45;font-size:13.5px}
+
+/* infinity cursor over buttons, the same mark as the loader (shows under a mouse only) */
+button:not(:disabled),.btn,.mail-btn,.dl-btn,.ms-btn{cursor:url(../assets/cursor-infinity.svg) 16 16,url(../assets/cursor-infinity.png) 16 16,pointer!important}

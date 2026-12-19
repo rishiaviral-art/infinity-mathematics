@@ -157,6 +157,20 @@ form.addEventListener("submit", async function(e){
     }, { threshold: 0 }).observe(contact);
 })();
 
+// Mail links: on a computer with a mouse, a plain mailto link does nothing
+// unless a mail app is set up, so open a Gmail compose window addressed to
+// Infinity instead. Phones keep mailto, which opens their own mail app.
+(function(){
+    const ADDR = "infinityymathematics@gmail.com";
+    if(!window.matchMedia || !matchMedia("(hover:hover) and (pointer:fine)").matches) return;
+    const gmail = "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(ADDR);
+    document.querySelectorAll('a[href^="mailto:' + ADDR + '"]').forEach(function(a){
+        a.href = gmail;
+        a.target = "_blank";
+        a.rel = "noopener";
+    });
+})();
+
 // School dropdown: "Other" reveals a text box
 (function(){
     const sel = document.getElementById("schoolSel"), box = document.getElementById("school");

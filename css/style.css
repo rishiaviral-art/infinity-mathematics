@@ -1284,3 +1284,6 @@ body {
     color: var(--charcoal);
     background: #fff;
 }
+
+/* infinity cursor over buttons, the same mark as the loader (shows under a mouse only) */
+button:not(:disabled),.btn,.mail-btn,.dl-btn,.ms-btn{cursor:url(../assets/cursor-infinity.svg) 16 16,url(../assets/cursor-infinity.png) 16 16,pointer!important}
