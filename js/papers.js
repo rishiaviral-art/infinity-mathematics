@@ -509,6 +509,15 @@ const IB_CHAPTERS = {
       "ms": "papers/ib-aa-hl/Infinity_Chapter__IB_AA_HL__Probability__Mark_Scheme.pdf"
     },
     {
+      "group": "Statistics and probability",
+      "title": "Probability Distributions",
+      "topics": "Discrete random variables · Expected value and fair games · Binomial distribution · Normal and inverse normal · Unknown μ and σ · Continuous random variables and pdfs · E(aX + b) and Var(aX + b)",
+      "questions": 9,
+      "marks": 72,
+      "qp": "papers/ib-aa-hl/Infinity_Chapter__IB_AA_HL__Probability_Distributions__QP.pdf",
+      "ms": "papers/ib-aa-hl/Infinity_Chapter__IB_AA_HL__Probability_Distributions__Mark_Scheme.pdf"
+    },
+    {
       "group": "Calculus",
       "title": "Differentiation",
       "topics": "First principles · Chain, product and quotient rules · Tangents and normals · Implicit differentiation · Related rates · Stationary points and inflexion",
@@ -534,6 +543,33 @@ const IB_CHAPTERS = {
       "marks": 70,
       "qp": "papers/ib-aa-hl/Infinity_Chapter__IB_AA_HL__Differential_Equations__QP.pdf",
       "ms": "papers/ib-aa-hl/Infinity_Chapter__IB_AA_HL__Differential_Equations__Mark_Scheme.pdf"
+    },
+    {
+      "group": "Calculus",
+      "title": "Separable Differential Equations",
+      "topics": "Separating variables · Initial conditions and y = f(x) · Integration by parts and substitution · Partial fractions · Exponential decay and Newton's law of cooling · Logistic equation · Modelling in context",
+      "questions": 8,
+      "marks": 63,
+      "qp": "papers/ib-aa-hl/Infinity_Chapter__IB_AA_HL__Separable_Differential_Equations__QP.pdf",
+      "ms": "papers/ib-aa-hl/Infinity_Chapter__IB_AA_HL__Separable_Differential_Equations__Mark_Scheme.pdf"
+    },
+    {
+      "group": "Calculus",
+      "title": "Homogeneous Differential Equations",
+      "topics": "Recognising dy/dx = f(y/x) · The substitution y = vx · Implicit and explicit solutions · Initial conditions · Arctan, arcsin and partial fractions in v · Circles and tangent properties · GDC values from implicit solutions",
+      "questions": 8,
+      "marks": 65,
+      "qp": "papers/ib-aa-hl/Infinity_Chapter__IB_AA_HL__Homogeneous_Differential_Equations__QP.pdf",
+      "ms": "papers/ib-aa-hl/Infinity_Chapter__IB_AA_HL__Homogeneous_Differential_Equations__Mark_Scheme.pdf"
+    },
+    {
+      "group": "Calculus",
+      "title": "Integrating Factor",
+      "topics": "Standard form and dividing through · Finding and showing the integrating factor · General and particular solutions · Integration by parts and substitution · Behaviour as x → ∞ · Mixing, circuit and falling-body models",
+      "questions": 8,
+      "marks": 65,
+      "qp": "papers/ib-aa-hl/Infinity_Chapter__IB_AA_HL__Integrating_Factor__QP.pdf",
+      "ms": "papers/ib-aa-hl/Infinity_Chapter__IB_AA_HL__Integrating_Factor__Mark_Scheme.pdf"
     },
     {
       "group": "Calculus",
@@ -1038,6 +1074,15 @@ const IB_CHAPTERS = {
     },
     {
       "group": "Calculus",
+      "title": "Coupled Differential Equations",
+      "topics": "Setting up coupled systems · Eigenvalues and eigenvectors · General and particular solutions · Long-term behaviour and ratio · Equilibrium points · Euler's method for coupled systems · Second-order equations as coupled systems",
+      "questions": 8,
+      "marks": 70,
+      "qp": "papers/ib-ai-hl/Infinity_Chapter__IB_AI_HL__Coupled_Differential_Equations__QP.pdf",
+      "ms": "papers/ib-ai-hl/Infinity_Chapter__IB_AI_HL__Coupled_Differential_Equations__Mark_Scheme.pdf"
+    },
+    {
+      "group": "Calculus",
       "title": "Differential Equations",
       "topics": "Separation of variables · Exponential decay models · Slope fields · Euler's method · Coupled linear systems and phase portraits · Predator-prey models",
       "questions": 8,
@@ -1080,6 +1125,15 @@ const IB_CHAPTERS = {
       "marks": 94,
       "qp": "papers/ib-ai-hl/Infinity_Chapter__IB_AI_HL__Phase_Portraits__QP.pdf",
       "ms": "papers/ib-ai-hl/Infinity_Chapter__IB_AI_HL__Phase_Portraits__Mark_Scheme.pdf"
+    },
+    {
+      "group": "Calculus",
+      "title": "Related Rates",
+      "topics": "Chain rule with time · Circles and spheres · Ladders and Pythagoras · Cones and similar triangles · Moving objects and distance · Angles of elevation · Rates from a given formula",
+      "questions": 8,
+      "marks": 63,
+      "qp": "papers/ib-ai-hl/Infinity_Chapter__IB_AI_HL__Related_Rates__QP.pdf",
+      "ms": "papers/ib-ai-hl/Infinity_Chapter__IB_AI_HL__Related_Rates__Mark_Scheme.pdf"
     }
   ]
 };
