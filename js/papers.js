@@ -238,6 +238,14 @@ const NONCALC = {
       },
       {
         "group": "Topic sheets (no calculator)",
+        "title": "Indices",
+        "topics": "Zero, negative and fractional indices · Rules of indices · Exponential equations · Indices in algebra and mensuration · Exponential graphs and decay · Simultaneous index equations",
+        "marks": 50,
+        "qp": "papers/0607/Infinity_Topic__0607__Indices__QP.pdf",
+        "ms": "papers/0607/Infinity_Topic__0607__Indices__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
         "title": "Number",
         "topics": "Types of number · Primes, HCF and LCM · Recurring decimals · Indices · Standard form · Bounds · Surds",
         "marks": 50,
@@ -1668,6 +1676,7 @@ const CATALOG = [
       { title: "Functions", topics: "Function notation · Domain and range · Composite functions · Inverse functions · Quadratic functions · Logarithms", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Functions__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Functions__Mark_Scheme.pdf" },
       { title: "Geometry", topics: "Angle facts · Polygons · Symmetry · Congruence · Similarity and scale factors · Circle theorems", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Geometry__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Geometry__Mark_Scheme.pdf" },
       { title: "Graphs and the GDC", topics: "Recognising graphs · Zeros and turning points · Intersections · Asymptotes · Transformations · Inequalities from graphs", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Graphs_and_the_GDC__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Graphs_and_the_GDC__Mark_Scheme.pdf" },
+      { title: "Indices", topics: "Zero, negative and fractional indices · Rules of indices · Exponential equations · Indices in algebra and mensuration · Exponential graphs and decay · Simultaneous index equations", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Indices__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Indices__Mark_Scheme.pdf" },
       { title: "Mensuration", topics: "Unit conversions · Compound shapes · Arcs and sectors · Prisms and cylinders · Cones, pyramids and spheres · Frustums · Compound solids", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Mensuration__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Mensuration__Mark_Scheme.pdf" },
       { title: "Number", topics: "Types of number · Primes, HCF and LCM · Recurring decimals · Indices · Standard form · Bounds · Surds", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Number__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Number__Mark_Scheme.pdf" },
       { title: "Percentages and growth", topics: "Ratio and rates · Percentage change · Reverse percentages · Simple and compound interest · Exponential growth and decay · Currency conversion", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Percentages_and_growth__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Percentages_and_growth__Mark_Scheme.pdf" },
