@@ -2,6 +2,8 @@
 
 One-time setup, done in your Google account. Use a **new** sheet, separate from the waitlist.
 
+The script also works on its own: `setup` then creates the "Infinity Portal" sheet for you.
+
 1. Create a new Google Sheet and name it "Infinity Portal". Do not share it.
 2. In the sheet: **Extensions → Apps Script**.
 3. Replace the contents of `Code.gs` with this folder's `Code.gs`.

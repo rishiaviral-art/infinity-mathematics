@@ -16,7 +16,11 @@ var SESSION_DAYS = 14, CODE_SECONDS = 600, MAX_QUESTIONS = 25;
 
 /** Run once from the editor. The account that runs it becomes the teacher. */
 function setup() {
-  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var ss = book_();
+  if (!ss) { // a script on its own, not opened from a sheet: make the sheet once and remember it
+    ss = SpreadsheetApp.create('Infinity Portal');
+    PropertiesService.getScriptProperties().setProperty('SHEET_ID', ss.getId());
+  }
   Object.keys(SHEETS).forEach(function (n) {
     var sh = ss.getSheetByName(n) || ss.insertSheet(n);
     if (sh.getLastRow() === 0) sh.appendRow(SHEETS[n]);
@@ -53,7 +57,13 @@ function doPost(e) {
 function fail_(msg, code) { var e = new Error(msg); e.expected = true; e.code = code; return e; }
 
 // ---------- sheet helpers ----------
-function sheet_(n) { return SpreadsheetApp.getActiveSpreadsheet().getSheetByName(n); }
+function book_() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  if (ss) return ss;
+  var id = PropertiesService.getScriptProperties().getProperty('SHEET_ID');
+  return id ? SpreadsheetApp.openById(id) : null;
+}
+function sheet_(n) { return book_().getSheetByName(n); }
 function rows_(n) {
   var v = sheet_(n).getDataRange().getValues(), head = v.shift();
   return v.map(function (r, i) {

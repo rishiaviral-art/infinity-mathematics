@@ -143,3 +143,10 @@ test('every course can build a full-length test', () => {
     assert.strictEqual(s.call({action: 'open', token: teacher, id: r.id}).questions.length, 25, c.id);
   }
 });
+
+test('a script on its own makes its sheet once and keeps using it', () => {
+  const s = load({standalone: true});
+  s.ctx.setup();
+  assert.deepStrictEqual(s.created, ['Infinity Portal']);
+  assert.ok(s.signIn('teacher@example.com'));
+});
