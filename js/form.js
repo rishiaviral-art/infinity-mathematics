@@ -10,11 +10,21 @@ document.addEventListener("DOMContentLoaded", function () {
     this.value = this.value.replace(/\D/g, "");
     });
 
-    iti = window.intlTelInput(phoneInput, {
-        initialCountry: "in",
-        separateDialCode: true,
-        utilsScript: "https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.12/build/js/utils.js"
-    });
+    if (window.intlTelInput) {
+        iti = window.intlTelInput(phoneInput, {
+            initialCountry: "in",
+            separateDialCode: true,
+            utilsScript: "https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.12/build/js/utils.js"
+        });
+    } else {
+        // The widget's CDN did not load: use the plain field. Ten digits are read as an Indian number.
+        const digits = () => phoneInput.value.replace(/\D/g, "");
+        phoneInput.placeholder = "Mobile number (add country code if outside India)";
+        iti = {
+            getNumber: () => !digits() ? "" : (digits().length === 10 ? "+91" : "+") + digits(),
+            isValidNumber: () => digits().length >= 8 && digits().length <= 15
+        };
+    }
 
 });
 

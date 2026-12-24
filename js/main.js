@@ -45,19 +45,18 @@ window.addEventListener('scroll', () => {
     lastScroll = currentScroll;
 });
 
-window.addEventListener("DOMContentLoaded", () => {
-
+// Loading screen: the animation may finish before this script runs, so always keep a time limit too.
+(function () {
     const splash = document.getElementById("splash");
-    const infinity = document.querySelector(".infinity-loader path");
-
-    infinity.addEventListener("animationend", () => {
-
+    if (!splash) return;
+    let done = false;
+    function hide() {
+        if (done) return;
+        done = true;
         splash.classList.add("hidden");
-
-        setTimeout(() => {
-            splash.remove();
-        }, 800);
-
-    });
-
-});
+        setTimeout(() => splash.remove(), 800);
+    }
+    const path = splash.querySelector("path");
+    if (path) path.addEventListener("animationend", hide);
+    setTimeout(hide, 2500);
+})();
