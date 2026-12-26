@@ -5,9 +5,10 @@
      1. Exam board boxes: Cambridge and IB (BOARDS below).
      2. Course chips for the open board (each course's `board`).
    An open course shows, top to bottom:
-     formula booklets  →  its Infinity sets, papers side by side
-     (any further papers below them)  →  a separate "Going the
-     extra mile" banner for bonus (advanced) sets  →  topic-wise sets.
+     formula booklets  →  topic-wise sets, then chapter-wise and
+     non-calculator sets where the course has them  →  its Infinity
+     sets, papers side by side (any further papers below them)  →
+     a separate "Going the extra mile" banner for bonus (advanced) sets.
    To publish a paper: drop the PDF under /papers/<code>/ and fill
    in `qp` (question paper) and, optionally, `ms` (mark scheme).
    Leave them "" for a "Coming soon" card. A booklet with no
@@ -1930,11 +1931,11 @@ function bookletsHTML(booklets) {
     </div>`;
 }
 
-function paperHTML(p) {
+function paperHTML(p, step) {
   return `
     <div class="paper-panel">
       <div class="paper-head">
-        <span class="step-mark" aria-hidden="true">2</span>
+        <span class="step-mark" aria-hidden="true">${step || 2}</span>
         <h3>${p.name}</h3>
         ${p.meta ? `<span class="paper-meta">${p.meta}</span>` : ""}
         ${p.note ? `<span class="paper-note">${p.note}</span>` : ""}
@@ -1964,11 +1965,11 @@ function bonusHTML(papers) {
     </div>`;
 }
 
-function papersHTML(papers) {
+function papersHTML(papers, step) {
   // the first two papers sit side by side; any others pair up below
   let html = "";
   for (let i = 0; i < papers.length; i += 2) {
-    html += `<div class="paper-pair">${papers.slice(i, i + 2).map(paperHTML).join("")}</div>`;
+    html += `<div class="paper-pair">${papers.slice(i, i + 2).map(p => paperHTML(p, step)).join("")}</div>`;
   }
   return html;
 }
@@ -2090,6 +2091,15 @@ function panelHTML(course) {
       ? `<span class="panel-status ready">${course.topicSheets.length} topic sheets ready to download</span>`
       : `<span class="panel-status">New sets coming soon</span>`;
 
+  // order: formula booklets, then the topic-wise material (topic-wise,
+  // chapter-wise and non-calculator sets), then the papers and bonus sets
+  let step = 2;
+  const topics = topicSheetsHTML(course.topicSheets, step++, course.topicMeta);
+  const chapters = chapterHTML(course, step);
+  if (chapters) step++;
+  const noncalc = noncalcHTML(course, step);
+  if (noncalc) step++;
+
   return `<div class="course-panel active" id="${course.id}-panel" role="tabpanel" aria-labelledby="${course.id}-tab">
       <div class="panel-head">
         <h2>${course.course}</h2>
@@ -2097,11 +2107,11 @@ function panelHTML(course) {
         ${status}
       </div>
       ${bookletsHTML(course.booklets)}
-      ${papersHTML(course.papers)}
+      ${topics}
+      ${chapters}
+      ${noncalc}
+      ${papersHTML(course.papers, step)}
       ${bonusHTML(course.papers)}
-      ${topicSheetsHTML(course.topicSheets, bonusHTML(course.papers) ? 4 : 3, course.topicMeta)}
-      ${chapterHTML(course, bonusHTML(course.papers) ? 5 : 4)}
-      ${noncalcHTML(course, (bonusHTML(course.papers) ? 5 : 4) + (IB_CHAPTERS[course.id] ? 1 : 0))}
     </div>`;
 }
 
