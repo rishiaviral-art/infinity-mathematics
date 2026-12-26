@@ -207,6 +207,14 @@ const NONCALC = {
       },
       {
         "group": "Topic sheets (no calculator)",
+        "title": "Circle theorems",
+        "topics": "Angle in a semicircle · Angle at the centre · Angles in the same segment · Cyclic quadrilaterals · Tangents and radii · Chords and the centre · Alternate segment theorem · Similar triangles in circles",
+        "marks": 50,
+        "qp": "papers/0607/Infinity_Topic__0607__Circle_theorems__QP.pdf",
+        "ms": "papers/0607/Infinity_Topic__0607__Circle_theorems__Mark_Scheme.pdf"
+      },
+      {
+        "group": "Topic sheets (no calculator)",
         "title": "Coordinate geometry",
         "topics": "Length and midpoint · Gradient · Equations of lines · Parallel and perpendicular lines · Perpendicular bisectors · Areas from coordinates",
         "marks": 50,
@@ -1672,6 +1680,7 @@ const CATALOG = [
     topicMeta: "50 marks each",
     topicSheets: [
       { title: "Algebraic manipulation", topics: "Expanding brackets · Factorising · Cubics with a given factor · Algebraic fractions · Indices · Changing the subject", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Algebraic_manipulation__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Algebraic_manipulation__Mark_Scheme.pdf" },
+      { title: "Circle theorems", topics: "Angle in a semicircle · Angle at the centre · Angles in the same segment · Cyclic quadrilaterals · Tangents and radii · Chords and the centre · Alternate segment theorem · Similar triangles in circles", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Circle_theorems__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Circle_theorems__Mark_Scheme.pdf" },
       { title: "Coordinate geometry", topics: "Length and midpoint · Gradient · Equations of lines · Parallel and perpendicular lines · Perpendicular bisectors · Areas from coordinates", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Coordinate_geometry__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Coordinate_geometry__Mark_Scheme.pdf" },
       { title: "Equations and inequalities", topics: "Linear and fractional equations · Simultaneous equations · Quadratic equations · Forming equations · Linear and quadratic inequalities · Regions", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Equations_and_inequalities__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Equations_and_inequalities__Mark_Scheme.pdf" },
       { title: "Functions", topics: "Function notation · Domain and range · Composite functions · Inverse functions · Quadratic functions · Logarithms", marks: 50, qp: "papers/0607/Infinity_Topic__0607__Functions__QP.pdf", ms: "papers/0607/Infinity_Topic__0607__Functions__Mark_Scheme.pdf" },
